@@ -1,0 +1,854 @@
+[
+  {
+    "role": "NewBing",
+    "look": "weekend",
+    "title": "蓝调信使",
+    "portrait": "NewBing/weekend/portrait.png",
+    "source": "NewBing/weekend/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "caption": "收到！",
+        "clean": "NewBing/weekend/expressions/01_常态.png",
+        "sticker": "NewBing/weekend/stickers/01_常态.png",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 32
+        }
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "caption": "笑死我了",
+        "clean": "NewBing/weekend/expressions/02_大笑.png",
+        "sticker": "NewBing/weekend/stickers/02_大笑.png",
+        "rect": {
+          "left": 362,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 32
+        }
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "caption": "我就知道",
+        "clean": "NewBing/weekend/expressions/03_得意.png",
+        "sticker": "NewBing/weekend/stickers/03_得意.png",
+        "rect": {
+          "left": 724,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 32
+        }
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "caption": "不许反悔",
+        "clean": "NewBing/weekend/expressions/04_生气.png",
+        "sticker": "NewBing/weekend/stickers/04_生气.png",
+        "rect": {
+          "left": 1086,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 32
+        }
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "caption": "真的会谢",
+        "clean": "NewBing/weekend/expressions/05_流泪.png",
+        "sticker": "NewBing/weekend/stickers/05_流泪.png",
+        "rect": {
+          "left": 0,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 30
+        }
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "caption": "还有这事？",
+        "clean": "NewBing/weekend/expressions/06_震惊.png",
+        "sticker": "NewBing/weekend/stickers/06_震惊.png",
+        "rect": {
+          "left": 362,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 31
+        }
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "caption": "你认真的？",
+        "clean": "NewBing/weekend/expressions/07_无语.png",
+        "sticker": "NewBing/weekend/stickers/07_无语.png",
+        "rect": {
+          "left": 724,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 30
+        }
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "caption": "我查一下",
+        "clean": "NewBing/weekend/expressions/08_思考.png",
+        "sticker": "NewBing/weekend/stickers/08_思考.png",
+        "rect": {
+          "left": 1086,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 31
+        }
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "caption": "找到啦！",
+        "clean": "NewBing/weekend/expressions/09_星星眼.png",
+        "sticker": "NewBing/weekend/stickers/09_星星眼.png",
+        "rect": {
+          "left": 0,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 31
+        }
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "caption": "信息超载",
+        "clean": "NewBing/weekend/expressions/10_眩晕.png",
+        "sticker": "NewBing/weekend/stickers/10_眩晕.png",
+        "rect": {
+          "left": 362,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 31
+        }
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "caption": "手滑了",
+        "clean": "NewBing/weekend/expressions/11_尴尬.png",
+        "sticker": "NewBing/weekend/stickers/11_尴尬.png",
+        "rect": {
+          "left": 724,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 31
+        }
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "caption": "下班啦",
+        "clean": "NewBing/weekend/expressions/12_犯困.png",
+        "sticker": "NewBing/weekend/stickers/12_犯困.png",
+        "rect": {
+          "left": 1086,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 31
+        }
+      }
+    ]
+  },
+  {
+    "role": "NewBing",
+    "look": "starlight",
+    "title": "星轨指挥官",
+    "portrait": "NewBing/starlight/portrait.png",
+    "source": "NewBing/starlight/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "caption": "准备就绪",
+        "clean": "NewBing/starlight/expressions/01_常态.png",
+        "sticker": "NewBing/starlight/stickers/01_常态.png",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 25
+        }
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "caption": "好耶！",
+        "clean": "NewBing/starlight/expressions/02_大笑.png",
+        "sticker": "NewBing/starlight/stickers/02_大笑.png",
+        "rect": {
+          "left": 362,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "caption": "稳稳拿下",
+        "clean": "NewBing/starlight/expressions/03_得意.png",
+        "sticker": "NewBing/starlight/stickers/03_得意.png",
+        "rect": {
+          "left": 724,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "caption": "谁抢拍了",
+        "clean": "NewBing/starlight/expressions/04_生气.png",
+        "sticker": "NewBing/starlight/stickers/04_生气.png",
+        "rect": {
+          "left": 1086,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "caption": "我的节奏…",
+        "clean": "NewBing/starlight/expressions/05_流泪.png",
+        "sticker": "NewBing/starlight/stickers/05_流泪.png",
+        "rect": {
+          "left": 0,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "caption": "又要返场？",
+        "clean": "NewBing/starlight/expressions/06_震惊.png",
+        "sticker": "NewBing/starlight/stickers/06_震惊.png",
+        "rect": {
+          "left": 362,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "caption": "全场安静",
+        "clean": "NewBing/starlight/expressions/07_无语.png",
+        "sticker": "NewBing/starlight/stickers/07_无语.png",
+        "rect": {
+          "left": 724,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "caption": "容我想想",
+        "clean": "NewBing/starlight/expressions/08_思考.png",
+        "sticker": "NewBing/starlight/stickers/08_思考.png",
+        "rect": {
+          "left": 1086,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "caption": "完美配合",
+        "clean": "NewBing/starlight/expressions/09_星星眼.png",
+        "sticker": "NewBing/starlight/stickers/09_星星眼.png",
+        "rect": {
+          "left": 0,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "caption": "跟不上了",
+        "clean": "NewBing/starlight/expressions/10_眩晕.png",
+        "sticker": "NewBing/starlight/stickers/10_眩晕.png",
+        "rect": {
+          "left": 362,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "caption": "失误失误",
+        "clean": "NewBing/starlight/expressions/11_尴尬.png",
+        "sticker": "NewBing/starlight/stickers/11_尴尬.png",
+        "rect": {
+          "left": 724,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "caption": "中场休息",
+        "clean": "NewBing/starlight/expressions/12_犯困.png",
+        "sticker": "NewBing/starlight/stickers/12_犯困.png",
+        "rect": {
+          "left": 1086,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 27
+        }
+      }
+    ]
+  },
+  {
+    "role": "Copilot",
+    "look": "weekend",
+    "title": "雏菊手帐",
+    "portrait": "Copilot/weekend/portrait.png",
+    "source": "Copilot/weekend/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "caption": "在呢",
+        "clean": "Copilot/weekend/expressions/01_常态.png",
+        "sticker": "Copilot/weekend/stickers/01_常态.png",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 18
+        }
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "caption": "太好笑啦",
+        "clean": "Copilot/weekend/expressions/02_大笑.png",
+        "sticker": "Copilot/weekend/stickers/02_大笑.png",
+        "rect": {
+          "left": 362,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 10,
+          "top": 18
+        }
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "caption": "拿捏了",
+        "clean": "Copilot/weekend/expressions/03_得意.png",
+        "sticker": "Copilot/weekend/stickers/03_得意.png",
+        "rect": {
+          "left": 724,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 18
+        }
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "caption": "我生气了",
+        "clean": "Copilot/weekend/expressions/04_生气.png",
+        "sticker": "Copilot/weekend/stickers/04_生气.png",
+        "rect": {
+          "left": 1086,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 18
+        }
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "caption": "呜呜呜",
+        "clean": "Copilot/weekend/expressions/05_流泪.png",
+        "sticker": "Copilot/weekend/stickers/05_流泪.png",
+        "rect": {
+          "left": 0,
+          "top": 362,
+          "width": 362,
+          "height": 366
+        },
+        "offset": {
+          "left": 11,
+          "top": 13
+        }
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "caption": "真的假的",
+        "clean": "Copilot/weekend/expressions/06_震惊.png",
+        "sticker": "Copilot/weekend/stickers/06_震惊.png",
+        "rect": {
+          "left": 362,
+          "top": 362,
+          "width": 362,
+          "height": 366
+        },
+        "offset": {
+          "left": 10,
+          "top": 15
+        }
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "caption": "就这？",
+        "clean": "Copilot/weekend/expressions/07_无语.png",
+        "sticker": "Copilot/weekend/stickers/07_无语.png",
+        "rect": {
+          "left": 724,
+          "top": 362,
+          "width": 362,
+          "height": 366
+        },
+        "offset": {
+          "left": 11,
+          "top": 13
+        }
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "caption": "让我想想",
+        "clean": "Copilot/weekend/expressions/08_思考.png",
+        "sticker": "Copilot/weekend/stickers/08_思考.png",
+        "rect": {
+          "left": 1086,
+          "top": 362,
+          "width": 362,
+          "height": 366
+        },
+        "offset": {
+          "left": 11,
+          "top": 12
+        }
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "caption": "灵感来了",
+        "clean": "Copilot/weekend/expressions/09_星星眼.png",
+        "sticker": "Copilot/weekend/stickers/09_星星眼.png",
+        "rect": {
+          "left": 0,
+          "top": 728,
+          "width": 362,
+          "height": 358
+        },
+        "offset": {
+          "left": 11,
+          "top": 20
+        }
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "caption": "脑袋打结",
+        "clean": "Copilot/weekend/expressions/10_眩晕.png",
+        "sticker": "Copilot/weekend/stickers/10_眩晕.png",
+        "rect": {
+          "left": 362,
+          "top": 728,
+          "width": 362,
+          "height": 358
+        },
+        "offset": {
+          "left": 11,
+          "top": 21
+        }
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "caption": "被发现了",
+        "clean": "Copilot/weekend/expressions/11_尴尬.png",
+        "sticker": "Copilot/weekend/stickers/11_尴尬.png",
+        "rect": {
+          "left": 724,
+          "top": 728,
+          "width": 362,
+          "height": 358
+        },
+        "offset": {
+          "left": 11,
+          "top": 21
+        }
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "caption": "先眯一会",
+        "clean": "Copilot/weekend/expressions/12_犯困.png",
+        "sticker": "Copilot/weekend/stickers/12_犯困.png",
+        "rect": {
+          "left": 1086,
+          "top": 728,
+          "width": 362,
+          "height": 358
+        },
+        "offset": {
+          "left": 11,
+          "top": 21
+        }
+      }
+    ]
+  },
+  {
+    "role": "Copilot",
+    "look": "starlight",
+    "title": "月光奏鸣曲",
+    "portrait": "Copilot/starlight/portrait.png",
+    "source": "Copilot/starlight/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "caption": "请多指教",
+        "clean": "Copilot/starlight/expressions/01_常态.png",
+        "sticker": "Copilot/starlight/stickers/01_常态.png",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 24
+        }
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "caption": "开心加倍",
+        "clean": "Copilot/starlight/expressions/02_大笑.png",
+        "sticker": "Copilot/starlight/stickers/02_大笑.png",
+        "rect": {
+          "left": 362,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 24
+        }
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "caption": "小菜一碟",
+        "clean": "Copilot/starlight/expressions/03_得意.png",
+        "sticker": "Copilot/starlight/stickers/03_得意.png",
+        "rect": {
+          "left": 724,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 24
+        }
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "caption": "不想加班",
+        "clean": "Copilot/starlight/expressions/04_生气.png",
+        "sticker": "Copilot/starlight/stickers/04_生气.png",
+        "rect": {
+          "left": 1086,
+          "top": 0,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 24
+        }
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "caption": "破防了",
+        "clean": "Copilot/starlight/expressions/05_流泪.png",
+        "sticker": "Copilot/starlight/stickers/05_流泪.png",
+        "rect": {
+          "left": 0,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "caption": "到我了？",
+        "clean": "Copilot/starlight/expressions/06_震惊.png",
+        "sticker": "Copilot/starlight/stickers/06_震惊.png",
+        "rect": {
+          "left": 362,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "caption": "无话可说",
+        "clean": "Copilot/starlight/expressions/07_无语.png",
+        "sticker": "Copilot/starlight/stickers/07_无语.png",
+        "rect": {
+          "left": 724,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "caption": "下一首呢",
+        "clean": "Copilot/starlight/expressions/08_思考.png",
+        "sticker": "Copilot/starlight/stickers/08_思考.png",
+        "rect": {
+          "left": 1086,
+          "top": 362,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 25
+        }
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "caption": "再来一首",
+        "clean": "Copilot/starlight/expressions/09_星星眼.png",
+        "sticker": "Copilot/starlight/stickers/09_星星眼.png",
+        "rect": {
+          "left": 0,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 25
+        }
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "caption": "弹懵了",
+        "clean": "Copilot/starlight/expressions/10_眩晕.png",
+        "sticker": "Copilot/starlight/stickers/10_眩晕.png",
+        "rect": {
+          "left": 362,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 25
+        }
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "caption": "有点紧张",
+        "clean": "Copilot/starlight/expressions/11_尴尬.png",
+        "sticker": "Copilot/starlight/stickers/11_尴尬.png",
+        "rect": {
+          "left": 724,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 11,
+          "top": 25
+        }
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "caption": "晚安啦",
+        "clean": "Copilot/starlight/expressions/12_犯困.png",
+        "sticker": "Copilot/starlight/stickers/12_犯困.png",
+        "rect": {
+          "left": 1086,
+          "top": 724,
+          "width": 362,
+          "height": 362
+        },
+        "offset": {
+          "left": 12,
+          "top": 25
+        }
+      }
+    ]
+  }
+]
