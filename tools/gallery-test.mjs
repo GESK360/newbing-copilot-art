@@ -40,5 +40,29 @@ if(collection.length){
   assert.deepEqual(open('#outfit=&theme='+encodeURIComponent(p.theme)),all.filter(f=>f.theme===p.theme));
  }
 }
-for(const id of ['library','guide','viewer','prev','next','reset','home','save','cards','filters','seasons','raw','manual','docs','browse','repo','total','count','close','large','position','caption'])assert(html.includes('id="'+id+'"'),id);
-console.log('已验证离线图集、四季系列、单季链接及角色与服装的组合筛选');
+const series=entries.filter(p=>p.dir.startsWith('episodes/')&&p.number&&p.number!=='00');
+assert.deepEqual(open('#theme=@episodes'),series.length?series:open(''));
+if(series.length){
+ open('');
+ assert.deepEqual(change('theme','@episodes'),series);
+ for(const p of series){
+  const key='@ep-'+p.number;
+  const single=series.filter(f=>f.number===p.number);
+  assert.deepEqual(open('#theme='+key),single);
+  assert.deepEqual(change('role',p.role),single.filter(f=>f.role===p.role));
+  assert(change('emotion',p.items[0].expression).includes(p));
+  assert(change('theme','@episodes').includes(p));
+  assert(open('#'+p.episode).includes(p));
+  assert(open('#theme='+encodeURIComponent(p.theme)).includes(p));
+ }
+ const elevator=series.filter(p=>['14A','14B'].includes(p.number));
+ if(elevator.length){
+  assert.deepEqual(open('#theme=@ep-14'),elevator);
+  for(const p of elevator){
+   assert.deepEqual(change('outfit',p.outfit),elevator.filter(f=>f.outfit===p.outfit));
+  }
+ }
+ if(collection.length)assert.deepEqual(change('theme','@seasons'),open('#theme=@seasons'));
+}
+for(const id of ['episodes','episode','library','guide','viewer','prev','next','reset','home','save','cards','filters','seasons','raw','manual','docs','browse','repo','total','count','close','large','position','caption'])assert(html.includes('id="'+id+'"'),id);
+console.log('已验证离线图集、喵了个猫全部及单期、四季系列、单季链接及角色与服装的组合筛选');

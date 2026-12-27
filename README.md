@@ -1,6 +1,6 @@
 # 绘集 · 角色立绘与表情制作库
 
-[在线素材库](https://gesk360.github.io/newbing-copilot-art/) · [四季系列](https://gesk360.github.io/newbing-copilot-art/#theme=@seasons) · [自定义造型](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=@custom) · [电梯篇格子衫](https://gesk360.github.io/newbing-copilot-art/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
+[在线素材库](https://gesk360.github.io/newbing-copilot-art/) · [喵了个猫分集](https://gesk360.github.io/newbing-copilot-art/#theme=@episodes) · [四季系列](https://gesk360.github.io/newbing-copilot-art/#theme=@seasons) · [自定义造型](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=@custom) · [电梯篇格子衫](https://gesk360.github.io/newbing-copilot-art/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
 
 把角色设定、服装、提示词、生成母版和成品放在同一个项目里。每套服装独立制作，可选择一张十二格或两张六格母版。程序切出 12 张无字透明表情，另出方形、圆形头像和预览图。
 
@@ -9,6 +9,8 @@
 ## 浏览素材
 
 GitHub Pages 公开访问，无需登录。仓库中的原图、提示词和提交历史也公开。下载项目解压后双击 `index.html`，无需安装依赖即可离线浏览。默认打开原版制服，重置可回到首页。上方按角色、服装、主题、表情筛选，选择「全部服装」可比较多个造型。点击顶部「四季系列」按春、夏、秋、冬查看全部四季造型，也可以直接点选单季。选择角色或表情可进一步筛选。新造型的主题设为「春季」「夏季」「秋季」或「冬季」时会自动归入四季系列，其他自定义造型归入主题菜单的「自定义合集」。
+
+点击顶部「喵了个猫 · 全部」查看所有分集造型，点选期号查看单期。窄屏可用「选择分集」菜单。[第 14 期电梯埋雷](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-14) 同时展示老员工和新人，也可以单独选择 14A 或 14B。
 
 点击图片放大，左右键切换，Esc 关闭。线上保存 WebP 预览或前往 GitHub 打开原图，本地直接保存原文件。页面的色块、标题和标签不写入表情图。
 
@@ -21,14 +23,14 @@ GitHub Pages 公开访问，无需登录。仓库中的原图、提示词和提�
 | [冬季](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=冬季) | [霜蓝呢大衣](characters/NewBing/winter/) | [极光羽绒服](characters/Copilot/winter/) |
 | 周末日常 | [蓝调信使](characters/NewBing/weekend/) | [雏菊手帐](characters/Copilot/weekend/) |
 | 星夜音乐会 | [星轨指挥官](characters/NewBing/starlight/) | [月光奏鸣曲](characters/Copilot/starlight/) |
-| 10 纸上谈兵 | [沙盘主帅](episodes/10-battle/NewBing/) | [战术参谋](episodes/10-battle/Copilot/) |
-| 11 回旋镖大作战 | [疾风投手](episodes/11-boomerang/NewBing/) | [虹弧飞手](episodes/11-boomerang/Copilot/) |
-| 12 回旋镖团队赛 | [蓝队队长](episodes/12-team/NewBing/) | [红队队长](episodes/12-team/Copilot/) |
-| 13 训练 AI 踢足球 | [蓝锋前锋](episodes/13-soccer/NewBing/) | [虹彩门将](episodes/13-soccer/Copilot/) |
-| 14A 电梯埋雷 · 老员工 | [蓝格老员工](episodes/14-plaid/NewBing/) | [红格老员工](episodes/14-plaid/Copilot/) |
-| 14B 电梯埋雷 · 新人 | [新人排查员](episodes/14-suit/NewBing/) | [新人审核员](episodes/14-suit/Copilot/) |
-| 15 武林大会 | [青锋剑客](episodes/15-wulin/NewBing/) | [流云拳师](episodes/15-wulin/Copilot/) |
-| SP 名将杀 · 特别篇 | [白羽军师](episodes/SP-generals/NewBing/) | [凤翎女将](episodes/SP-generals/Copilot/) |
+| [10 纸上谈兵](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-10) | [沙盘主帅](episodes/10-battle/NewBing/) | [战术参谋](episodes/10-battle/Copilot/) |
+| [11 回旋镖大作战](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-11) | [疾风投手](episodes/11-boomerang/NewBing/) | [虹弧飞手](episodes/11-boomerang/Copilot/) |
+| [12 回旋镖团队赛](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-12) | [蓝队队长](episodes/12-team/NewBing/) | [红队队长](episodes/12-team/Copilot/) |
+| [13 训练 AI 踢足球](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-13) | [蓝锋前锋](episodes/13-soccer/NewBing/) | [虹彩门将](episodes/13-soccer/Copilot/) |
+| [14A 电梯埋雷 · 老员工](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-14A) | [蓝格老员工](episodes/14-plaid/NewBing/) | [红格老员工](episodes/14-plaid/Copilot/) |
+| [14B 电梯埋雷 · 新人](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-14B) | [新人排查员](episodes/14-suit/NewBing/) | [新人审核员](episodes/14-suit/Copilot/) |
+| [15 武林大会](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-15) | [青锋剑客](episodes/15-wulin/NewBing/) | [流云拳师](episodes/15-wulin/Copilot/) |
+| [SP 名将杀 · 特别篇](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-SP) | [白羽军师](episodes/SP-generals/NewBing/) | [凤翎女将](episodes/SP-generals/Copilot/) |
 
 ## 交给 Codex 制作
 

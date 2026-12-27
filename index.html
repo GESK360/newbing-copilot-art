@@ -36,20 +36,33 @@ label>span{position:absolute;left:15px;display:flex;align-items:center;gap:7px;f
 label>svg{position:absolute;right:13px;pointer-events:none;color:var(--muted);width:16px}
 select{appearance:none;min-width:0;width:100%;padding:14px 32px 14px 87px;text-overflow:ellipsis;font-size:.9375rem;font-weight:600;border-radius:12px}
 .reset{padding:10px}
-.seasons{display:flex;align-items:center;gap:8px;margin:18px 0 0}
-.seasons:not([hidden])+.filters{margin-top:14px}
-.seasons button{padding:7px 14px;gap:6px;white-space:nowrap;min-height:38px;color:var(--fg);background:white;border:1px solid var(--line);border-radius:10px;font-size:.9rem;font-weight:500}
-.seasons svg{color:var(--mark,var(--accent));width:17px;height:17px}
-.seasons button:first-child{font-weight:650;color:var(--accent)}
-.seasons button:hover{border-color:#9d91ed;background:#f1eeff}
-.seasons button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
-.seasons button[aria-pressed=true] svg{color:inherit}
+.quick{display:flex;align-items:center;gap:8px;margin:18px 0 0}
+.quick:not([hidden])~.filters{margin-top:14px}
+.quick:not([hidden])+.quick{margin-top:10px}
+.quick button{padding:7px 14px;gap:6px;white-space:nowrap;min-height:38px;color:var(--fg);background:white;border:1px solid var(--line);border-radius:10px;font-size:.9rem;font-weight:500}
+.quick svg{color:var(--mark,var(--accent));width:17px;height:17px}
+.quick button:first-child{font-weight:650;color:var(--accent)}
+.quick button:hover{border-color:#9d91ed;background:#f1eeff}
+.quick button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.quick button[aria-pressed=true] svg{color:inherit}
+.episodes{flex-wrap:wrap}
+.episodes button{padding:7px 9px;gap:5px}
+.episodes button b{font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.episodes button[aria-pressed=true] b{color:inherit}
+.episodes label{display:none}
+@media(max-width:1280px){
+ .episodes button:not(:first-child){display:none}
+ .episodes label{display:flex;flex:1;max-width:320px;border-radius:10px}
+ .episodes select{padding:7px 32px 7px 11px;font-size:.875rem;min-height:36px}
+ .episodes label.active{border-color:var(--accent);color:var(--accent)}
+}
 @media(max-width:540px){
  .seasons{gap:5px;display:grid;grid-template-columns:1.8fr repeat(4,1fr)}
  .seasons button{padding:7px 0;font-size:.85rem;gap:4px}
- .seasons button:not(:first-child) svg{display:none}
+ .episodes button{font-size:.85rem;gap:4px;padding:7px 9px}
+ .quick button:not(:first-child) svg{display:none}
 }
-@media(max-width:360px){.seasons svg{display:none}}
+@media(max-width:360px){.quick svg{display:none}}
 .toolbar{margin-bottom:16px}
 .views{display:flex;gap:3px;padding:4px;border-radius:11px;background:#e9ebf3}
 .views button{padding:6px 15px;border-radius:8px;white-space:nowrap}
@@ -118,7 +131,11 @@ pre{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f6fc
 <main class="wrap">
 <section id="library">
 <div class="bar"><h1>角色素材库</h1><div id="total"></div></div>
-<div class="seasons" id="seasons" role="group" aria-label="四季系列筛选" hidden>
+<div class="quick episodes" id="episodes" role="group" aria-label="喵了个猫分集筛选" hidden>
+<button data-episode="@episodes" data-icon="cat">喵了个猫 · 全部</button>
+<label id="episodePicker"><select id="episode" aria-label="选择分集"></select></label>
+</div>
+<div class="quick seasons" id="seasons" role="group" aria-label="四季系列筛选" hidden>
 <button data-season="@seasons" data-icon="theme">四季系列</button>
 <button data-season="春季" data-icon="spring" style="--mark:#ca4c81">春季</button>
 <button data-season="夏季" data-icon="summer" style="--mark:#ce7a09">夏季</button>
@@ -157,6 +174,7 @@ const data={"repository":"https://github.com/GESK360/newbing-copilot-art","defau
 const {entries,repository,web}=data;
 const $=id=>document.getElementById(id);
 const icons={
+ cat:'M4 10 3 3l6 3a14 14 0 0 1 6 0l6-3-1 7a7 7 0 0 1 1 4c0 5-4 7-9 7s-9-2-9-7a7 7 0 0 1 1-4Z M8 12v1m8-1v1m-6 3q2 2 4 0',
  spring:'M12 6C8-1 2 5 6 10c-8 0-5 9 1 7-1 7 9 7 9 0 7 2 9-7 2-7 4-5-2-11-6-4Z M14.5 12a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0',
  summer:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0 M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4',
  autumn:'M5 18C-2 4 15 7 20 2c2 11-1 21-15 16Z M2 22l13-12 M9 15v-4m0 4h5',
@@ -205,8 +223,21 @@ for(const [num,label] of [[roles.length,'位角色'],[entries.length,'套造型'
 const defaults={role:'',theme:'',outfit:values(entries,'outfit').includes(data.defaultOutfit)?data.defaultOutfit:'',emotion:'',view:'pair',bg:'light'};
 let state={},slides=[],cursor=0;
 const seasons=['春季','夏季','秋季','冬季'];
+// Numbered alternate costumes share their main episode (e.g. 14A and 14B).
+const isEpisode=p=>p.dir.startsWith('episodes/')&&!!p.number&&p.number!=='00';
+const episodeNumber=p=>String(p.number).replace(/^(\d+)[A-Z]+$/,'$1');
+const episodeOptions=new Map();
+for(const p of entries.filter(isEpisode)){
+ const n=episodeNumber(p);
+ episodeOptions.set('@ep-'+n,n+' '+p.theme);
+ if(n!==p.number)episodeOptions.set('@ep-'+p.number,p.number+' '+p.title);
+}
+function episodeMatch(p,key){
+ return isEpisode(p)&&(key==='@episodes'||key==='@ep-'+p.number||key==='@ep-'+episodeNumber(p));
+}
 function match(p,s){
- const theme=s.theme==='@seasons'?seasons.includes(p.theme):
+ const theme=(s.theme==='@episodes'||episodeOptions.has(s.theme))?episodeMatch(p,s.theme):
+  s.theme==='@seasons'?seasons.includes(p.theme):
   s.theme==='@custom'?p.dir.startsWith('characters/')&&!seasons.includes(p.theme):
   !s.theme||p.theme===s.theme;
  return theme&&(!s.role||p.role===s.role)&&(!s.outfit||s.outfit===p.outfit)&&(!s.emotion||p.items.some(f=>f.expression===s.emotion));
@@ -236,6 +267,11 @@ function read(){
  if(q.has('theme')&&!q.has('outfit'))state.outfit='';
  const old=entries.find(p=>p.episode===hash);
  if(old)state.outfit=old.outfit;
+ if(old&&isEpisode(old))state.theme='@ep-'+old.number;
+ // Keep existing links that use the episode title instead of its number.
+ const sameTheme=entries.filter(p=>p.theme===state.theme);
+ if(sameTheme.length&&sameTheme.every(isEpisode)&&new Set(sameTheme.map(episodeNumber)).size===1)
+  state.theme='@ep-'+episodeNumber(sameTheme[0]);
  if(!entries.some(p=>match(p,state)))state={...defaults};
  if(!['pair','portraits','avatars'].includes(state.view))state.view='pair';
  if(!['light','grid','dark'].includes(state.bg))state.bg='light';
@@ -298,8 +334,30 @@ function card(p){
  a.target='_blank';a.rel='noopener';links.append(a);
  box.append(top,pair,links);return box;
 }
+const picker=$('episode'),pickerLabel=$('episodePicker');
+pickerLabel.append(icon('down'));
+picker.onchange=()=>change('theme',picker.value);
+for(const [key,title] of episodeOptions){
+ const btn=el('button'),[num,...words]=title.split(' ');
+ btn.dataset.episode=key;btn.title=title;btn.setAttribute('aria-label',title);
+ btn.append(el('b','',num),words.join(' ').split(' · ').pop());
+ $('episodes').insertBefore(btn,pickerLabel);
+}
+listen('[data-episode]',b=>b.onclick=()=>change('theme',b.dataset.episode));
 function draw(save=true){
  const byRole=entries.filter(p=>match(p,{role:state.role}));
+ const episodes=[...episodeOptions].filter(([key])=>byRole.some(p=>episodeMatch(p,key)));
+ const inSeries=state.theme==='@episodes'||episodeOptions.has(state.theme);
+ $('episodes').hidden=!episodes.length;
+ listen('[data-episode]',b=>{
+  const key=b.dataset.episode;
+  b.hidden=key!=='@episodes'&&!episodes.some(([value])=>value===key);
+  b.setAttribute('aria-pressed',String(state.theme===key));
+ });
+ picker.replaceChildren(new Option('选择分集',''),...episodes.map(([key,title])=>new Option(title,key)));
+ picker.options[0].disabled=true;
+ picker.value=episodeOptions.has(state.theme)?state.theme:'';
+ pickerLabel.classList.toggle('active',!!picker.value);
  const available=seasons.filter(theme=>byRole.some(p=>p.theme===theme));
  $('seasons').hidden=!available.length;
  listen('[data-season]',b=>{
@@ -310,13 +368,15 @@ function draw(save=true){
   let scope=byRole;
   if(k==='role')scope=entries;
   if(k==='emotion')scope=entries.filter(p=>match(p,{...state,emotion:''}));
-  if(k==='outfit'&&seasonal(state.theme))scope=filtered(byRole,{theme:state.theme});
+  if(k==='outfit'&&(seasonal(state.theme)||inSeries))scope=filtered(byRole,{theme:state.theme});
   let list=values(scope,k);
   select.replaceChildren(new Option('全部'+fields[k],''));
   if(k==='theme'){
+   if(episodes.length)select.append(new Option('喵了个猫 · 全部','@episodes'));
    if(available.length)select.append(new Option('四季系列','@seasons'));
    if(byRole.some(p=>match(p,{theme:'@custom'})))select.append(new Option('自定义合集','@custom'));
-   list=[...available,...list.filter(t=>!seasons.includes(t))];
+   for(const [key,title] of episodes)select.append(new Option(title,key));
+   list=[...available,...values(byRole.filter(p=>!isEpisode(p)),'theme').filter(t=>!seasons.includes(t))];
   }
   for(const val of list)select.append(new Option(val,val));
   select.value=state[k];
