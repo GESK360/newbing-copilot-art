@@ -1,41 +1,72 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NewBing & Copilot · 换装图集</title>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NewBing × Copilot · 分集角色图集</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f6fc;font:16px/1.6 "Microsoft YaHei",sans-serif;color:#1c2746}
-main{margin:auto;max-width:1260px;padding:32px}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:clamp(24px,4vw,45px);letter-spacing:-1px;line-height:1;margin:20px 0}header{justify-content:space-between}nav{margin:20px 0}button,input,a{font:inherit;border:none;border-radius:12px;background:white;padding:10px 16px;color:inherit;text-decoration:none}
-button,a{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:white}
-section{display:grid;grid-template-columns:minmax(260px,1fr) 2.55fr;gap:20px;align-items:start}aside{position:sticky;top:16px;background:var(--tint);border-radius:22px;padding:20px;text-align:center}aside img{max-height:63vh;object-fit:contain}
-h2{margin:0;color:var(--ink)}p{margin:4px 0 16px}img{width:100%;display:block}#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}#tiles a{padding:10px;font-size:14px;text-align:center}#tiles a:hover{box-shadow:0 4px 20px #1a356120;transform:translateY(-2px)}
-#tiles div{background:var(--tint);border-radius:8px;margin-bottom:10px}#tiles.dark div{background:#232b45}aside a{display:block;margin-top:10px}small{font-size:14px;color:#4e6083}
-@media(max-width:880px){section{display:block}aside{position:static;margin-bottom:16px}aside img{height:300px}#tiles{grid-template-columns:repeat(3,1fr)}main{padding:16px}button{font-size:14px;padding:8px}}@media(max-width:520px){#tiles{grid-template-columns:repeat(2,1fr)}}
+*{box-sizing:border-box}
+body{background:#f4f5fb;color:#172348;margin:0;font:15px/1.5 "Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1510px;margin:auto;padding:30px 4vw 60px}header,nav,section,footer,.links,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,section,footer{justify-content:space-between}
+h1{font-size:clamp(27px,3vw,42px);letter-spacing:-.045em;line-height:1.15;margin:6px 0 0}h1 span{font-weight:400;color:#7785ac}
+small{color:#637094;font-size:13px}strong{font-size:12px;letter-spacing:.12em;color:#586bc4}
+button,a{color:inherit;text-decoration:none;font:inherit;border:0;cursor:pointer}button,.links a,.tools a{padding:9px 14px;border-radius:12px;background:white;box-shadow:0 1px 3px #242e5120}button:hover,.links a:hover,.tools a:hover{box-shadow:0 0 0 2px #7586f8}
+nav{margin:26px 0 20px;gap:7px}nav button{display:grid;text-align:left;flex:1;min-width:112px;padding:10px;font-size:13px;gap:3px}nav button b{font-size:12px;letter-spacing:.06em;opacity:.7}button[aria-pressed=true]{background:#263566;color:#fff}
+h2{font-size:23px;margin:0}section{margin:26px 0 14px}article{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+figure{margin:0;background:white;padding:16px;border-radius:22px;box-shadow:0 6px 38px #25366708;min-width:0}
+figcaption{display:flex;align-items:center;gap:10px;margin:0 0 10px 4px;font-weight:bold;font-size:19px;color:#28579d}figure:nth-child(2) figcaption{color:#744aa6}
+figcaption em{font-style:normal;font-weight:500;font-size:15px;color:#52618b}
+.pair{display:grid;grid-template-columns:1fr 1.8fr;gap:8px}
+.faces{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;min-width:0}
+.pair a{background:#edf3ff;display:grid;align-items:center;justify-items:center;min-width:0;border-radius:11px}
+figure:nth-child(2) .pair a{background:#f6f0fe}
+.pair img{display:block;width:100%;height:auto}.faces img{aspect-ratio:1}.pair a:hover{box-shadow:0 0 0 2px #7586f8;z-index:1}
+body.dark .pair a{background:#1e2741}
+.links{justify-content:space-between;margin-top:12px;gap:6px}#dark{cursor:pointer}.links a{background:#f4f6fb;font-size:13px;box-shadow:none;flex:1 0 80px;text-align:center;white-space:nowrap;padding:10px 5px}
+footer{margin-top:20px;color:#667596;font-size:13px}
+@media(max-width:950px){article{grid-template-columns:1fr}nav{flex-wrap:nowrap;overflow-x:auto;padding:3px 3px 9px}main{padding:20px 12px}nav button{min-width:122px}figure{padding:10px}.tools{font-size:13px;gap:6px}section{gap:4px;align-items:start;flex-direction:column}}
 </style></head>
-<body><main><header><h1>NewBing & Copilot</h1><small>换装图集　/　点击单图保存透明 PNG</small></header>
-<nav id="looks"></nav>
-<nav><button id="clean">无字表情</button><button id="sticker">中文贴纸</button><button id="dark">深色底预览</button><input id="search" placeholder="搜索表情或台词" type="search" aria-label="搜索表情或台词"></nav>
-<section><aside><h2 id="title"></h2><p id="role"></p><img id="hero" alt="角色全身立绘"><a id="save">保存全身立绘</a><a id="sheet">保存十二格母版</a></aside><div id="tiles"></div></section>
-</main><script>
-const sets=__SETS__,roles=__ROLES__,$=id=>document.getElementById(id);
-let current=0,mode='sticker';
-function bind(a,path,name){a.href=path;a.download=name+'_'+path.split('/').pop()}
-function draw(){
- let s=sets[current],name=s.role+'_'+s.title,r=roles[s.role];
- document.body.style.setProperty('--ink',r.color);document.body.style.setProperty('--tint',r.light);
- $('hero').src=s.portrait;$('title').textContent=s.title;$('role').textContent=s.role;
- bind($('save'),s.portrait,name);bind($('sheet'),s.source,name);
- Array.from($('looks').children).forEach((v,i)=>v.setAttribute('aria-pressed',i===current));
- for(const v of ['clean','sticker'])$(v).setAttribute('aria-pressed',mode===v);
- $('tiles').replaceChildren();
- for(const p of s.items){
-  if(!(p.expression+p.caption).includes($('search').value.trim()))continue;
-  const a=document.createElement('a'),img=new Image(),box=document.createElement('div');
-  img.src=p[mode];img.alt=p.expression;box.append(img);a.append(box,mode==='clean'?p.expression:p.caption);
-  bind(a,p[mode],name+'_'+mode);$('tiles').append(a)
- }
- if(!$('tiles').childElementCount)$('tiles').textContent='这套服装里没有匹配的表情。';
+<body><main>
+<header><div><strong>EPISODE COLLECTION　/　10 — 15 + SP</strong><h1>NewBing <span>×</span> Copilot</h1></div>
+<div class="tools"><a href="preview/wardrobe.png" target="_blank">分集立绘</a><a href="preview/expressions.png" target="_blank">表情总览</a><button id="dark" aria-pressed="false">深色底</button></div></header>
+<nav aria-label="选择剧集"></nav>
+<section><h2></h2><small>点击保存原图或透明表情　·　左右方向键切换造型</small></section>
+<article></article><footer><span>18 张全身立绘　 /　216 张无字表情</span><span>表情按从左至右、从上至下排列　·　悬停可查看名称</span></footer>
+</main>
+<script>
+const {episodes,entries}=__DATA__;
+const $=s=>document.querySelector(s);
+let current=0;
+function tag(t,cls,text){const el=document.createElement(t);if(cls)el.className=cls;if(text)el.textContent=text;return el}
+function save(path,name,label,image=false){
+ const a=tag('a');a.href=path;a.download=name+'.'+path.split('.').pop();a.title=label;
+ if(image){let img=tag('img');img.src=path;img.alt=label;a.append(img)}else a.textContent=label;
+ return a;
 }
-sets.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s.role+' · '+s.title;b.onclick=()=>{current=i;$('search').value='';draw()};$('looks').append(b)});
-for(const v of ['clean','sticker'])$(v).onclick=()=>{mode=v;draw()};
-$('dark').onclick=()=>$('dark').setAttribute('aria-pressed',$('tiles').classList.toggle('dark'));
-$('search').oninput=draw;draw();
+function show(){
+ const index=episodes.findIndex(e=>e.key===location.hash.slice(1));
+ current=index<0?0:index;
+ const ep=episodes[current];$('h2').textContent=ep.title;
+ Array.from($('nav').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===current));
+ $('article').replaceChildren();
+ for(const p of entries.filter(e=>e.episode===ep.key)){
+  const name=ep.number+'_'+p.role+'_'+p.costume;
+  const fig=tag('figure'),info=tag('figcaption','',p.role),pair=tag('div','pair'),faces=tag('div','faces'),links=tag('div','links');
+  info.append(tag('em','',p.costume));
+  for(const f of p.items)faces.append(save(f.file,name+'_'+f.id+'_'+f.expression,f.expression,true));
+  const hero=save(p.portrait,name,p.costume,true);if(ep.folder==='original')hero.style.background='#fff';pair.append(hero,faces);
+  links.append(save(p.portrait,name,'全身立绘'),save(p.sheet,name+'_12','十二格表情'),save(p.atlas,name+'_atlas','原始母版'));
+  links.append(save(p.square,name+'_方','方形头像'),save(p.circle,name+'_圆','圆形头像'));
+  if(p.overlay)links.append(save(p.overlay,name+'_16x9','横屏立绘'));
+  fig.append(info,pair,links);$('article').append(fig);
+ }
+}
+episodes.forEach(ep=>{
+ const b=tag('button'),s=ep.title.split(' · ');
+ b.append(tag('b','',ep.number==='00'?'ORIGINAL':ep.number==='SP'?'特别篇':'EP '+ep.number),tag('span','',ep.folder==='elevator'?'电梯 · '+s[1]:s[0]));
+ b.onclick=()=>location.hash=ep.key;$('nav').append(b);
+});
+window.addEventListener('hashchange',show);
+window.addEventListener('keydown',ev=>{if(!ev.altKey&&!ev.ctrlKey&&['ArrowLeft','ArrowRight'].includes(ev.key)){location.hash=episodes[(current+(ev.key==='ArrowLeft'?-1:1)+episodes.length)%episodes.length].key}});
+$('#dark').onclick=()=>$('#dark').setAttribute('aria-pressed',document.body.classList.toggle('dark'));
+show();
 </script></body></html>

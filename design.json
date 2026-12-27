@@ -1,42 +1,118 @@
 {
-  "roles": {
-    "NewBing": {
-      "color": "#1956bb",
-      "light": "#def0ff",
-      "looks": {
-        "weekend": "蓝调信使",
-        "starlight": "星轨指挥官"
-      },
-      "captions": {
-        "weekend": "收到！|笑死我了|我就知道|不许反悔|真的会谢|还有这事？|你认真的？|我查一下|找到啦！|信息超载|手滑了|下班啦",
-        "starlight": "准备就绪|好耶！|稳稳拿下|谁抢拍了|我的节奏…|又要返场？|全场安静|容我想想|完美配合|跟不上了|失误失误|中场休息"
-      }
-    },
-    "Copilot": {
-      "color": "#7440af",
-      "light": "#f4e8ff",
-      "looks": {
-        "weekend": "雏菊手帐",
-        "starlight": "月光奏鸣曲"
-      },
-      "captions": {
-        "weekend": "在呢|太好笑啦|拿捏了|我生气了|呜呜呜|真的假的|就这？|让我想想|灵感来了|脑袋打结|被发现了|先眯一会",
-        "starlight": "请多指教|开心加倍|小菜一碟|不想加班|破防了|到我了？|无话可说|下一首呢|再来一首|弹懵了|有点紧张|晚安啦"
-      }
-    }
-  },
   "emotions": [
     "常态",
-    "大笑",
+    "开心",
     "得意",
     "生气",
-    "流泪",
+    "伤心",
     "震惊",
     "无语",
     "思考",
-    "星星眼",
-    "眩晕",
-    "尴尬",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
     "犯困"
+  ],
+  "episodes": [
+    {
+      "key": "00-original",
+      "number": "00",
+      "title": "原版",
+      "folder": "original",
+      "cast": {
+        "NewBing": "原版制服",
+        "Copilot": "原版制服"
+      },
+      "options": {
+        "NewBing": {
+          "columns": 4,
+          "facesOnly": true
+        },
+        "Copilot": {
+          "columns": 4,
+          "facesOnly": true
+        }
+      }
+    },
+    {
+      "key": "10-battle",
+      "number": "10",
+      "title": "纸上谈兵",
+      "folder": "battle",
+      "cast": {
+        "NewBing": "沙盘主帅",
+        "Copilot": "战术参谋"
+      }
+    },
+    {
+      "key": "11-boomerang",
+      "number": "11",
+      "title": "回旋镖大作战",
+      "folder": "boomerang",
+      "cast": {
+        "NewBing": "疾风投手",
+        "Copilot": "虹弧飞手"
+      }
+    },
+    {
+      "key": "12-team",
+      "number": "12",
+      "title": "回旋镖团队赛",
+      "folder": "boomerang-team",
+      "cast": {
+        "NewBing": "蓝队队长",
+        "Copilot": "红队队长"
+      }
+    },
+    {
+      "key": "13-soccer",
+      "number": "13",
+      "title": "训练 AI 踢足球",
+      "folder": "soccer-train",
+      "cast": {
+        "NewBing": "蓝锋前锋",
+        "Copilot": "虹彩门将"
+      }
+    },
+    {
+      "key": "14-plaid",
+      "number": "14A",
+      "title": "电梯埋雷 · 老员工",
+      "folder": "elevator",
+      "cast": {
+        "NewBing": "蓝格老员工",
+        "Copilot": "红格老员工"
+      }
+    },
+    {
+      "key": "14-suit",
+      "number": "14B",
+      "title": "电梯埋雷 · 新人",
+      "folder": "elevator",
+      "cast": {
+        "NewBing": "新人排查员",
+        "Copilot": "新人审核员"
+      }
+    },
+    {
+      "key": "15-wulin",
+      "number": "15",
+      "title": "武林大会",
+      "folder": "fight",
+      "cast": {
+        "NewBing": "青锋剑客",
+        "Copilot": "流云拳师"
+      }
+    },
+    {
+      "key": "SP-generals",
+      "number": "SP",
+      "title": "名将杀 · 特别篇",
+      "folder": "mingjiangsha",
+      "cast": {
+        "NewBing": "白羽军师",
+        "Copilot": "凤翎女将"
+      }
+    }
   ]
 }
