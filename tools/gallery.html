@@ -36,6 +36,20 @@ label>span{position:absolute;left:15px;display:flex;align-items:center;gap:7px;f
 label>svg{position:absolute;right:13px;pointer-events:none;color:var(--muted);width:16px}
 select{appearance:none;min-width:0;width:100%;padding:14px 32px 14px 87px;text-overflow:ellipsis;font-size:.9375rem;font-weight:600;border-radius:12px}
 .reset{padding:10px}
+.seasons{display:flex;align-items:center;gap:8px;margin:18px 0 0}
+.seasons:not([hidden])+.filters{margin-top:14px}
+.seasons button{padding:7px 14px;gap:6px;white-space:nowrap;min-height:38px;color:var(--fg);background:white;border:1px solid var(--line);border-radius:10px;font-size:.9rem;font-weight:500}
+.seasons svg{color:var(--mark,var(--accent));width:17px;height:17px}
+.seasons button:first-child{font-weight:650;color:var(--accent)}
+.seasons button:hover{border-color:#9d91ed;background:#f1eeff}
+.seasons button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.seasons button[aria-pressed=true] svg{color:inherit}
+@media(max-width:540px){
+ .seasons{gap:5px;display:grid;grid-template-columns:1.8fr repeat(4,1fr)}
+ .seasons button{padding:7px 0;font-size:.85rem;gap:4px}
+ .seasons button:not(:first-child) svg{display:none}
+}
+@media(max-width:360px){.seasons svg{display:none}}
 .toolbar{margin-bottom:16px}
 .views{display:flex;gap:3px;padding:4px;border-radius:11px;background:#e9ebf3}
 .views button{padding:6px 15px;border-radius:8px;white-space:nowrap}
@@ -104,6 +118,13 @@ pre{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f6fc
 <main class="wrap">
 <section id="library">
 <div class="bar"><h1>角色素材库</h1><div id="total"></div></div>
+<div class="seasons" id="seasons" role="group" aria-label="四季系列筛选" hidden>
+<button data-season="@seasons" data-icon="theme">四季系列</button>
+<button data-season="春季" data-icon="spring" style="--mark:#ca4c81">春季</button>
+<button data-season="夏季" data-icon="summer" style="--mark:#ce7a09">夏季</button>
+<button data-season="秋季" data-icon="autumn" style="--mark:#be5631">秋季</button>
+<button data-season="冬季" data-icon="winter" style="--mark:#247cc5">冬季</button>
+</div>
 <div class="filters" id="filters"><button id="reset" class="reset" data-icon="reset">重置</button></div>
 <div class="toolbar">
 <div class="views"><button data-view="pair" data-icon="grid">立绘与表情</button><button data-view="portraits" data-icon="portrait">全身立绘</button><button data-view="avatars" data-icon="person">头像</button></div>
@@ -136,6 +157,10 @@ const data=__DATA__;
 const {entries,repository,web}=data;
 const $=id=>document.getElementById(id);
 const icons={
+ spring:'M12 6C8-1 2 5 6 10c-8 0-5 9 1 7-1 7 9 7 9 0 7 2 9-7 2-7 4-5-2-11-6-4Z M14.5 12a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0',
+ summer:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0 M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4',
+ autumn:'M5 18C-2 4 15 7 20 2c2 11-1 21-15 16Z M2 22l13-12 M9 15v-4m0 4h5',
+ winter:'M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7 M9 4l3 3 3-3M9 20l3-3 3 3M4 11l4-1-1-4m10 12-1-4 4-1M4 13l4 1-1 4M17 6l-1 4 4 1',
  person:'M20 21a8 8 0 0 0-16 0 M16 7a4 4 0 1 0-8 0a4 4 0 1 0 8 0',
  portrait:'M5 2h14v20H5z M9 18c0-5 6-5 6 0 M14.5 9a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0',
  outfit:'M8 3 2 6l2 6 3-1v10h10V11l3 1 2-6-6-3a4 4 0 0 1-8 0Z',
@@ -179,7 +204,19 @@ for(const [num,label] of [[roles.length,'位角色'],[entries.length,'套造型'
 }
 const defaults={role:'',theme:'',outfit:values(entries,'outfit').includes(data.defaultOutfit)?data.defaultOutfit:'',emotion:'',view:'pair',bg:'light'};
 let state={},slides=[],cursor=0;
-function match(p,s){return (!s.role||p.role===s.role)&&(!s.outfit||s.outfit===p.outfit)&&(!s.theme||s.theme==='@custom'&&p.dir.startsWith('characters/')||p.theme===s.theme)&&(!s.emotion||p.items.some(f=>f.expression===s.emotion))}
+const seasons=['春季','夏季','秋季','冬季'];
+function match(p,s){
+ const theme=s.theme==='@seasons'?seasons.includes(p.theme):
+  s.theme==='@custom'?p.dir.startsWith('characters/')&&!seasons.includes(p.theme):
+  !s.theme||p.theme===s.theme;
+ return theme&&(!s.role||p.role===s.role)&&(!s.outfit||s.outfit===p.outfit)&&(!s.emotion||p.items.some(f=>f.expression===s.emotion));
+}
+function seasonal(theme){return theme==='@seasons'||seasons.includes(theme)}
+function filtered(list,query){
+ const result=list.filter(p=>match(p,query));
+ if(seasonal(query.theme))result.sort((a,b)=>seasons.indexOf(a.theme)-seasons.indexOf(b.theme)||roles.indexOf(a.role)-roles.indexOf(b.role));
+ return result;
+}
 function change(k,v){
  state[k]=v;
  if(k==='theme')state.outfit='';
@@ -196,6 +233,7 @@ function read(){
  const hash=location.hash.slice(1),q=new URLSearchParams(hash);
  state={...defaults};
  for(const key of Object.keys(state))if(q.has(key))state[key]=q.get(key);
+ if(q.has('theme')&&!q.has('outfit'))state.outfit='';
  const old=entries.find(p=>p.episode===hash);
  if(old)state.outfit=old.outfit;
  if(!entries.some(p=>match(p,state)))state={...defaults};
@@ -262,14 +300,28 @@ function card(p){
 }
 function draw(save=true){
  const byRole=entries.filter(p=>match(p,{role:state.role}));
+ const available=seasons.filter(theme=>byRole.some(p=>p.theme===theme));
+ $('seasons').hidden=!available.length;
+ listen('[data-season]',b=>{
+  b.hidden=b.dataset.season!=='@seasons'&&!available.includes(b.dataset.season);
+  b.setAttribute('aria-pressed',String(state.theme===b.dataset.season));
+ });
  for(const [k,select] of Object.entries(choices)){
-  const list=values(k==='role'?entries:k==='emotion'?entries.filter(p=>match(p,{...state,emotion:''})):byRole,k);
+  let scope=byRole;
+  if(k==='role')scope=entries;
+  if(k==='emotion')scope=entries.filter(p=>match(p,{...state,emotion:''}));
+  if(k==='outfit'&&seasonal(state.theme))scope=filtered(byRole,{theme:state.theme});
+  let list=values(scope,k);
   select.replaceChildren(new Option('全部'+fields[k],''));
-  if(k==='theme'&&byRole.some(p=>p.dir.startsWith('characters/')))select.append(new Option('自定义合集','@custom'));
+  if(k==='theme'){
+   if(available.length)select.append(new Option('四季系列','@seasons'));
+   if(byRole.some(p=>match(p,{theme:'@custom'})))select.append(new Option('自定义合集','@custom'));
+   list=[...available,...list.filter(t=>!seasons.includes(t))];
+  }
   for(const val of list)select.append(new Option(val,val));
   select.value=state[k];
  }
- const cards=$('cards'),current=entries.filter(p=>match(p,state));
+ const cards=$('cards'),current=filtered(entries,state);
  cards.className=state.view+(state.view==='pair'&&state.emotion?' single':'');
  slides=[];cards.replaceChildren(...current.map(card));
  if(!current.length)cards.append(el('p','','尚未收录素材。请查看制作指南。'));
@@ -282,6 +334,7 @@ function guide(show){
  $('manual').setAttribute('aria-pressed',String(show));$('browse').setAttribute('aria-pressed',String(!show));
  $('library').hidden=show;$('guide').hidden=!show;
 }
+listen('[data-season]',b=>b.onclick=()=>change('theme',b.dataset.season));
 $('manual').onclick=()=>guide(true);$('browse').onclick=()=>guide(false);
 $('reset').onclick=()=>{state={...defaults};draw()};
 $('home').onclick=e=>{e.preventDefault();guide(false);$('reset').onclick()};
