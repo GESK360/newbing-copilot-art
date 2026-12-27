@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Copilot/spring",
+  "episode": "characters/Copilot/spring",
+  "role": "Copilot",
+  "costume": "樱花花房",
+  "outfit": "樱花花房",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/Copilot/spring/master.png",
+  "sha256": "BA105429AEE0FB802BC057A9B417BCB589267CA34310152F2448A9D0FACAD119",
+  "atlases": [
+    "characters/Copilot/spring/atlas.png"
+  ],
+  "atlas": "characters/Copilot/spring/atlas.png",
+  "prompts": [
+    "characters/Copilot/spring/portrait.txt",
+    "characters/Copilot/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Copilot/spring/expressions/01_常态.png",
+      "bounds": [
+        15,
+        5,
+        347,
+        344
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Copilot/spring/expressions/02_开心.png",
+      "bounds": [
+        377,
+        5,
+        709,
+        343
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Copilot/spring/expressions/03_得意.png",
+      "bounds": [
+        738,
+        5,
+        1070,
+        343
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Copilot/spring/expressions/04_生气.png",
+      "bounds": [
+        1100,
+        6,
+        1433,
+        343
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Copilot/spring/expressions/05_伤心.png",
+      "bounds": [
+        15,
+        367,
+        347,
+        706
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Copilot/spring/expressions/06_震惊.png",
+      "bounds": [
+        377,
+        367,
+        709,
+        706
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Copilot/spring/expressions/07_无语.png",
+      "bounds": [
+        738,
+        367,
+        1071,
+        706
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Copilot/spring/expressions/08_思考.png",
+      "bounds": [
+        1100,
+        367,
+        1433,
+        706
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Copilot/spring/expressions/09_流口水.png",
+      "bounds": [
+        14,
+        729,
+        347,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Copilot/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        376,
+        735,
+        709,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Copilot/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        738,
+        729,
+        1071,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Copilot/spring/expressions/12_犯困.png",
+      "bounds": [
+        1100,
+        729,
+        1433,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Copilot/spring/overlay.png",
+  "square": "characters/Copilot/spring/头像_方.png",
+  "circle": "characters/Copilot/spring/头像_圆.png",
+  "sheet": "characters/Copilot/spring/sheet.png"
+}

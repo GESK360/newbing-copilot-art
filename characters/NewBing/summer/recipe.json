@@ -1,0 +1,25 @@
+{
+  "role": "NewBing",
+  "outfit": "海风水手装",
+  "theme": "夏季",
+  "identity": "NewBing has side-parted sleek long ice-blue hair to her waist with cool periwinkle shadows, purple amethyst eyes, a shiny angular dark-blue Bing b-shaped hair barrette at her temple on VIEWER RIGHT and the original black headset with four colored squares and short black boom microphone reaching her cheek on VIEWER LEFT. Both the mic and clip are essential. No top loop, no rainbow hair.",
+  "clothes": "白色海军领短袖上衣、珊瑚红领结、深蓝阔腿裤、柠檬汽水",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

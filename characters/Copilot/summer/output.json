@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Copilot/summer",
+  "episode": "characters/Copilot/summer",
+  "role": "Copilot",
+  "costume": "向日葵假日",
+  "outfit": "向日葵假日",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Copilot/summer/master.png",
+  "sha256": "175C2A697B744B8345973756F6BD02CEA3DF1C189E572A27E2645CD23E9DDA81",
+  "atlases": [
+    "characters/Copilot/summer/atlas.png"
+  ],
+  "atlas": "characters/Copilot/summer/atlas.png",
+  "prompts": [
+    "characters/Copilot/summer/portrait.txt",
+    "characters/Copilot/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Copilot/summer/expressions/01_常态.png",
+      "bounds": [
+        6,
+        2,
+        356,
+        347
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Copilot/summer/expressions/02_开心.png",
+      "bounds": [
+        369,
+        2,
+        718,
+        347
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Copilot/summer/expressions/03_得意.png",
+      "bounds": [
+        730,
+        2,
+        1080,
+        347
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Copilot/summer/expressions/04_生气.png",
+      "bounds": [
+        1093,
+        2,
+        1442,
+        347
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Copilot/summer/expressions/05_伤心.png",
+      "bounds": [
+        22,
+        364,
+        355,
+        709
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Copilot/summer/expressions/06_震惊.png",
+      "bounds": [
+        374,
+        364,
+        714,
+        710
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Copilot/summer/expressions/07_无语.png",
+      "bounds": [
+        732,
+        364,
+        1079,
+        709
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Copilot/summer/expressions/08_思考.png",
+      "bounds": [
+        1095,
+        364,
+        1441,
+        709
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Copilot/summer/expressions/09_流口水.png",
+      "bounds": [
+        10,
+        726,
+        355,
+        1071
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Copilot/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        377,
+        729,
+        714,
+        1071
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Copilot/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        734,
+        726,
+        1079,
+        1071
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Copilot/summer/expressions/12_犯困.png",
+      "bounds": [
+        1098,
+        726,
+        1440,
+        1071
+      ]
+    }
+  ],
+  "overlay": "characters/Copilot/summer/overlay.png",
+  "square": "characters/Copilot/summer/头像_方.png",
+  "circle": "characters/Copilot/summer/头像_圆.png",
+  "sheet": "characters/Copilot/summer/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/NewBing/spring",
+  "episode": "characters/NewBing/spring",
+  "role": "NewBing",
+  "costume": "青柠春雨",
+  "outfit": "青柠春雨",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/NewBing/spring/master.png",
+  "sha256": "01BA124C8248C1EBD712DA1D198176D3BF9D086E31CC918553CD99ACC81780A4",
+  "atlases": [
+    "characters/NewBing/spring/atlas.png"
+  ],
+  "atlas": "characters/NewBing/spring/atlas.png",
+  "prompts": [
+    "characters/NewBing/spring/portrait.txt",
+    "characters/NewBing/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/NewBing/spring/expressions/01_常态.png",
+      "bounds": [
+        12,
+        11,
+        350,
+        338
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/NewBing/spring/expressions/02_开心.png",
+      "bounds": [
+        374,
+        11,
+        712,
+        338
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/NewBing/spring/expressions/03_得意.png",
+      "bounds": [
+        736,
+        11,
+        1074,
+        338
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/NewBing/spring/expressions/04_生气.png",
+      "bounds": [
+        1098,
+        11,
+        1436,
+        338
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/NewBing/spring/expressions/05_伤心.png",
+      "bounds": [
+        12,
+        373,
+        350,
+        700
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/NewBing/spring/expressions/06_震惊.png",
+      "bounds": [
+        374,
+        373,
+        712,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/NewBing/spring/expressions/07_无语.png",
+      "bounds": [
+        736,
+        373,
+        1074,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/NewBing/spring/expressions/08_思考.png",
+      "bounds": [
+        1098,
+        373,
+        1436,
+        700
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/NewBing/spring/expressions/09_流口水.png",
+      "bounds": [
+        12,
+        735,
+        350,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/NewBing/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        374,
+        730,
+        712,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/NewBing/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        736,
+        735,
+        1074,
+        1063
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/NewBing/spring/expressions/12_犯困.png",
+      "bounds": [
+        1098,
+        735,
+        1436,
+        1063
+      ]
+    }
+  ],
+  "overlay": "characters/NewBing/spring/overlay.png",
+  "square": "characters/NewBing/spring/头像_方.png",
+  "circle": "characters/NewBing/spring/头像_圆.png",
+  "sheet": "characters/NewBing/spring/sheet.png"
+}

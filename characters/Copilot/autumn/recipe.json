@@ -1,0 +1,25 @@
+{
+  "role": "Copilot",
+  "outfit": "银杏书语",
+  "theme": "秋季",
+  "identity": "Copilot has luminous violet eyes, feathered center bangs, one VERY distinct large raised LOOP of hair above her head, interlocking rainbow ribbon barrette on VIEWER RIGHT, and airy knee-length hair with wide sweeping flowing curls in the original gradient from sky blue crown through lavender midtones into aqua, lemon yellow and pastel pink tips. Keep her rainbow hair and loop fully visible. NO microphone or headset.",
+  "clothes": "芥末黄麻花毛衣、象牙白衬衫领、墨绿丝带、红棕色长裙、精装书",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

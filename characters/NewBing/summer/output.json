@@ -1,0 +1,158 @@
+{
+  "dir": "characters/NewBing/summer",
+  "episode": "characters/NewBing/summer",
+  "role": "NewBing",
+  "costume": "海风水手装",
+  "outfit": "海风水手装",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/NewBing/summer/master.png",
+  "sha256": "4FC09DEA6336139F0387517BD044C7FB6A4B1FA1793345F02677BA72941A75EB",
+  "atlases": [
+    "characters/NewBing/summer/atlas.png"
+  ],
+  "atlas": "characters/NewBing/summer/atlas.png",
+  "prompts": [
+    "characters/NewBing/summer/portrait.txt",
+    "characters/NewBing/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/NewBing/summer/expressions/01_常态.png",
+      "bounds": [
+        11,
+        11,
+        356,
+        347
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/NewBing/summer/expressions/02_开心.png",
+      "bounds": [
+        372,
+        10,
+        717,
+        347
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/NewBing/summer/expressions/03_得意.png",
+      "bounds": [
+        734,
+        10,
+        1080,
+        347
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/NewBing/summer/expressions/04_生气.png",
+      "bounds": [
+        1096,
+        10,
+        1441,
+        347
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/NewBing/summer/expressions/05_伤心.png",
+      "bounds": [
+        10,
+        372,
+        356,
+        709
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/NewBing/summer/expressions/06_震惊.png",
+      "bounds": [
+        372,
+        372,
+        717,
+        709
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/NewBing/summer/expressions/07_无语.png",
+      "bounds": [
+        734,
+        372,
+        1079,
+        709
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/NewBing/summer/expressions/08_思考.png",
+      "bounds": [
+        1096,
+        372,
+        1441,
+        709
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/NewBing/summer/expressions/09_流口水.png",
+      "bounds": [
+        10,
+        735,
+        356,
+        1071
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/NewBing/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        372,
+        736,
+        717,
+        1071
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/NewBing/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        734,
+        735,
+        1080,
+        1071
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/NewBing/summer/expressions/12_犯困.png",
+      "bounds": [
+        1096,
+        735,
+        1441,
+        1071
+      ]
+    }
+  ],
+  "overlay": "characters/NewBing/summer/overlay.png",
+  "square": "characters/NewBing/summer/头像_方.png",
+  "circle": "characters/NewBing/summer/头像_圆.png",
+  "sheet": "characters/NewBing/summer/sheet.png"
+}

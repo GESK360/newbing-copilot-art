@@ -2922,6 +2922,322 @@
     "size": 768
   },
   {
+    "dir": "characters/Copilot/autumn",
+    "episode": "characters/Copilot/autumn",
+    "role": "Copilot",
+    "costume": "银杏书语",
+    "outfit": "银杏书语",
+    "theme": "秋季",
+    "title": "秋季",
+    "portrait": "characters/Copilot/autumn/master.png",
+    "sha256": "48017B585FB147CC642E1135E88F0C038A0E01E2F24000AA8A0325BD6D94FE0B",
+    "atlases": [
+      "characters/Copilot/autumn/atlas.png"
+    ],
+    "atlas": "characters/Copilot/autumn/atlas.png",
+    "prompts": [
+      "characters/Copilot/autumn/portrait.txt",
+      "characters/Copilot/autumn/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Copilot/autumn/expressions/01_常态.png",
+        "bounds": [
+          12,
+          0,
+          350,
+          349
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Copilot/autumn/expressions/02_开心.png",
+        "bounds": [
+          374,
+          0,
+          712,
+          349
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Copilot/autumn/expressions/03_得意.png",
+        "bounds": [
+          736,
+          0,
+          1074,
+          349
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Copilot/autumn/expressions/04_生气.png",
+        "bounds": [
+          1098,
+          0,
+          1436,
+          349
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Copilot/autumn/expressions/05_伤心.png",
+        "bounds": [
+          12,
+          363,
+          350,
+          711
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Copilot/autumn/expressions/06_震惊.png",
+        "bounds": [
+          374,
+          363,
+          712,
+          712
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Copilot/autumn/expressions/07_无语.png",
+        "bounds": [
+          736,
+          363,
+          1074,
+          711
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Copilot/autumn/expressions/08_思考.png",
+        "bounds": [
+          1098,
+          363,
+          1436,
+          712
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Copilot/autumn/expressions/09_流口水.png",
+        "bounds": [
+          12,
+          725,
+          350,
+          1073
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Copilot/autumn/expressions/10_头顶铁盆.png",
+        "bounds": [
+          374,
+          729,
+          712,
+          1073
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Copilot/autumn/expressions/11_尴尬地笑.png",
+        "bounds": [
+          736,
+          726,
+          1074,
+          1073
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Copilot/autumn/expressions/12_犯困.png",
+        "bounds": [
+          1098,
+          726,
+          1436,
+          1073
+        ]
+      }
+    ],
+    "overlay": "characters/Copilot/autumn/overlay.png",
+    "square": "characters/Copilot/autumn/头像_方.png",
+    "circle": "characters/Copilot/autumn/头像_圆.png",
+    "sheet": "characters/Copilot/autumn/sheet.png"
+  },
+  {
+    "dir": "characters/Copilot/spring",
+    "episode": "characters/Copilot/spring",
+    "role": "Copilot",
+    "costume": "樱花花房",
+    "outfit": "樱花花房",
+    "theme": "春季",
+    "title": "春季",
+    "portrait": "characters/Copilot/spring/master.png",
+    "sha256": "BA105429AEE0FB802BC057A9B417BCB589267CA34310152F2448A9D0FACAD119",
+    "atlases": [
+      "characters/Copilot/spring/atlas.png"
+    ],
+    "atlas": "characters/Copilot/spring/atlas.png",
+    "prompts": [
+      "characters/Copilot/spring/portrait.txt",
+      "characters/Copilot/spring/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Copilot/spring/expressions/01_常态.png",
+        "bounds": [
+          15,
+          5,
+          347,
+          344
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Copilot/spring/expressions/02_开心.png",
+        "bounds": [
+          377,
+          5,
+          709,
+          343
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Copilot/spring/expressions/03_得意.png",
+        "bounds": [
+          738,
+          5,
+          1070,
+          343
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Copilot/spring/expressions/04_生气.png",
+        "bounds": [
+          1100,
+          6,
+          1433,
+          343
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Copilot/spring/expressions/05_伤心.png",
+        "bounds": [
+          15,
+          367,
+          347,
+          706
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Copilot/spring/expressions/06_震惊.png",
+        "bounds": [
+          377,
+          367,
+          709,
+          706
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Copilot/spring/expressions/07_无语.png",
+        "bounds": [
+          738,
+          367,
+          1071,
+          706
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Copilot/spring/expressions/08_思考.png",
+        "bounds": [
+          1100,
+          367,
+          1433,
+          706
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Copilot/spring/expressions/09_流口水.png",
+        "bounds": [
+          14,
+          729,
+          347,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Copilot/spring/expressions/10_头顶铁盆.png",
+        "bounds": [
+          376,
+          735,
+          709,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Copilot/spring/expressions/11_尴尬地笑.png",
+        "bounds": [
+          738,
+          729,
+          1071,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Copilot/spring/expressions/12_犯困.png",
+        "bounds": [
+          1100,
+          729,
+          1433,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Copilot/spring/overlay.png",
+    "square": "characters/Copilot/spring/头像_方.png",
+    "circle": "characters/Copilot/spring/头像_圆.png",
+    "sheet": "characters/Copilot/spring/sheet.png"
+  },
+  {
     "dir": "characters/Copilot/starlight",
     "episode": "characters/Copilot/starlight",
     "role": "Copilot",
@@ -3078,6 +3394,164 @@
     "square": "characters/Copilot/starlight/头像_方.png",
     "circle": "characters/Copilot/starlight/头像_圆.png",
     "sheet": "characters/Copilot/starlight/sheet.png"
+  },
+  {
+    "dir": "characters/Copilot/summer",
+    "episode": "characters/Copilot/summer",
+    "role": "Copilot",
+    "costume": "向日葵假日",
+    "outfit": "向日葵假日",
+    "theme": "夏季",
+    "title": "夏季",
+    "portrait": "characters/Copilot/summer/master.png",
+    "sha256": "175C2A697B744B8345973756F6BD02CEA3DF1C189E572A27E2645CD23E9DDA81",
+    "atlases": [
+      "characters/Copilot/summer/atlas.png"
+    ],
+    "atlas": "characters/Copilot/summer/atlas.png",
+    "prompts": [
+      "characters/Copilot/summer/portrait.txt",
+      "characters/Copilot/summer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Copilot/summer/expressions/01_常态.png",
+        "bounds": [
+          6,
+          2,
+          356,
+          347
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Copilot/summer/expressions/02_开心.png",
+        "bounds": [
+          369,
+          2,
+          718,
+          347
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Copilot/summer/expressions/03_得意.png",
+        "bounds": [
+          730,
+          2,
+          1080,
+          347
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Copilot/summer/expressions/04_生气.png",
+        "bounds": [
+          1093,
+          2,
+          1442,
+          347
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Copilot/summer/expressions/05_伤心.png",
+        "bounds": [
+          22,
+          364,
+          355,
+          709
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Copilot/summer/expressions/06_震惊.png",
+        "bounds": [
+          374,
+          364,
+          714,
+          710
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Copilot/summer/expressions/07_无语.png",
+        "bounds": [
+          732,
+          364,
+          1079,
+          709
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Copilot/summer/expressions/08_思考.png",
+        "bounds": [
+          1095,
+          364,
+          1441,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Copilot/summer/expressions/09_流口水.png",
+        "bounds": [
+          10,
+          726,
+          355,
+          1071
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Copilot/summer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          377,
+          729,
+          714,
+          1071
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Copilot/summer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          734,
+          726,
+          1079,
+          1071
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Copilot/summer/expressions/12_犯困.png",
+        "bounds": [
+          1098,
+          726,
+          1440,
+          1071
+        ]
+      }
+    ],
+    "overlay": "characters/Copilot/summer/overlay.png",
+    "square": "characters/Copilot/summer/头像_方.png",
+    "circle": "characters/Copilot/summer/头像_圆.png",
+    "sheet": "characters/Copilot/summer/sheet.png"
   },
   {
     "dir": "characters/Copilot/weekend",
@@ -3396,6 +3870,322 @@
     "sheet": "characters/Copilot/winter/sheet.png"
   },
   {
+    "dir": "characters/NewBing/autumn",
+    "episode": "characters/NewBing/autumn",
+    "role": "NewBing",
+    "costume": "枫糖侦探",
+    "outfit": "枫糖侦探",
+    "theme": "秋季",
+    "title": "秋季",
+    "portrait": "characters/NewBing/autumn/master.png",
+    "sha256": "91A87C1FD71C1E58373D0C6941D253CF79295CC8B05C6BB54AB7F9C16DA06B83",
+    "atlases": [
+      "characters/NewBing/autumn/atlas.png"
+    ],
+    "atlas": "characters/NewBing/autumn/atlas.png",
+    "prompts": [
+      "characters/NewBing/autumn/portrait.txt",
+      "characters/NewBing/autumn/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/NewBing/autumn/expressions/01_常态.png",
+        "bounds": [
+          31,
+          2,
+          366,
+          339
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/NewBing/autumn/expressions/02_开心.png",
+        "bounds": [
+          387,
+          3,
+          721,
+          339
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/NewBing/autumn/expressions/03_得意.png",
+        "bounds": [
+          739,
+          4,
+          1070,
+          339
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/NewBing/autumn/expressions/04_生气.png",
+        "bounds": [
+          1087,
+          3,
+          1418,
+          339
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/NewBing/autumn/expressions/05_伤心.png",
+        "bounds": [
+          30,
+          362,
+          365,
+          699
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/NewBing/autumn/expressions/06_震惊.png",
+        "bounds": [
+          389,
+          362,
+          722,
+          699
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/NewBing/autumn/expressions/07_无语.png",
+        "bounds": [
+          740,
+          363,
+          1071,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/NewBing/autumn/expressions/08_思考.png",
+        "bounds": [
+          1088,
+          363,
+          1425,
+          700
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/NewBing/autumn/expressions/09_流口水.png",
+        "bounds": [
+          31,
+          726,
+          369,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/NewBing/autumn/expressions/10_头顶铁盆.png",
+        "bounds": [
+          388,
+          715,
+          723,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/NewBing/autumn/expressions/11_尴尬地笑.png",
+        "bounds": [
+          739,
+          726,
+          1072,
+          1063
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/NewBing/autumn/expressions/12_犯困.png",
+        "bounds": [
+          1087,
+          727,
+          1426,
+          1063
+        ]
+      }
+    ],
+    "overlay": "characters/NewBing/autumn/overlay.png",
+    "square": "characters/NewBing/autumn/头像_方.png",
+    "circle": "characters/NewBing/autumn/头像_圆.png",
+    "sheet": "characters/NewBing/autumn/sheet.png"
+  },
+  {
+    "dir": "characters/NewBing/spring",
+    "episode": "characters/NewBing/spring",
+    "role": "NewBing",
+    "costume": "青柠春雨",
+    "outfit": "青柠春雨",
+    "theme": "春季",
+    "title": "春季",
+    "portrait": "characters/NewBing/spring/master.png",
+    "sha256": "01BA124C8248C1EBD712DA1D198176D3BF9D086E31CC918553CD99ACC81780A4",
+    "atlases": [
+      "characters/NewBing/spring/atlas.png"
+    ],
+    "atlas": "characters/NewBing/spring/atlas.png",
+    "prompts": [
+      "characters/NewBing/spring/portrait.txt",
+      "characters/NewBing/spring/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/NewBing/spring/expressions/01_常态.png",
+        "bounds": [
+          12,
+          11,
+          350,
+          338
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/NewBing/spring/expressions/02_开心.png",
+        "bounds": [
+          374,
+          11,
+          712,
+          338
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/NewBing/spring/expressions/03_得意.png",
+        "bounds": [
+          736,
+          11,
+          1074,
+          338
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/NewBing/spring/expressions/04_生气.png",
+        "bounds": [
+          1098,
+          11,
+          1436,
+          338
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/NewBing/spring/expressions/05_伤心.png",
+        "bounds": [
+          12,
+          373,
+          350,
+          700
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/NewBing/spring/expressions/06_震惊.png",
+        "bounds": [
+          374,
+          373,
+          712,
+          700
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/NewBing/spring/expressions/07_无语.png",
+        "bounds": [
+          736,
+          373,
+          1074,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/NewBing/spring/expressions/08_思考.png",
+        "bounds": [
+          1098,
+          373,
+          1436,
+          700
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/NewBing/spring/expressions/09_流口水.png",
+        "bounds": [
+          12,
+          735,
+          350,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/NewBing/spring/expressions/10_头顶铁盆.png",
+        "bounds": [
+          374,
+          730,
+          712,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/NewBing/spring/expressions/11_尴尬地笑.png",
+        "bounds": [
+          736,
+          735,
+          1074,
+          1063
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/NewBing/spring/expressions/12_犯困.png",
+        "bounds": [
+          1098,
+          735,
+          1436,
+          1063
+        ]
+      }
+    ],
+    "overlay": "characters/NewBing/spring/overlay.png",
+    "square": "characters/NewBing/spring/头像_方.png",
+    "circle": "characters/NewBing/spring/头像_圆.png",
+    "sheet": "characters/NewBing/spring/sheet.png"
+  },
+  {
     "dir": "characters/NewBing/starlight",
     "episode": "characters/NewBing/starlight",
     "role": "NewBing",
@@ -3552,6 +4342,164 @@
     "square": "characters/NewBing/starlight/头像_方.png",
     "circle": "characters/NewBing/starlight/头像_圆.png",
     "sheet": "characters/NewBing/starlight/sheet.png"
+  },
+  {
+    "dir": "characters/NewBing/summer",
+    "episode": "characters/NewBing/summer",
+    "role": "NewBing",
+    "costume": "海风水手装",
+    "outfit": "海风水手装",
+    "theme": "夏季",
+    "title": "夏季",
+    "portrait": "characters/NewBing/summer/master.png",
+    "sha256": "4FC09DEA6336139F0387517BD044C7FB6A4B1FA1793345F02677BA72941A75EB",
+    "atlases": [
+      "characters/NewBing/summer/atlas.png"
+    ],
+    "atlas": "characters/NewBing/summer/atlas.png",
+    "prompts": [
+      "characters/NewBing/summer/portrait.txt",
+      "characters/NewBing/summer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/NewBing/summer/expressions/01_常态.png",
+        "bounds": [
+          11,
+          11,
+          356,
+          347
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/NewBing/summer/expressions/02_开心.png",
+        "bounds": [
+          372,
+          10,
+          717,
+          347
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/NewBing/summer/expressions/03_得意.png",
+        "bounds": [
+          734,
+          10,
+          1080,
+          347
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/NewBing/summer/expressions/04_生气.png",
+        "bounds": [
+          1096,
+          10,
+          1441,
+          347
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/NewBing/summer/expressions/05_伤心.png",
+        "bounds": [
+          10,
+          372,
+          356,
+          709
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/NewBing/summer/expressions/06_震惊.png",
+        "bounds": [
+          372,
+          372,
+          717,
+          709
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/NewBing/summer/expressions/07_无语.png",
+        "bounds": [
+          734,
+          372,
+          1079,
+          709
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/NewBing/summer/expressions/08_思考.png",
+        "bounds": [
+          1096,
+          372,
+          1441,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/NewBing/summer/expressions/09_流口水.png",
+        "bounds": [
+          10,
+          735,
+          356,
+          1071
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/NewBing/summer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          372,
+          736,
+          717,
+          1071
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/NewBing/summer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          734,
+          735,
+          1080,
+          1071
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/NewBing/summer/expressions/12_犯困.png",
+        "bounds": [
+          1096,
+          735,
+          1441,
+          1071
+        ]
+      }
+    ],
+    "overlay": "characters/NewBing/summer/overlay.png",
+    "square": "characters/NewBing/summer/头像_方.png",
+    "circle": "characters/NewBing/summer/头像_圆.png",
+    "sheet": "characters/NewBing/summer/sheet.png"
   },
   {
     "dir": "characters/NewBing/weekend",

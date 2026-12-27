@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Copilot/autumn",
+  "episode": "characters/Copilot/autumn",
+  "role": "Copilot",
+  "costume": "银杏书语",
+  "outfit": "银杏书语",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/Copilot/autumn/master.png",
+  "sha256": "48017B585FB147CC642E1135E88F0C038A0E01E2F24000AA8A0325BD6D94FE0B",
+  "atlases": [
+    "characters/Copilot/autumn/atlas.png"
+  ],
+  "atlas": "characters/Copilot/autumn/atlas.png",
+  "prompts": [
+    "characters/Copilot/autumn/portrait.txt",
+    "characters/Copilot/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Copilot/autumn/expressions/01_常态.png",
+      "bounds": [
+        12,
+        0,
+        350,
+        349
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Copilot/autumn/expressions/02_开心.png",
+      "bounds": [
+        374,
+        0,
+        712,
+        349
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Copilot/autumn/expressions/03_得意.png",
+      "bounds": [
+        736,
+        0,
+        1074,
+        349
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Copilot/autumn/expressions/04_生气.png",
+      "bounds": [
+        1098,
+        0,
+        1436,
+        349
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Copilot/autumn/expressions/05_伤心.png",
+      "bounds": [
+        12,
+        363,
+        350,
+        711
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Copilot/autumn/expressions/06_震惊.png",
+      "bounds": [
+        374,
+        363,
+        712,
+        712
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Copilot/autumn/expressions/07_无语.png",
+      "bounds": [
+        736,
+        363,
+        1074,
+        711
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Copilot/autumn/expressions/08_思考.png",
+      "bounds": [
+        1098,
+        363,
+        1436,
+        712
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Copilot/autumn/expressions/09_流口水.png",
+      "bounds": [
+        12,
+        725,
+        350,
+        1073
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Copilot/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        374,
+        729,
+        712,
+        1073
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Copilot/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        736,
+        726,
+        1074,
+        1073
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Copilot/autumn/expressions/12_犯困.png",
+      "bounds": [
+        1098,
+        726,
+        1436,
+        1073
+      ]
+    }
+  ],
+  "overlay": "characters/Copilot/autumn/overlay.png",
+  "square": "characters/Copilot/autumn/头像_方.png",
+  "circle": "characters/Copilot/autumn/头像_圆.png",
+  "sheet": "characters/Copilot/autumn/sheet.png"
+}

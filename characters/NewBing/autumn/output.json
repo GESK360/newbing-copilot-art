@@ -1,0 +1,158 @@
+{
+  "dir": "characters/NewBing/autumn",
+  "episode": "characters/NewBing/autumn",
+  "role": "NewBing",
+  "costume": "枫糖侦探",
+  "outfit": "枫糖侦探",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/NewBing/autumn/master.png",
+  "sha256": "91A87C1FD71C1E58373D0C6941D253CF79295CC8B05C6BB54AB7F9C16DA06B83",
+  "atlases": [
+    "characters/NewBing/autumn/atlas.png"
+  ],
+  "atlas": "characters/NewBing/autumn/atlas.png",
+  "prompts": [
+    "characters/NewBing/autumn/portrait.txt",
+    "characters/NewBing/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/NewBing/autumn/expressions/01_常态.png",
+      "bounds": [
+        31,
+        2,
+        366,
+        339
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/NewBing/autumn/expressions/02_开心.png",
+      "bounds": [
+        387,
+        3,
+        721,
+        339
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/NewBing/autumn/expressions/03_得意.png",
+      "bounds": [
+        739,
+        4,
+        1070,
+        339
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/NewBing/autumn/expressions/04_生气.png",
+      "bounds": [
+        1087,
+        3,
+        1418,
+        339
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/NewBing/autumn/expressions/05_伤心.png",
+      "bounds": [
+        30,
+        362,
+        365,
+        699
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/NewBing/autumn/expressions/06_震惊.png",
+      "bounds": [
+        389,
+        362,
+        722,
+        699
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/NewBing/autumn/expressions/07_无语.png",
+      "bounds": [
+        740,
+        363,
+        1071,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/NewBing/autumn/expressions/08_思考.png",
+      "bounds": [
+        1088,
+        363,
+        1425,
+        700
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/NewBing/autumn/expressions/09_流口水.png",
+      "bounds": [
+        31,
+        726,
+        369,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/NewBing/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        388,
+        715,
+        723,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/NewBing/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        739,
+        726,
+        1072,
+        1063
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/NewBing/autumn/expressions/12_犯困.png",
+      "bounds": [
+        1087,
+        727,
+        1426,
+        1063
+      ]
+    }
+  ],
+  "overlay": "characters/NewBing/autumn/overlay.png",
+  "square": "characters/NewBing/autumn/头像_方.png",
+  "circle": "characters/NewBing/autumn/头像_圆.png",
+  "sheet": "characters/NewBing/autumn/sheet.png"
+}
