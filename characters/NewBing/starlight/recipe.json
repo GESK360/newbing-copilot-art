@@ -1,0 +1,25 @@
+{
+  "role": "NewBing",
+  "outfit": "星轨指挥官",
+  "theme": "星夜音乐会",
+  "identity": "Create a premium Japanese game FULL-BODY standing character sprite, ONE figure on a genuinely transparent background. Edit the user-supplied reference by changing outfit and pose. Preserve identity and drawing style faithfully. NewBing, a young adult woman with the exact same open face, side parted ice-blue long sleek hair to the waist and amethyst purple eyes. Indispensable: the original angular dark-blue Bing b-shaped hair barrette on viewer RIGHT at temple, original black on-ear communication headset with the tiny four-color squares and black short boom microphone entering from viewer LEFT by her cheek. No cowlick, no rainbow gradient. ",
+  "clothes": "A celestial navy and lapis blue orchestra conductor, elegant high collar white blouse with vivid sapphire cravat and golden four-point star brooch, beautifully tailored midnight blue long split-tail coat, gold braid and tiny star motifs on the lapels, silver epaulettes, fitted navy dress trousers with fine gold stripe, polished black ankle boots, white formal gloves, one hand raised holding a slim ivory baton diagonally up, other hand open by waist. Luminous but restrained gold star-map embroidery on the inside hem. Confident gentle smile. Portrait 2:3 composition. Entire standing figure from highest hair strand to both soles visible with generous clear margins on ALL sides. Facing viewer, 6.5 heads tall, natural weight, elegant anatomy, carefully drawn hands. Professional fine tinted line art and precise two-step cel shading, gentle upper left light, detailed glossy hair, expressive shining eyes like the source, immaculate cutout edges. Isolate the character. No framing, no scenery, no ground, no shadow, no floating particles, no text, labels, letters or watermark, no badges with writing. All clothes and white areas fully opaque.",
+  "style": "日系动画立绘",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "大笑",
+    "得意",
+    "生气",
+    "流泪",
+    "震惊",
+    "无语",
+    "思考",
+    "星星眼",
+    "眩晕",
+    "尴尬",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

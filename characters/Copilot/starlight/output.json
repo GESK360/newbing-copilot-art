@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Copilot/starlight",
+  "episode": "characters/Copilot/starlight",
+  "role": "Copilot",
+  "costume": "月光奏鸣曲",
+  "outfit": "月光奏鸣曲",
+  "theme": "星夜音乐会",
+  "title": "星夜音乐会",
+  "portrait": "characters/Copilot/starlight/master.png",
+  "sha256": "E6E7EBE4B27DFB3A398D20AAD6C41867F6F9C9D599611E4E779056237AB677F3",
+  "atlases": [
+    "characters/Copilot/starlight/atlas.png"
+  ],
+  "atlas": "characters/Copilot/starlight/atlas.png",
+  "prompts": [
+    "characters/Copilot/starlight/portrait.txt",
+    "characters/Copilot/starlight/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Copilot/starlight/expressions/01_常态.png",
+      "bounds": [
+        7,
+        1,
+        355,
+        352
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "大笑",
+      "file": "characters/Copilot/starlight/expressions/02_大笑.png",
+      "bounds": [
+        369,
+        1,
+        717,
+        352
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Copilot/starlight/expressions/03_得意.png",
+      "bounds": [
+        731,
+        1,
+        1079,
+        352
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Copilot/starlight/expressions/04_生气.png",
+      "bounds": [
+        1092,
+        1,
+        1441,
+        352
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "流泪",
+      "file": "characters/Copilot/starlight/expressions/05_流泪.png",
+      "bounds": [
+        7,
+        364,
+        355,
+        714
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Copilot/starlight/expressions/06_震惊.png",
+      "bounds": [
+        368,
+        364,
+        717,
+        714
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Copilot/starlight/expressions/07_无语.png",
+      "bounds": [
+        731,
+        364,
+        1079,
+        714
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Copilot/starlight/expressions/08_思考.png",
+      "bounds": [
+        1092,
+        364,
+        1441,
+        714
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "星星眼",
+      "file": "characters/Copilot/starlight/expressions/09_星星眼.png",
+      "bounds": [
+        7,
+        726,
+        355,
+        1075
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "眩晕",
+      "file": "characters/Copilot/starlight/expressions/10_眩晕.png",
+      "bounds": [
+        368,
+        726,
+        717,
+        1075
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬",
+      "file": "characters/Copilot/starlight/expressions/11_尴尬.png",
+      "bounds": [
+        731,
+        726,
+        1079,
+        1075
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Copilot/starlight/expressions/12_犯困.png",
+      "bounds": [
+        1092,
+        726,
+        1441,
+        1075
+      ]
+    }
+  ],
+  "overlay": "characters/Copilot/starlight/overlay.png",
+  "square": "characters/Copilot/starlight/头像_方.png",
+  "circle": "characters/Copilot/starlight/头像_圆.png",
+  "sheet": "characters/Copilot/starlight/sheet.png"
+}

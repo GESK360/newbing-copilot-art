@@ -141,7 +141,20 @@
       }
     ],
     "square": "episodes/00-original/NewBing/头像_方.png",
-    "circle": "episodes/00-original/NewBing/头像_圆.png"
+    "circle": "episodes/00-original/NewBing/头像_圆.png",
+    "theme": "原版",
+    "outfit": "原版制服",
+    "title": "原版",
+    "number": "00",
+    "dir": "episodes/00-original/NewBing",
+    "prompts": [
+      "episodes/00-original/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/00-original/NewBing/atlas.png"
+    ],
+    "size": 768,
+    "sha256": "C5F1FB0EBC2586A26E6F6FAB123F11B8C095BFB7E63C95B3957B99F3EB2D2310"
   },
   {
     "episode": "00-original",
@@ -285,7 +298,20 @@
       }
     ],
     "square": "episodes/00-original/Copilot/头像_方.png",
-    "circle": "episodes/00-original/Copilot/头像_圆.png"
+    "circle": "episodes/00-original/Copilot/头像_圆.png",
+    "theme": "原版",
+    "outfit": "原版制服",
+    "title": "原版",
+    "number": "00",
+    "dir": "episodes/00-original/Copilot",
+    "prompts": [
+      "episodes/00-original/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/00-original/Copilot/atlas.png"
+    ],
+    "size": 768,
+    "sha256": "064BEDC8961263B02A820A0D00D34CC5629CA74055175524F36FCD5B72015085"
   },
   {
     "episode": "10-battle",
@@ -436,7 +462,19 @@
     ],
     "overlay": "episodes/10-battle/NewBing/overlay.png",
     "square": "episodes/10-battle/NewBing/头像_方.png",
-    "circle": "episodes/10-battle/NewBing/头像_圆.png"
+    "circle": "episodes/10-battle/NewBing/头像_圆.png",
+    "theme": "纸上谈兵",
+    "outfit": "指挥官制服",
+    "title": "纸上谈兵",
+    "number": "10",
+    "dir": "episodes/10-battle/NewBing",
+    "prompts": [
+      "episodes/10-battle/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/10-battle/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "10-battle",
@@ -587,7 +625,19 @@
     ],
     "overlay": "episodes/10-battle/Copilot/overlay.png",
     "square": "episodes/10-battle/Copilot/头像_方.png",
-    "circle": "episodes/10-battle/Copilot/头像_圆.png"
+    "circle": "episodes/10-battle/Copilot/头像_圆.png",
+    "theme": "纸上谈兵",
+    "outfit": "指挥官制服",
+    "title": "纸上谈兵",
+    "number": "10",
+    "dir": "episodes/10-battle/Copilot",
+    "prompts": [
+      "episodes/10-battle/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/10-battle/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "11-boomerang",
@@ -738,7 +788,19 @@
     ],
     "overlay": "episodes/11-boomerang/NewBing/overlay.png",
     "square": "episodes/11-boomerang/NewBing/头像_方.png",
-    "circle": "episodes/11-boomerang/NewBing/头像_圆.png"
+    "circle": "episodes/11-boomerang/NewBing/头像_圆.png",
+    "theme": "回旋镖大作战",
+    "outfit": "运动风衣",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "dir": "episodes/11-boomerang/NewBing",
+    "prompts": [
+      "episodes/11-boomerang/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/11-boomerang/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "11-boomerang",
@@ -889,7 +951,19 @@
     ],
     "overlay": "episodes/11-boomerang/Copilot/overlay.png",
     "square": "episodes/11-boomerang/Copilot/头像_方.png",
-    "circle": "episodes/11-boomerang/Copilot/头像_圆.png"
+    "circle": "episodes/11-boomerang/Copilot/头像_圆.png",
+    "theme": "回旋镖大作战",
+    "outfit": "运动风衣",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "dir": "episodes/11-boomerang/Copilot",
+    "prompts": [
+      "episodes/11-boomerang/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/11-boomerang/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "12-team",
@@ -1040,7 +1114,19 @@
     ],
     "overlay": "episodes/12-team/NewBing/overlay.png",
     "square": "episodes/12-team/NewBing/头像_方.png",
-    "circle": "episodes/12-team/NewBing/头像_圆.png"
+    "circle": "episodes/12-team/NewBing/头像_圆.png",
+    "theme": "回旋镖团队赛",
+    "outfit": "战队制服",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "dir": "episodes/12-team/NewBing",
+    "prompts": [
+      "episodes/12-team/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/12-team/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "12-team",
@@ -1191,7 +1277,19 @@
     ],
     "overlay": "episodes/12-team/Copilot/overlay.png",
     "square": "episodes/12-team/Copilot/头像_方.png",
-    "circle": "episodes/12-team/Copilot/头像_圆.png"
+    "circle": "episodes/12-team/Copilot/头像_圆.png",
+    "theme": "回旋镖团队赛",
+    "outfit": "战队制服",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "dir": "episodes/12-team/Copilot",
+    "prompts": [
+      "episodes/12-team/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/12-team/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "13-soccer",
@@ -1342,7 +1440,19 @@
     ],
     "overlay": "episodes/13-soccer/NewBing/overlay.png",
     "square": "episodes/13-soccer/NewBing/头像_方.png",
-    "circle": "episodes/13-soccer/NewBing/头像_圆.png"
+    "circle": "episodes/13-soccer/NewBing/头像_圆.png",
+    "theme": "训练 AI 踢足球",
+    "outfit": "足球队服",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "dir": "episodes/13-soccer/NewBing",
+    "prompts": [
+      "episodes/13-soccer/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/13-soccer/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "13-soccer",
@@ -1493,7 +1603,19 @@
     ],
     "overlay": "episodes/13-soccer/Copilot/overlay.png",
     "square": "episodes/13-soccer/Copilot/头像_方.png",
-    "circle": "episodes/13-soccer/Copilot/头像_圆.png"
+    "circle": "episodes/13-soccer/Copilot/头像_圆.png",
+    "theme": "训练 AI 踢足球",
+    "outfit": "足球队服",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "dir": "episodes/13-soccer/Copilot",
+    "prompts": [
+      "episodes/13-soccer/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/13-soccer/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "14-plaid",
@@ -1644,7 +1766,19 @@
     ],
     "overlay": "episodes/14-plaid/NewBing/overlay.png",
     "square": "episodes/14-plaid/NewBing/头像_方.png",
-    "circle": "episodes/14-plaid/NewBing/头像_圆.png"
+    "circle": "episodes/14-plaid/NewBing/头像_圆.png",
+    "theme": "电梯埋雷",
+    "outfit": "格子衫",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "dir": "episodes/14-plaid/NewBing",
+    "prompts": [
+      "episodes/14-plaid/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/14-plaid/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "14-plaid",
@@ -1795,7 +1929,19 @@
     ],
     "overlay": "episodes/14-plaid/Copilot/overlay.png",
     "square": "episodes/14-plaid/Copilot/头像_方.png",
-    "circle": "episodes/14-plaid/Copilot/头像_圆.png"
+    "circle": "episodes/14-plaid/Copilot/头像_圆.png",
+    "theme": "电梯埋雷",
+    "outfit": "格子衫",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "dir": "episodes/14-plaid/Copilot",
+    "prompts": [
+      "episodes/14-plaid/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/14-plaid/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "14-suit",
@@ -1946,7 +2092,19 @@
     ],
     "overlay": "episodes/14-suit/NewBing/overlay.png",
     "square": "episodes/14-suit/NewBing/头像_方.png",
-    "circle": "episodes/14-suit/NewBing/头像_圆.png"
+    "circle": "episodes/14-suit/NewBing/头像_圆.png",
+    "theme": "电梯埋雷",
+    "outfit": "西装",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "dir": "episodes/14-suit/NewBing",
+    "prompts": [
+      "episodes/14-suit/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/14-suit/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "14-suit",
@@ -2097,7 +2255,19 @@
     ],
     "overlay": "episodes/14-suit/Copilot/overlay.png",
     "square": "episodes/14-suit/Copilot/头像_方.png",
-    "circle": "episodes/14-suit/Copilot/头像_圆.png"
+    "circle": "episodes/14-suit/Copilot/头像_圆.png",
+    "theme": "电梯埋雷",
+    "outfit": "西装",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "dir": "episodes/14-suit/Copilot",
+    "prompts": [
+      "episodes/14-suit/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/14-suit/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "15-wulin",
@@ -2248,7 +2418,19 @@
     ],
     "overlay": "episodes/15-wulin/NewBing/overlay.png",
     "square": "episodes/15-wulin/NewBing/头像_方.png",
-    "circle": "episodes/15-wulin/NewBing/头像_圆.png"
+    "circle": "episodes/15-wulin/NewBing/头像_圆.png",
+    "theme": "武林大会",
+    "outfit": "武侠服",
+    "title": "武林大会",
+    "number": "15",
+    "dir": "episodes/15-wulin/NewBing",
+    "prompts": [
+      "episodes/15-wulin/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/15-wulin/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "15-wulin",
@@ -2399,7 +2581,19 @@
     ],
     "overlay": "episodes/15-wulin/Copilot/overlay.png",
     "square": "episodes/15-wulin/Copilot/头像_方.png",
-    "circle": "episodes/15-wulin/Copilot/头像_圆.png"
+    "circle": "episodes/15-wulin/Copilot/头像_圆.png",
+    "theme": "武林大会",
+    "outfit": "武侠服",
+    "title": "武林大会",
+    "number": "15",
+    "dir": "episodes/15-wulin/Copilot",
+    "prompts": [
+      "episodes/15-wulin/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/15-wulin/Copilot/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "SP-generals",
@@ -2550,7 +2744,19 @@
     ],
     "overlay": "episodes/SP-generals/NewBing/overlay.png",
     "square": "episodes/SP-generals/NewBing/头像_方.png",
-    "circle": "episodes/SP-generals/NewBing/头像_圆.png"
+    "circle": "episodes/SP-generals/NewBing/头像_圆.png",
+    "theme": "名将杀",
+    "outfit": "武将装",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "dir": "episodes/SP-generals/NewBing",
+    "prompts": [
+      "episodes/SP-generals/NewBing/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/SP-generals/NewBing/atlas.png"
+    ],
+    "size": 768
   },
   {
     "episode": "SP-generals",
@@ -2701,6 +2907,650 @@
     ],
     "overlay": "episodes/SP-generals/Copilot/overlay.png",
     "square": "episodes/SP-generals/Copilot/头像_方.png",
-    "circle": "episodes/SP-generals/Copilot/头像_圆.png"
+    "circle": "episodes/SP-generals/Copilot/头像_圆.png",
+    "theme": "名将杀",
+    "outfit": "武将装",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "dir": "episodes/SP-generals/Copilot",
+    "prompts": [
+      "episodes/SP-generals/Copilot/prompt.txt"
+    ],
+    "atlases": [
+      "episodes/SP-generals/Copilot/atlas.png"
+    ],
+    "size": 768
+  },
+  {
+    "dir": "characters/Copilot/starlight",
+    "episode": "characters/Copilot/starlight",
+    "role": "Copilot",
+    "costume": "月光奏鸣曲",
+    "outfit": "月光奏鸣曲",
+    "theme": "星夜音乐会",
+    "title": "星夜音乐会",
+    "portrait": "characters/Copilot/starlight/master.png",
+    "sha256": "E6E7EBE4B27DFB3A398D20AAD6C41867F6F9C9D599611E4E779056237AB677F3",
+    "atlases": [
+      "characters/Copilot/starlight/atlas.png"
+    ],
+    "atlas": "characters/Copilot/starlight/atlas.png",
+    "prompts": [
+      "characters/Copilot/starlight/portrait.txt",
+      "characters/Copilot/starlight/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Copilot/starlight/expressions/01_常态.png",
+        "bounds": [
+          7,
+          1,
+          355,
+          352
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "file": "characters/Copilot/starlight/expressions/02_大笑.png",
+        "bounds": [
+          369,
+          1,
+          717,
+          352
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Copilot/starlight/expressions/03_得意.png",
+        "bounds": [
+          731,
+          1,
+          1079,
+          352
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Copilot/starlight/expressions/04_生气.png",
+        "bounds": [
+          1092,
+          1,
+          1441,
+          352
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "file": "characters/Copilot/starlight/expressions/05_流泪.png",
+        "bounds": [
+          7,
+          364,
+          355,
+          714
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Copilot/starlight/expressions/06_震惊.png",
+        "bounds": [
+          368,
+          364,
+          717,
+          714
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Copilot/starlight/expressions/07_无语.png",
+        "bounds": [
+          731,
+          364,
+          1079,
+          714
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Copilot/starlight/expressions/08_思考.png",
+        "bounds": [
+          1092,
+          364,
+          1441,
+          714
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "file": "characters/Copilot/starlight/expressions/09_星星眼.png",
+        "bounds": [
+          7,
+          726,
+          355,
+          1075
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "file": "characters/Copilot/starlight/expressions/10_眩晕.png",
+        "bounds": [
+          368,
+          726,
+          717,
+          1075
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "file": "characters/Copilot/starlight/expressions/11_尴尬.png",
+        "bounds": [
+          731,
+          726,
+          1079,
+          1075
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Copilot/starlight/expressions/12_犯困.png",
+        "bounds": [
+          1092,
+          726,
+          1441,
+          1075
+        ]
+      }
+    ],
+    "overlay": "characters/Copilot/starlight/overlay.png",
+    "square": "characters/Copilot/starlight/头像_方.png",
+    "circle": "characters/Copilot/starlight/头像_圆.png",
+    "sheet": "characters/Copilot/starlight/sheet.png"
+  },
+  {
+    "dir": "characters/Copilot/weekend",
+    "episode": "characters/Copilot/weekend",
+    "role": "Copilot",
+    "costume": "雏菊手帐",
+    "outfit": "雏菊手帐",
+    "theme": "周末日常",
+    "title": "周末日常",
+    "portrait": "characters/Copilot/weekend/master.png",
+    "sha256": "DA729F1CCC5A9AE132F563ADAF925BA77E489C90415668CA44C4353E949D1652",
+    "atlases": [
+      "characters/Copilot/weekend/atlas.png"
+    ],
+    "atlas": "characters/Copilot/weekend/atlas.png",
+    "prompts": [
+      "characters/Copilot/weekend/portrait.txt",
+      "characters/Copilot/weekend/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Copilot/weekend/expressions/01_常态.png",
+        "bounds": [
+          4,
+          5,
+          359,
+          358
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "file": "characters/Copilot/weekend/expressions/02_大笑.png",
+        "bounds": [
+          366,
+          5,
+          721,
+          358
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Copilot/weekend/expressions/03_得意.png",
+        "bounds": [
+          728,
+          5,
+          1083,
+          358
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Copilot/weekend/expressions/04_生气.png",
+        "bounds": [
+          1090,
+          5,
+          1445,
+          358
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "file": "characters/Copilot/weekend/expressions/05_流泪.png",
+        "bounds": [
+          4,
+          368,
+          359,
+          721
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Copilot/weekend/expressions/06_震惊.png",
+        "bounds": [
+          366,
+          368,
+          721,
+          721
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Copilot/weekend/expressions/07_无语.png",
+        "bounds": [
+          728,
+          368,
+          1083,
+          721
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Copilot/weekend/expressions/08_思考.png",
+        "bounds": [
+          1090,
+          368,
+          1445,
+          721
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "file": "characters/Copilot/weekend/expressions/09_星星眼.png",
+        "bounds": [
+          4,
+          730,
+          359,
+          1084
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "file": "characters/Copilot/weekend/expressions/10_眩晕.png",
+        "bounds": [
+          366,
+          730,
+          721,
+          1084
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "file": "characters/Copilot/weekend/expressions/11_尴尬.png",
+        "bounds": [
+          728,
+          730,
+          1083,
+          1084
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Copilot/weekend/expressions/12_犯困.png",
+        "bounds": [
+          1090,
+          730,
+          1445,
+          1084
+        ]
+      }
+    ],
+    "overlay": "characters/Copilot/weekend/overlay.png",
+    "square": "characters/Copilot/weekend/头像_方.png",
+    "circle": "characters/Copilot/weekend/头像_圆.png",
+    "sheet": "characters/Copilot/weekend/sheet.png"
+  },
+  {
+    "dir": "characters/NewBing/starlight",
+    "episode": "characters/NewBing/starlight",
+    "role": "NewBing",
+    "costume": "星轨指挥官",
+    "outfit": "星轨指挥官",
+    "theme": "星夜音乐会",
+    "title": "星夜音乐会",
+    "portrait": "characters/NewBing/starlight/master.png",
+    "sha256": "6D18E1D9912312A7B6EAABD3C7D50E86D57AE74F2223E221ABF28DFBEE5A4188",
+    "atlases": [
+      "characters/NewBing/starlight/atlas.png"
+    ],
+    "atlas": "characters/NewBing/starlight/atlas.png",
+    "prompts": [
+      "characters/NewBing/starlight/portrait.txt",
+      "characters/NewBing/starlight/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/NewBing/starlight/expressions/01_常态.png",
+        "bounds": [
+          18,
+          4,
+          344,
+          350
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "file": "characters/NewBing/starlight/expressions/02_大笑.png",
+        "bounds": [
+          380,
+          4,
+          706,
+          350
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/NewBing/starlight/expressions/03_得意.png",
+        "bounds": [
+          742,
+          4,
+          1068,
+          350
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/NewBing/starlight/expressions/04_生气.png",
+        "bounds": [
+          1105,
+          4,
+          1430,
+          350
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "file": "characters/NewBing/starlight/expressions/05_流泪.png",
+        "bounds": [
+          18,
+          368,
+          344,
+          712
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/NewBing/starlight/expressions/06_震惊.png",
+        "bounds": [
+          380,
+          368,
+          706,
+          712
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/NewBing/starlight/expressions/07_无语.png",
+        "bounds": [
+          742,
+          368,
+          1068,
+          712
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/NewBing/starlight/expressions/08_思考.png",
+        "bounds": [
+          1105,
+          368,
+          1430,
+          712
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "file": "characters/NewBing/starlight/expressions/09_星星眼.png",
+        "bounds": [
+          18,
+          729,
+          344,
+          1073
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "file": "characters/NewBing/starlight/expressions/10_眩晕.png",
+        "bounds": [
+          380,
+          729,
+          706,
+          1073
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "file": "characters/NewBing/starlight/expressions/11_尴尬.png",
+        "bounds": [
+          742,
+          729,
+          1068,
+          1073
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/NewBing/starlight/expressions/12_犯困.png",
+        "bounds": [
+          1105,
+          729,
+          1430,
+          1073
+        ]
+      }
+    ],
+    "overlay": "characters/NewBing/starlight/overlay.png",
+    "square": "characters/NewBing/starlight/头像_方.png",
+    "circle": "characters/NewBing/starlight/头像_圆.png",
+    "sheet": "characters/NewBing/starlight/sheet.png"
+  },
+  {
+    "dir": "characters/NewBing/weekend",
+    "episode": "characters/NewBing/weekend",
+    "role": "NewBing",
+    "costume": "蓝调信使",
+    "outfit": "蓝调信使",
+    "theme": "周末日常",
+    "title": "周末日常",
+    "portrait": "characters/NewBing/weekend/master.png",
+    "sha256": "804209A27992B72EEF7E096F1BF0DC574347037EDDD29BF1C8D14EDC5926D6A4",
+    "atlases": [
+      "characters/NewBing/weekend/atlas.png"
+    ],
+    "atlas": "characters/NewBing/weekend/atlas.png",
+    "prompts": [
+      "characters/NewBing/weekend/portrait.txt",
+      "characters/NewBing/weekend/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/NewBing/weekend/expressions/01_常态.png",
+        "bounds": [
+          13,
+          11,
+          351,
+          344
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "大笑",
+        "file": "characters/NewBing/weekend/expressions/02_大笑.png",
+        "bounds": [
+          375,
+          11,
+          712,
+          344
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/NewBing/weekend/expressions/03_得意.png",
+        "bounds": [
+          737,
+          11,
+          1074,
+          344
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/NewBing/weekend/expressions/04_生气.png",
+        "bounds": [
+          1099,
+          11,
+          1436,
+          344
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "流泪",
+        "file": "characters/NewBing/weekend/expressions/05_流泪.png",
+        "bounds": [
+          13,
+          374,
+          351,
+          708
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/NewBing/weekend/expressions/06_震惊.png",
+        "bounds": [
+          375,
+          374,
+          712,
+          707
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/NewBing/weekend/expressions/07_无语.png",
+        "bounds": [
+          737,
+          373,
+          1074,
+          708
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/NewBing/weekend/expressions/08_思考.png",
+        "bounds": [
+          1099,
+          374,
+          1436,
+          707
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "星星眼",
+        "file": "characters/NewBing/weekend/expressions/09_星星眼.png",
+        "bounds": [
+          13,
+          736,
+          351,
+          1070
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "眩晕",
+        "file": "characters/NewBing/weekend/expressions/10_眩晕.png",
+        "bounds": [
+          375,
+          736,
+          712,
+          1070
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬",
+        "file": "characters/NewBing/weekend/expressions/11_尴尬.png",
+        "bounds": [
+          737,
+          736,
+          1074,
+          1070
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/NewBing/weekend/expressions/12_犯困.png",
+        "bounds": [
+          1098,
+          736,
+          1436,
+          1070
+        ]
+      }
+    ],
+    "overlay": "characters/NewBing/weekend/overlay.png",
+    "square": "characters/NewBing/weekend/头像_方.png",
+    "circle": "characters/NewBing/weekend/头像_圆.png",
+    "sheet": "characters/NewBing/weekend/sheet.png"
   }
 ]

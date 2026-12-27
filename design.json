@@ -26,13 +26,19 @@
       "options": {
         "NewBing": {
           "columns": 4,
-          "facesOnly": true
+          "facesOnly": true,
+          "portrait": "portrait.png",
+          "sha256": "C5F1FB0EBC2586A26E6F6FAB123F11B8C095BFB7E63C95B3957B99F3EB2D2310"
         },
         "Copilot": {
           "columns": 4,
-          "facesOnly": true
+          "facesOnly": true,
+          "portrait": "portrait.jpeg",
+          "sha256": "064BEDC8961263B02A820A0D00D34CC5629CA74055175524F36FCD5B72015085"
         }
-      }
+      },
+      "outfit": "原版制服",
+      "theme": "原版"
     },
     {
       "key": "10-battle",
@@ -42,7 +48,9 @@
       "cast": {
         "NewBing": "沙盘主帅",
         "Copilot": "战术参谋"
-      }
+      },
+      "outfit": "指挥官制服",
+      "theme": "纸上谈兵"
     },
     {
       "key": "11-boomerang",
@@ -52,7 +60,9 @@
       "cast": {
         "NewBing": "疾风投手",
         "Copilot": "虹弧飞手"
-      }
+      },
+      "outfit": "运动风衣",
+      "theme": "回旋镖大作战"
     },
     {
       "key": "12-team",
@@ -62,7 +72,9 @@
       "cast": {
         "NewBing": "蓝队队长",
         "Copilot": "红队队长"
-      }
+      },
+      "outfit": "战队制服",
+      "theme": "回旋镖团队赛"
     },
     {
       "key": "13-soccer",
@@ -72,7 +84,9 @@
       "cast": {
         "NewBing": "蓝锋前锋",
         "Copilot": "虹彩门将"
-      }
+      },
+      "outfit": "足球队服",
+      "theme": "训练 AI 踢足球"
     },
     {
       "key": "14-plaid",
@@ -82,7 +96,9 @@
       "cast": {
         "NewBing": "蓝格老员工",
         "Copilot": "红格老员工"
-      }
+      },
+      "outfit": "格子衫",
+      "theme": "电梯埋雷"
     },
     {
       "key": "14-suit",
@@ -92,7 +108,9 @@
       "cast": {
         "NewBing": "新人排查员",
         "Copilot": "新人审核员"
-      }
+      },
+      "outfit": "西装",
+      "theme": "电梯埋雷"
     },
     {
       "key": "15-wulin",
@@ -102,7 +120,9 @@
       "cast": {
         "NewBing": "青锋剑客",
         "Copilot": "流云拳师"
-      }
+      },
+      "outfit": "武侠服",
+      "theme": "武林大会"
     },
     {
       "key": "SP-generals",
@@ -112,7 +132,11 @@
       "cast": {
         "NewBing": "白羽军师",
         "Copilot": "凤翎女将"
-      }
+      },
+      "outfit": "武将装",
+      "theme": "名将杀"
     }
-  ]
+  ],
+  "repository": "https://github.com/GESK360/newbing-copilot-art",
+  "defaultOutfit": "原版制服"
 }

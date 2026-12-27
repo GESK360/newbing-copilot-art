@@ -1,0 +1,158 @@
+{
+  "dir": "characters/NewBing/starlight",
+  "episode": "characters/NewBing/starlight",
+  "role": "NewBing",
+  "costume": "星轨指挥官",
+  "outfit": "星轨指挥官",
+  "theme": "星夜音乐会",
+  "title": "星夜音乐会",
+  "portrait": "characters/NewBing/starlight/master.png",
+  "sha256": "6D18E1D9912312A7B6EAABD3C7D50E86D57AE74F2223E221ABF28DFBEE5A4188",
+  "atlases": [
+    "characters/NewBing/starlight/atlas.png"
+  ],
+  "atlas": "characters/NewBing/starlight/atlas.png",
+  "prompts": [
+    "characters/NewBing/starlight/portrait.txt",
+    "characters/NewBing/starlight/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/NewBing/starlight/expressions/01_常态.png",
+      "bounds": [
+        18,
+        4,
+        344,
+        350
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "大笑",
+      "file": "characters/NewBing/starlight/expressions/02_大笑.png",
+      "bounds": [
+        380,
+        4,
+        706,
+        350
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/NewBing/starlight/expressions/03_得意.png",
+      "bounds": [
+        742,
+        4,
+        1068,
+        350
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/NewBing/starlight/expressions/04_生气.png",
+      "bounds": [
+        1105,
+        4,
+        1430,
+        350
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "流泪",
+      "file": "characters/NewBing/starlight/expressions/05_流泪.png",
+      "bounds": [
+        18,
+        368,
+        344,
+        712
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/NewBing/starlight/expressions/06_震惊.png",
+      "bounds": [
+        380,
+        368,
+        706,
+        712
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/NewBing/starlight/expressions/07_无语.png",
+      "bounds": [
+        742,
+        368,
+        1068,
+        712
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/NewBing/starlight/expressions/08_思考.png",
+      "bounds": [
+        1105,
+        368,
+        1430,
+        712
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "星星眼",
+      "file": "characters/NewBing/starlight/expressions/09_星星眼.png",
+      "bounds": [
+        18,
+        729,
+        344,
+        1073
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "眩晕",
+      "file": "characters/NewBing/starlight/expressions/10_眩晕.png",
+      "bounds": [
+        380,
+        729,
+        706,
+        1073
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬",
+      "file": "characters/NewBing/starlight/expressions/11_尴尬.png",
+      "bounds": [
+        742,
+        729,
+        1068,
+        1073
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/NewBing/starlight/expressions/12_犯困.png",
+      "bounds": [
+        1105,
+        729,
+        1430,
+        1073
+      ]
+    }
+  ],
+  "overlay": "characters/NewBing/starlight/overlay.png",
+  "square": "characters/NewBing/starlight/头像_方.png",
+  "circle": "characters/NewBing/starlight/头像_圆.png",
+  "sheet": "characters/NewBing/starlight/sheet.png"
+}

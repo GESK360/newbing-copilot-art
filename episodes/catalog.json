@@ -1,0 +1,2706 @@
+[
+  {
+    "episode": "00-original",
+    "role": "NewBing",
+    "costume": "原版制服",
+    "atlas": "episodes/00-original/NewBing/atlas.png",
+    "portrait": "episodes/00-original/NewBing/portrait.png",
+    "sheet": "episodes/00-original/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/00-original/NewBing/expressions/01_常态.png",
+        "bounds": [
+          23,
+          14,
+          338,
+          344
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/00-original/NewBing/expressions/02_开心.png",
+        "bounds": [
+          385,
+          14,
+          700,
+          344
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/00-original/NewBing/expressions/03_得意.png",
+        "bounds": [
+          747,
+          14,
+          1062,
+          344
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/00-original/NewBing/expressions/04_生气.png",
+        "bounds": [
+          1109,
+          14,
+          1424,
+          344
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/00-original/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          23,
+          376,
+          338,
+          707
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/00-original/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          385,
+          376,
+          700,
+          707
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/00-original/NewBing/expressions/07_无语.png",
+        "bounds": [
+          747,
+          376,
+          1062,
+          707
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/00-original/NewBing/expressions/08_思考.png",
+        "bounds": [
+          1109,
+          376,
+          1424,
+          707
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/00-original/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          23,
+          739,
+          338,
+          1069
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/00-original/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          385,
+          729,
+          700,
+          1069
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/00-original/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          747,
+          739,
+          1062,
+          1069
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/00-original/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          1109,
+          739,
+          1424,
+          1069
+        ]
+      }
+    ],
+    "square": "episodes/00-original/NewBing/头像_方.png",
+    "circle": "episodes/00-original/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "00-original",
+    "role": "Copilot",
+    "costume": "原版制服",
+    "atlas": "episodes/00-original/Copilot/atlas.png",
+    "portrait": "episodes/00-original/Copilot/portrait.jpeg",
+    "sheet": "episodes/00-original/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/00-original/Copilot/expressions/01_常态.png",
+        "bounds": [
+          12,
+          3,
+          351,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/00-original/Copilot/expressions/02_开心.png",
+        "bounds": [
+          374,
+          3,
+          713,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/00-original/Copilot/expressions/03_得意.png",
+        "bounds": [
+          736,
+          3,
+          1075,
+          345
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/00-original/Copilot/expressions/04_生气.png",
+        "bounds": [
+          1098,
+          3,
+          1437,
+          345
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/00-original/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          12,
+          366,
+          351,
+          707
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/00-original/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          374,
+          366,
+          713,
+          707
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/00-original/Copilot/expressions/07_无语.png",
+        "bounds": [
+          736,
+          366,
+          1075,
+          707
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/00-original/Copilot/expressions/08_思考.png",
+        "bounds": [
+          1098,
+          366,
+          1437,
+          707
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/00-original/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          12,
+          728,
+          351,
+          1070
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/00-original/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          375,
+          728,
+          713,
+          1070
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/00-original/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          736,
+          728,
+          1075,
+          1070
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/00-original/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1099,
+          728,
+          1437,
+          1070
+        ]
+      }
+    ],
+    "square": "episodes/00-original/Copilot/头像_方.png",
+    "circle": "episodes/00-original/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "10-battle",
+    "role": "NewBing",
+    "costume": "沙盘主帅",
+    "atlas": "episodes/10-battle/NewBing/atlas.png",
+    "portrait": "episodes/10-battle/NewBing/portrait.png",
+    "sheet": "episodes/10-battle/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/10-battle/NewBing/expressions/01_常态.png",
+        "bounds": [
+          478,
+          14,
+          710,
+          295
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/10-battle/NewBing/expressions/02_开心.png",
+        "bounds": [
+          733,
+          14,
+          963,
+          296
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/10-battle/NewBing/expressions/03_得意.png",
+        "bounds": [
+          986,
+          14,
+          1216,
+          296
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/10-battle/NewBing/expressions/04_生气.png",
+        "bounds": [
+          478,
+          319,
+          709,
+          594
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/10-battle/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          735,
+          321,
+          966,
+          594
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/10-battle/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          988,
+          320,
+          1217,
+          594
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/10-battle/NewBing/expressions/07_无语.png",
+        "bounds": [
+          475,
+          620,
+          707,
+          900
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/10-battle/NewBing/expressions/08_思考.png",
+        "bounds": [
+          728,
+          622,
+          967,
+          900
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/10-battle/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          989,
+          619,
+          1226,
+          900
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/10-battle/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          464,
+          924,
+          704,
+          1215
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/10-battle/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          726,
+          928,
+          967,
+          1215
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/10-battle/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          986,
+          928,
+          1227,
+          1215
+        ]
+      }
+    ],
+    "bounds": [
+      15,
+      15,
+      434,
+      1226
+    ],
+    "overlay": "episodes/10-battle/NewBing/overlay.png",
+    "square": "episodes/10-battle/NewBing/头像_方.png",
+    "circle": "episodes/10-battle/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "10-battle",
+    "role": "Copilot",
+    "costume": "战术参谋",
+    "atlas": "episodes/10-battle/Copilot/atlas.png",
+    "portrait": "episodes/10-battle/Copilot/portrait.png",
+    "sheet": "episodes/10-battle/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/10-battle/Copilot/expressions/01_常态.png",
+        "bounds": [
+          503,
+          14,
+          734,
+          303
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/10-battle/Copilot/expressions/02_开心.png",
+        "bounds": [
+          749,
+          14,
+          979,
+          303
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/10-battle/Copilot/expressions/03_得意.png",
+        "bounds": [
+          992,
+          14,
+          1223,
+          303
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/10-battle/Copilot/expressions/04_生气.png",
+        "bounds": [
+          505,
+          317,
+          737,
+          611
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/10-battle/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          751,
+          323,
+          980,
+          611
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/10-battle/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          993,
+          321,
+          1227,
+          611
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/10-battle/Copilot/expressions/07_无语.png",
+        "bounds": [
+          505,
+          627,
+          738,
+          917
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/10-battle/Copilot/expressions/08_思考.png",
+        "bounds": [
+          751,
+          630,
+          983,
+          917
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/10-battle/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          997,
+          629,
+          1228,
+          915
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/10-battle/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          507,
+          925,
+          742,
+          1223
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/10-battle/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          756,
+          931,
+          989,
+          1222
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/10-battle/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1005,
+          929,
+          1238,
+          1222
+        ]
+      }
+    ],
+    "bounds": [
+      4,
+      9,
+      491,
+      1238
+    ],
+    "overlay": "episodes/10-battle/Copilot/overlay.png",
+    "square": "episodes/10-battle/Copilot/头像_方.png",
+    "circle": "episodes/10-battle/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "11-boomerang",
+    "role": "NewBing",
+    "costume": "疾风投手",
+    "atlas": "episodes/11-boomerang/NewBing/atlas.png",
+    "portrait": "episodes/11-boomerang/NewBing/portrait.png",
+    "sheet": "episodes/11-boomerang/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/11-boomerang/NewBing/expressions/01_常态.png",
+        "bounds": [
+          490,
+          43,
+          723,
+          308
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/11-boomerang/NewBing/expressions/02_开心.png",
+        "bounds": [
+          744,
+          43,
+          975,
+          308
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/11-boomerang/NewBing/expressions/03_得意.png",
+        "bounds": [
+          997,
+          43,
+          1230,
+          308
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/11-boomerang/NewBing/expressions/04_生气.png",
+        "bounds": [
+          490,
+          330,
+          723,
+          595
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/11-boomerang/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          744,
+          329,
+          975,
+          595
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/11-boomerang/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          995,
+          330,
+          1229,
+          595
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/11-boomerang/NewBing/expressions/07_无语.png",
+        "bounds": [
+          490,
+          619,
+          722,
+          885
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/11-boomerang/NewBing/expressions/08_思考.png",
+        "bounds": [
+          745,
+          620,
+          976,
+          885
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/11-boomerang/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          996,
+          620,
+          1230,
+          885
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/11-boomerang/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          481,
+          910,
+          719,
+          1190
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/11-boomerang/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          740,
+          913,
+          976,
+          1190
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/11-boomerang/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          997,
+          913,
+          1232,
+          1190
+        ]
+      }
+    ],
+    "bounds": [
+      9,
+      22,
+      466,
+      1231
+    ],
+    "overlay": "episodes/11-boomerang/NewBing/overlay.png",
+    "square": "episodes/11-boomerang/NewBing/头像_方.png",
+    "circle": "episodes/11-boomerang/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "11-boomerang",
+    "role": "Copilot",
+    "costume": "虹弧飞手",
+    "atlas": "episodes/11-boomerang/Copilot/atlas.png",
+    "portrait": "episodes/11-boomerang/Copilot/portrait.png",
+    "sheet": "episodes/11-boomerang/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/11-boomerang/Copilot/expressions/01_常态.png",
+        "bounds": [
+          538,
+          20,
+          754,
+          302
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/11-boomerang/Copilot/expressions/02_开心.png",
+        "bounds": [
+          778,
+          20,
+          993,
+          302
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/11-boomerang/Copilot/expressions/03_得意.png",
+        "bounds": [
+          1017,
+          20,
+          1233,
+          302
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/11-boomerang/Copilot/expressions/04_生气.png",
+        "bounds": [
+          538,
+          322,
+          754,
+          599
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/11-boomerang/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          779,
+          322,
+          994,
+          599
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/11-boomerang/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          1018,
+          322,
+          1233,
+          598
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/11-boomerang/Copilot/expressions/07_无语.png",
+        "bounds": [
+          538,
+          617,
+          754,
+          895
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/11-boomerang/Copilot/expressions/08_思考.png",
+        "bounds": [
+          779,
+          617,
+          993,
+          895
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/11-boomerang/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          1018,
+          617,
+          1233,
+          895
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/11-boomerang/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          538,
+          914,
+          754,
+          1205
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/11-boomerang/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          779,
+          918,
+          994,
+          1205
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/11-boomerang/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1018,
+          914,
+          1233,
+          1205
+        ]
+      }
+    ],
+    "bounds": [
+      7,
+      8,
+      516,
+      1229
+    ],
+    "overlay": "episodes/11-boomerang/Copilot/overlay.png",
+    "square": "episodes/11-boomerang/Copilot/头像_方.png",
+    "circle": "episodes/11-boomerang/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "12-team",
+    "role": "NewBing",
+    "costume": "蓝队队长",
+    "atlas": "episodes/12-team/NewBing/atlas.png",
+    "portrait": "episodes/12-team/NewBing/portrait.png",
+    "sheet": "episodes/12-team/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/12-team/NewBing/expressions/01_常态.png",
+        "bounds": [
+          466,
+          17,
+          703,
+          295
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/12-team/NewBing/expressions/02_开心.png",
+        "bounds": [
+          727,
+          16,
+          963,
+          295
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/12-team/NewBing/expressions/03_得意.png",
+        "bounds": [
+          988,
+          16,
+          1224,
+          295
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/12-team/NewBing/expressions/04_生气.png",
+        "bounds": [
+          467,
+          323,
+          706,
+          601
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/12-team/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          728,
+          323,
+          966,
+          601
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/12-team/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          989,
+          322,
+          1226,
+          602
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/12-team/NewBing/expressions/07_无语.png",
+        "bounds": [
+          468,
+          628,
+          707,
+          904
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/12-team/NewBing/expressions/08_思考.png",
+        "bounds": [
+          728,
+          627,
+          967,
+          904
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/12-team/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          990,
+          627,
+          1228,
+          905
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/12-team/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          466,
+          929,
+          706,
+          1218
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/12-team/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          728,
+          936,
+          967,
+          1218
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/12-team/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          989,
+          935,
+          1229,
+          1218
+        ]
+      }
+    ],
+    "bounds": [
+      14,
+      18,
+      413,
+      1218
+    ],
+    "overlay": "episodes/12-team/NewBing/overlay.png",
+    "square": "episodes/12-team/NewBing/头像_方.png",
+    "circle": "episodes/12-team/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "12-team",
+    "role": "Copilot",
+    "costume": "红队队长",
+    "atlas": "episodes/12-team/Copilot/atlas.png",
+    "portrait": "episodes/12-team/Copilot/portrait.png",
+    "sheet": "episodes/12-team/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/12-team/Copilot/expressions/01_常态.png",
+        "bounds": [
+          513,
+          16,
+          737,
+          303
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/12-team/Copilot/expressions/02_开心.png",
+        "bounds": [
+          750,
+          16,
+          972,
+          303
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/12-team/Copilot/expressions/03_得意.png",
+        "bounds": [
+          986,
+          16,
+          1208,
+          303
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/12-team/Copilot/expressions/04_生气.png",
+        "bounds": [
+          513,
+          324,
+          737,
+          612
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/12-team/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          750,
+          324,
+          972,
+          611
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/12-team/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          986,
+          324,
+          1208,
+          611
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/12-team/Copilot/expressions/07_无语.png",
+        "bounds": [
+          513,
+          633,
+          737,
+          919
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/12-team/Copilot/expressions/08_思考.png",
+        "bounds": [
+          750,
+          633,
+          972,
+          919
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/12-team/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          986,
+          633,
+          1208,
+          919
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/12-team/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          513,
+          935,
+          737,
+          1232
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/12-team/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          750,
+          940,
+          973,
+          1232
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/12-team/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          986,
+          940,
+          1208,
+          1232
+        ]
+      }
+    ],
+    "bounds": [
+      4,
+      13,
+      482,
+      1218
+    ],
+    "overlay": "episodes/12-team/Copilot/overlay.png",
+    "square": "episodes/12-team/Copilot/头像_方.png",
+    "circle": "episodes/12-team/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "13-soccer",
+    "role": "NewBing",
+    "costume": "蓝锋前锋",
+    "atlas": "episodes/13-soccer/NewBing/atlas.png",
+    "portrait": "episodes/13-soccer/NewBing/portrait.png",
+    "sheet": "episodes/13-soccer/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/13-soccer/NewBing/expressions/01_常态.png",
+        "bounds": [
+          503,
+          23,
+          731,
+          293
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/13-soccer/NewBing/expressions/02_开心.png",
+        "bounds": [
+          751,
+          23,
+          980,
+          293
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/13-soccer/NewBing/expressions/03_得意.png",
+        "bounds": [
+          999,
+          23,
+          1229,
+          293
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/13-soccer/NewBing/expressions/04_生气.png",
+        "bounds": [
+          502,
+          328,
+          731,
+          595
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/13-soccer/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          751,
+          328,
+          980,
+          595
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/13-soccer/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          1000,
+          328,
+          1230,
+          595
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/13-soccer/NewBing/expressions/07_无语.png",
+        "bounds": [
+          503,
+          630,
+          731,
+          900
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/13-soccer/NewBing/expressions/08_思考.png",
+        "bounds": [
+          751,
+          631,
+          980,
+          900
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/13-soccer/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          1000,
+          630,
+          1227,
+          900
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/13-soccer/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          504,
+          931,
+          731,
+          1212
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/13-soccer/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          751,
+          936,
+          981,
+          1212
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/13-soccer/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          1001,
+          933,
+          1236,
+          1212
+        ]
+      }
+    ],
+    "bounds": [
+      14,
+      16,
+      432,
+      1235
+    ],
+    "overlay": "episodes/13-soccer/NewBing/overlay.png",
+    "square": "episodes/13-soccer/NewBing/头像_方.png",
+    "circle": "episodes/13-soccer/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "13-soccer",
+    "role": "Copilot",
+    "costume": "虹彩门将",
+    "atlas": "episodes/13-soccer/Copilot/atlas.png",
+    "portrait": "episodes/13-soccer/Copilot/portrait.png",
+    "sheet": "episodes/13-soccer/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/13-soccer/Copilot/expressions/01_常态.png",
+        "bounds": [
+          534,
+          14,
+          757,
+          301
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/13-soccer/Copilot/expressions/02_开心.png",
+        "bounds": [
+          771,
+          14,
+          995,
+          301
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/13-soccer/Copilot/expressions/03_得意.png",
+        "bounds": [
+          1008,
+          14,
+          1232,
+          301
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/13-soccer/Copilot/expressions/04_生气.png",
+        "bounds": [
+          533,
+          317,
+          757,
+          607
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/13-soccer/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          771,
+          317,
+          995,
+          607
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/13-soccer/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          1008,
+          317,
+          1233,
+          607
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/13-soccer/Copilot/expressions/07_无语.png",
+        "bounds": [
+          534,
+          623,
+          757,
+          906
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/13-soccer/Copilot/expressions/08_思考.png",
+        "bounds": [
+          771,
+          623,
+          995,
+          906
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/13-soccer/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          1008,
+          621,
+          1233,
+          906
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/13-soccer/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          533,
+          923,
+          757,
+          1212
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/13-soccer/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          771,
+          922,
+          995,
+          1212
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/13-soccer/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1008,
+          923,
+          1233,
+          1212
+        ]
+      }
+    ],
+    "bounds": [
+      6,
+      10,
+      507,
+      1231
+    ],
+    "overlay": "episodes/13-soccer/Copilot/overlay.png",
+    "square": "episodes/13-soccer/Copilot/头像_方.png",
+    "circle": "episodes/13-soccer/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "14-plaid",
+    "role": "NewBing",
+    "costume": "蓝格老员工",
+    "atlas": "episodes/14-plaid/NewBing/atlas.png",
+    "portrait": "episodes/14-plaid/NewBing/portrait.png",
+    "sheet": "episodes/14-plaid/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/14-plaid/NewBing/expressions/01_常态.png",
+        "bounds": [
+          497,
+          29,
+          731,
+          306
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/14-plaid/NewBing/expressions/02_开心.png",
+        "bounds": [
+          747,
+          29,
+          981,
+          305
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/14-plaid/NewBing/expressions/03_得意.png",
+        "bounds": [
+          999,
+          30,
+          1236,
+          305
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/14-plaid/NewBing/expressions/04_生气.png",
+        "bounds": [
+          488,
+          325,
+          724,
+          603
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/14-plaid/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          740,
+          326,
+          978,
+          603
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/14-plaid/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          993,
+          326,
+          1233,
+          603
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/14-plaid/NewBing/expressions/07_无语.png",
+        "bounds": [
+          488,
+          623,
+          725,
+          902
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/14-plaid/NewBing/expressions/08_思考.png",
+        "bounds": [
+          744,
+          623,
+          982,
+          901
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/14-plaid/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          998,
+          625,
+          1235,
+          901
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/14-plaid/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          479,
+          917,
+          719,
+          1204
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/14-plaid/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          740,
+          923,
+          981,
+          1204
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/14-plaid/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          997,
+          925,
+          1238,
+          1205
+        ]
+      }
+    ],
+    "bounds": [
+      20,
+      14,
+      443,
+      1237
+    ],
+    "overlay": "episodes/14-plaid/NewBing/overlay.png",
+    "square": "episodes/14-plaid/NewBing/头像_方.png",
+    "circle": "episodes/14-plaid/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "14-plaid",
+    "role": "Copilot",
+    "costume": "红格老员工",
+    "atlas": "episodes/14-plaid/Copilot/atlas.png",
+    "portrait": "episodes/14-plaid/Copilot/portrait.png",
+    "sheet": "episodes/14-plaid/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/14-plaid/Copilot/expressions/01_常态.png",
+        "bounds": [
+          510,
+          11,
+          740,
+          307
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/14-plaid/Copilot/expressions/02_开心.png",
+        "bounds": [
+          758,
+          11,
+          988,
+          307
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/14-plaid/Copilot/expressions/03_得意.png",
+        "bounds": [
+          1008,
+          10,
+          1238,
+          307
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/14-plaid/Copilot/expressions/04_生气.png",
+        "bounds": [
+          509,
+          317,
+          740,
+          614
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/14-plaid/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          758,
+          318,
+          990,
+          614
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/14-plaid/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          1008,
+          317,
+          1239,
+          614
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/14-plaid/Copilot/expressions/07_无语.png",
+        "bounds": [
+          511,
+          623,
+          740,
+          914
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/14-plaid/Copilot/expressions/08_思考.png",
+        "bounds": [
+          759,
+          622,
+          991,
+          914
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/14-plaid/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          1008,
+          624,
+          1239,
+          914
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/14-plaid/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          507,
+          920,
+          740,
+          1220
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/14-plaid/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          758,
+          924,
+          992,
+          1220
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/14-plaid/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1008,
+          922,
+          1240,
+          1220
+        ]
+      }
+    ],
+    "bounds": [
+      8,
+      5,
+      493,
+      1240
+    ],
+    "overlay": "episodes/14-plaid/Copilot/overlay.png",
+    "square": "episodes/14-plaid/Copilot/头像_方.png",
+    "circle": "episodes/14-plaid/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "14-suit",
+    "role": "NewBing",
+    "costume": "新人排查员",
+    "atlas": "episodes/14-suit/NewBing/atlas.png",
+    "portrait": "episodes/14-suit/NewBing/portrait.png",
+    "sheet": "episodes/14-suit/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/14-suit/NewBing/expressions/01_常态.png",
+        "bounds": [
+          456,
+          14,
+          694,
+          298
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/14-suit/NewBing/expressions/02_开心.png",
+        "bounds": [
+          723,
+          14,
+          961,
+          298
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/14-suit/NewBing/expressions/03_得意.png",
+        "bounds": [
+          989,
+          14,
+          1227,
+          298
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/14-suit/NewBing/expressions/04_生气.png",
+        "bounds": [
+          458,
+          325,
+          699,
+          610
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/14-suit/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          725,
+          326,
+          962,
+          610
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/14-suit/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          992,
+          325,
+          1227,
+          610
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/14-suit/NewBing/expressions/07_无语.png",
+        "bounds": [
+          456,
+          635,
+          696,
+          915
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/14-suit/NewBing/expressions/08_思考.png",
+        "bounds": [
+          725,
+          637,
+          964,
+          915
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/14-suit/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          994,
+          635,
+          1232,
+          915
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/14-suit/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          456,
+          931,
+          700,
+          1232
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/14-suit/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          724,
+          940,
+          966,
+          1234
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/14-suit/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          991,
+          939,
+          1239,
+          1233
+        ]
+      }
+    ],
+    "bounds": [
+      13,
+      14,
+      414,
+      1239
+    ],
+    "overlay": "episodes/14-suit/NewBing/overlay.png",
+    "square": "episodes/14-suit/NewBing/头像_方.png",
+    "circle": "episodes/14-suit/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "14-suit",
+    "role": "Copilot",
+    "costume": "新人审核员",
+    "atlas": "episodes/14-suit/Copilot/atlas.png",
+    "portrait": "episodes/14-suit/Copilot/portrait.png",
+    "sheet": "episodes/14-suit/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/14-suit/Copilot/expressions/01_常态.png",
+        "bounds": [
+          474,
+          9,
+          712,
+          298
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/14-suit/Copilot/expressions/02_开心.png",
+        "bounds": [
+          735,
+          8,
+          973,
+          299
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/14-suit/Copilot/expressions/03_得意.png",
+        "bounds": [
+          996,
+          8,
+          1235,
+          298
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/14-suit/Copilot/expressions/04_生气.png",
+        "bounds": [
+          474,
+          321,
+          712,
+          611
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/14-suit/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          735,
+          320,
+          973,
+          611
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/14-suit/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          996,
+          319,
+          1235,
+          611
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/14-suit/Copilot/expressions/07_无语.png",
+        "bounds": [
+          474,
+          627,
+          712,
+          917
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/14-suit/Copilot/expressions/08_思考.png",
+        "bounds": [
+          735,
+          626,
+          973,
+          917
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/14-suit/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          996,
+          626,
+          1235,
+          917
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/14-suit/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          474,
+          934,
+          712,
+          1232
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/14-suit/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          735,
+          938,
+          973,
+          1232
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/14-suit/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          996,
+          937,
+          1235,
+          1232
+        ]
+      }
+    ],
+    "bounds": [
+      7,
+      14,
+      473,
+      1242
+    ],
+    "overlay": "episodes/14-suit/Copilot/overlay.png",
+    "square": "episodes/14-suit/Copilot/头像_方.png",
+    "circle": "episodes/14-suit/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "15-wulin",
+    "role": "NewBing",
+    "costume": "青锋剑客",
+    "atlas": "episodes/15-wulin/NewBing/atlas.png",
+    "portrait": "episodes/15-wulin/NewBing/portrait.png",
+    "sheet": "episodes/15-wulin/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/15-wulin/NewBing/expressions/01_常态.png",
+        "bounds": [
+          478,
+          24,
+          711,
+          289
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/15-wulin/NewBing/expressions/02_开心.png",
+        "bounds": [
+          731,
+          23,
+          963,
+          289
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/15-wulin/NewBing/expressions/03_得意.png",
+        "bounds": [
+          984,
+          22,
+          1222,
+          289
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/15-wulin/NewBing/expressions/04_生气.png",
+        "bounds": [
+          478,
+          330,
+          712,
+          593
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/15-wulin/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          731,
+          330,
+          965,
+          593
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/15-wulin/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          984,
+          330,
+          1222,
+          593
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/15-wulin/NewBing/expressions/07_无语.png",
+        "bounds": [
+          477,
+          628,
+          712,
+          893
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/15-wulin/NewBing/expressions/08_思考.png",
+        "bounds": [
+          732,
+          629,
+          967,
+          894
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/15-wulin/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          984,
+          629,
+          1223,
+          894
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/15-wulin/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          478,
+          925,
+          714,
+          1202
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/15-wulin/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          731,
+          933,
+          966,
+          1202
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/15-wulin/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          984,
+          933,
+          1224,
+          1202
+        ]
+      }
+    ],
+    "bounds": [
+      14,
+      19,
+      426,
+      1239
+    ],
+    "overlay": "episodes/15-wulin/NewBing/overlay.png",
+    "square": "episodes/15-wulin/NewBing/头像_方.png",
+    "circle": "episodes/15-wulin/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "15-wulin",
+    "role": "Copilot",
+    "costume": "流云拳师",
+    "atlas": "episodes/15-wulin/Copilot/atlas.png",
+    "portrait": "episodes/15-wulin/Copilot/portrait.png",
+    "sheet": "episodes/15-wulin/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/15-wulin/Copilot/expressions/01_常态.png",
+        "bounds": [
+          522,
+          16,
+          744,
+          296
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/15-wulin/Copilot/expressions/02_开心.png",
+        "bounds": [
+          760,
+          17,
+          982,
+          296
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/15-wulin/Copilot/expressions/03_得意.png",
+        "bounds": [
+          998,
+          17,
+          1222,
+          296
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/15-wulin/Copilot/expressions/04_生气.png",
+        "bounds": [
+          524,
+          319,
+          744,
+          597
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/15-wulin/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          761,
+          319,
+          982,
+          597
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/15-wulin/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          999,
+          319,
+          1223,
+          597
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/15-wulin/Copilot/expressions/07_无语.png",
+        "bounds": [
+          522,
+          614,
+          745,
+          892
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/15-wulin/Copilot/expressions/08_思考.png",
+        "bounds": [
+          760,
+          614,
+          983,
+          892
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/15-wulin/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          999,
+          613,
+          1224,
+          894
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/15-wulin/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          522,
+          909,
+          745,
+          1197
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/15-wulin/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          761,
+          911,
+          984,
+          1197
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/15-wulin/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1000,
+          911,
+          1224,
+          1197
+        ]
+      }
+    ],
+    "bounds": [
+      2,
+      10,
+      501,
+      1228
+    ],
+    "overlay": "episodes/15-wulin/Copilot/overlay.png",
+    "square": "episodes/15-wulin/Copilot/头像_方.png",
+    "circle": "episodes/15-wulin/Copilot/头像_圆.png"
+  },
+  {
+    "episode": "SP-generals",
+    "role": "NewBing",
+    "costume": "白羽军师",
+    "atlas": "episodes/SP-generals/NewBing/atlas.png",
+    "portrait": "episodes/SP-generals/NewBing/portrait.png",
+    "sheet": "episodes/SP-generals/NewBing/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/SP-generals/NewBing/expressions/01_常态.png",
+        "bounds": [
+          480,
+          17,
+          715,
+          298
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/SP-generals/NewBing/expressions/02_开心.png",
+        "bounds": [
+          732,
+          17,
+          968,
+          298
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/SP-generals/NewBing/expressions/03_得意.png",
+        "bounds": [
+          984,
+          17,
+          1221,
+          298
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/SP-generals/NewBing/expressions/04_生气.png",
+        "bounds": [
+          480,
+          320,
+          713,
+          597
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/SP-generals/NewBing/expressions/05_伤心.png",
+        "bounds": [
+          730,
+          320,
+          966,
+          597
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/SP-generals/NewBing/expressions/06_震惊.png",
+        "bounds": [
+          984,
+          320,
+          1224,
+          597
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/SP-generals/NewBing/expressions/07_无语.png",
+        "bounds": [
+          482,
+          617,
+          718,
+          892
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/SP-generals/NewBing/expressions/08_思考.png",
+        "bounds": [
+          736,
+          619,
+          973,
+          893
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/SP-generals/NewBing/expressions/09_流口水.png",
+        "bounds": [
+          988,
+          616,
+          1226,
+          894
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/SP-generals/NewBing/expressions/10_头顶铁盆.png",
+        "bounds": [
+          479,
+          923,
+          718,
+          1193
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/SP-generals/NewBing/expressions/11_尴尬地笑.png",
+        "bounds": [
+          736,
+          916,
+          975,
+          1193
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/SP-generals/NewBing/expressions/12_犯困.png",
+        "bounds": [
+          990,
+          916,
+          1226,
+          1193
+        ]
+      }
+    ],
+    "bounds": [
+      10,
+      11,
+      443,
+      1244
+    ],
+    "overlay": "episodes/SP-generals/NewBing/overlay.png",
+    "square": "episodes/SP-generals/NewBing/头像_方.png",
+    "circle": "episodes/SP-generals/NewBing/头像_圆.png"
+  },
+  {
+    "episode": "SP-generals",
+    "role": "Copilot",
+    "costume": "凤翎女将",
+    "atlas": "episodes/SP-generals/Copilot/atlas.png",
+    "portrait": "episodes/SP-generals/Copilot/portrait.png",
+    "sheet": "episodes/SP-generals/Copilot/sheet.png",
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "episodes/SP-generals/Copilot/expressions/01_常态.png",
+        "bounds": [
+          518,
+          15,
+          753,
+          290
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "episodes/SP-generals/Copilot/expressions/02_开心.png",
+        "bounds": [
+          766,
+          16,
+          1001,
+          290
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "episodes/SP-generals/Copilot/expressions/03_得意.png",
+        "bounds": [
+          1015,
+          14,
+          1254,
+          290
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "episodes/SP-generals/Copilot/expressions/04_生气.png",
+        "bounds": [
+          519,
+          310,
+          753,
+          581
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "episodes/SP-generals/Copilot/expressions/05_伤心.png",
+        "bounds": [
+          767,
+          308,
+          1001,
+          581
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "episodes/SP-generals/Copilot/expressions/06_震惊.png",
+        "bounds": [
+          1016,
+          311,
+          1255,
+          581
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "episodes/SP-generals/Copilot/expressions/07_无语.png",
+        "bounds": [
+          518,
+          597,
+          754,
+          871
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "episodes/SP-generals/Copilot/expressions/08_思考.png",
+        "bounds": [
+          768,
+          600,
+          1005,
+          871
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "episodes/SP-generals/Copilot/expressions/09_流口水.png",
+        "bounds": [
+          1020,
+          600,
+          1259,
+          871
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "episodes/SP-generals/Copilot/expressions/10_头顶铁盆.png",
+        "bounds": [
+          518,
+          890,
+          754,
+          1173
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "episodes/SP-generals/Copilot/expressions/11_尴尬地笑.png",
+        "bounds": [
+          769,
+          894,
+          1008,
+          1171
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "episodes/SP-generals/Copilot/expressions/12_犯困.png",
+        "bounds": [
+          1026,
+          894,
+          1267,
+          1171
+        ]
+      }
+    ],
+    "bounds": [
+      1,
+      9,
+      511,
+      1210
+    ],
+    "overlay": "episodes/SP-generals/Copilot/overlay.png",
+    "square": "episodes/SP-generals/Copilot/头像_方.png",
+    "circle": "episodes/SP-generals/Copilot/头像_圆.png"
+  }
+]

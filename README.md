@@ -1,56 +1,60 @@
-# NewBing × Copilot 角色图集
+# 绘集 · 角色立绘与表情制作库
 
-下载仓库并解压，双击 `index.html` 即可离线浏览。首页默认显示**原版**。点选分集或用左右方向键切换，点击立绘或任一表情可单独保存。深色底仅用于检查透明边缘。
+[在线素材库](https://portrait-studio-gesk360.jocundabbey1025.chatgpt.site) · [四套自定义造型](https://portrait-studio-gesk360.jocundabbey1025.chatgpt.site/#outfit=&theme=@custom) · [电梯篇格子衫](https://portrait-studio-gesk360.jocundabbey1025.chatgpt.site/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
 
-[NewBing 原图](episodes/00-original/NewBing/portrait.png) · [Copilot 原图](episodes/00-original/Copilot/portrait.jpeg) · [NewBing 原版表情](episodes/00-original/NewBing/expressions/) · [Copilot 原版表情](episodes/00-original/Copilot/expressions/)
+把角色设定、服装、提示词、生成母版和成品放在同一个项目里。每套服装独立制作，可选择一张十二格或两张六格母版。程序切出 12 张无字透明表情，另出方形、圆形头像和预览图。
 
-![前两行为 NewBing，后两行为 Copilot](preview/original.png)
+![原版、分集和自定义立绘](preview/portraits.png)
 
-两张原版立绘保留上传时的尺寸、格式、白底和工牌。原版表情按各自的制服、发色和发饰重新绘制。全库共 18 张立绘、216 张无字透明表情、36 张头像。
+## 浏览素材
 
-## 分集造型
+在线版仅站点所有者可见。私有 GitHub 仓库需要相应访问权限。下载项目解压后双击 `index.html`，无需安装依赖即可离线浏览。默认打开原版制服，重置可回到首页。上方按角色、服装、主题、表情筛选，选择「全部服装」可比较多个造型。「自定义合集」在主题菜单中。
 
-| 集数 | 主题 | NewBing | Copilot |
-| --- | --- | --- | --- |
-| 00 | 原版 | [原版制服](episodes/00-original/NewBing/) | [原版制服](episodes/00-original/Copilot/) |
-| 10 | 纸上谈兵 | [沙盘主帅](episodes/10-battle/NewBing/) | [战术参谋](episodes/10-battle/Copilot/) |
-| 11 | 回旋镖大作战 | [疾风投手](episodes/11-boomerang/NewBing/) | [虹弧飞手](episodes/11-boomerang/Copilot/) |
-| 12 | 回旋镖团队赛 | [蓝队队长](episodes/12-team/NewBing/) | [红队队长](episodes/12-team/Copilot/) |
-| 13 | 训练 AI 踢足球 | [蓝锋前锋](episodes/13-soccer/NewBing/) | [虹彩门将](episodes/13-soccer/Copilot/) |
-| 14A | 电梯埋雷 · 老员工 | [蓝格老员工](episodes/14-plaid/NewBing/) | [红格老员工](episodes/14-plaid/Copilot/) |
-| 14B | 电梯埋雷 · 新人 | [新人排查员](episodes/14-suit/NewBing/) | [新人审核员](episodes/14-suit/Copilot/) |
-| 15 | 武林大会 | [青锋剑客](episodes/15-wulin/NewBing/) | [流云拳师](episodes/15-wulin/Copilot/) |
-| SP | 名将杀 · 特别篇 | [白羽军师](episodes/SP-generals/NewBing/) | [凤翎女将](episodes/SP-generals/Copilot/) |
+点击图片放大，左右键切换，Esc 关闭。线上保存 WebP 预览或前往 GitHub 打开原图，本地直接保存原文件。页面的色块、标题和标签不写入表情图。
 
-![分集造型从左至右排列，每组左侧为 NewBing，右侧为 Copilot](preview/wardrobe.png)
+| 系列 | NewBing | Copilot |
+| --- | --- | --- |
+| 原版 | [原版制服](episodes/00-original/NewBing/) | [原版制服](episodes/00-original/Copilot/) |
+| 周末日常 | [蓝调信使](characters/NewBing/weekend/) | [雏菊手帐](characters/Copilot/weekend/) |
+| 星夜音乐会 | [星轨指挥官](characters/NewBing/starlight/) | [月光奏鸣曲](characters/Copilot/starlight/) |
+| 10 纸上谈兵 | [沙盘主帅](episodes/10-battle/NewBing/) | [战术参谋](episodes/10-battle/Copilot/) |
+| 11 回旋镖大作战 | [疾风投手](episodes/11-boomerang/NewBing/) | [虹弧飞手](episodes/11-boomerang/Copilot/) |
+| 12 回旋镖团队赛 | [蓝队队长](episodes/12-team/NewBing/) | [红队队长](episodes/12-team/Copilot/) |
+| 13 训练 AI 踢足球 | [蓝锋前锋](episodes/13-soccer/NewBing/) | [虹彩门将](episodes/13-soccer/Copilot/) |
+| 14A 电梯埋雷 · 老员工 | [蓝格老员工](episodes/14-plaid/NewBing/) | [红格老员工](episodes/14-plaid/Copilot/) |
+| 14B 电梯埋雷 · 新人 | [新人排查员](episodes/14-suit/NewBing/) | [新人审核员](episodes/14-suit/Copilot/) |
+| 15 武林大会 | [青锋剑客](episodes/15-wulin/NewBing/) | [流云拳师](episodes/15-wulin/Copilot/) |
+| SP 名将杀 · 特别篇 | [白羽军师](episodes/SP-generals/NewBing/) | [凤翎女将](episodes/SP-generals/Copilot/) |
 
-[全部表情预览](preview/expressions.png) · [电梯篇格子衫表情](preview/elevator.png)
+## 制作任意角色
 
-## 文件规格
+使用 Node.js 24。现有角色是示例，添加新角色无需编辑网页或改动已有角色。先在仓库根目录创建一套配方和提示词。
 
-每个角色的素材位于 `episodes/<分集>/<角色>/`。
-
-- `portrait.png` 或 `portrait.jpeg` 为全身立绘。NewBing 原图 1152×2048，Copilot 原图 1664×2494。分集立绘为 800×1360 透明 PNG，另有 1672×941 的横屏叠加图 `overlay.png`。
-- `expressions/` 内每组 12 张透明 PNG，按同组统一比例从生成母版切出并放大至 768×768，胸口贴底。顺序为常态、开心、得意、生气、伤心、震惊、无语、思考、流口水、头顶铁盆、尴尬地笑、犯困。图片不加文字。
-- `头像_方.png` 和 `头像_圆.png` 从常态表情取景，均为 512×512。
-- `sheet.png` 是四列三行的 1536×1152 总览。`atlas.png` 为 Codex 内置生图生成的母版，`prompt.txt` 为对应的提示词。
-
-## 重建与验证
-
-用 Node.js 24 在仓库根目录运行以下命令。重建使用现有母版，不会调用生图接口。配置见 [design.json](design.json)，素材路径及切图坐标见 [manifest.json](manifest.json)。
-
-```sh
+```powershell
 npm ci
-npm run build
+npm run new -- sora rain "小空" "柠檬雨衣" "雨天" "黑色短发、棕瞳、银色发夹" "黄色雨衣、白色雨靴"
+```
+
+在 `characters/sora/rain/` 中检查 `recipe.json`。修改后用 `npm run prompts -- sora rain` 更新提示词。将 `portrait.txt` 和自己的角色图交给 Codex 内置生图，把选定的立绘保存为 `master.png`。执行 `npm run prepareRefs -- sora rain`，参考生成的全身和上半身图，用 `atlas.txt` 制作透明母版 `atlas.png`，然后运行以下命令。
+
+```powershell
+npm run make -- sora rain
 npm run verify
 ```
 
-验证脚本检查两份原图的 SHA-256、PNG 尺寸和透明通道、表情数量及顺序，并测试默认页、切换和下载链接。
+可以自定义画风、设定、各件服装和 12 个表情名称。两张六格模式的命名、原图保留、验收方法与重新发布步骤见 [制作手册](docs/production.md)。生图在 Codex 中完成，命令行工具只处理本地素材。
 
-## 创作说明
+## 目录和维护
 
-剧集范围与切图方法参考 [meow-ai-arena](https://github.com/chen-006/meow-ai-arena) 的[角色美术说明](https://github.com/chen-006/meow-ai-arena/tree/main/art)，从第 10 集换用新形象开始。电梯篇按老员工格子衫、新人正装分别制作。两位角色以本项目提供的原图为准，分集造型为主题改编，未使用节目组的角色立绘。角色名称及标志仅用于识别。
+| 路径 | 用途 |
+| --- | --- |
+| [characters/](characters/) | 新增角色的标准目录，按角色编号、服装编号分层。含配方、提示词、母版、头像、表情、总览与 output.json |
+| [episodes/](episodes/) | 已制作的原版和分集素材，旧路径和两张白底原图保持不变 |
+| [design.json](design.json) | 旧分集映射、默认表情、首页服装、GitHub 地址 |
+| [manifest.json](manifest.json) | 程序汇总的角色与文件索引，各条记录包含标题、表情顺序和切图位置 |
+| [tools/](tools/) | 配方、切图、校验、预览和静态网站导出工具 |
+| [preview/](preview/) | [原版](preview/original.png)、[电梯篇](preview/elevator.png)、[分集造型](preview/wardrobe.png)、[全部立绘](preview/portraits.png) |
 
-参考项目署名信息  
-角色形象设计参考：小叶子XIYZ（B 站）  
-美术和制作：喵了个猫了个咪了个猫
+`npm run gallery` 刷新现有索引与离线页面，`npm run build` 从全部母版重建，`npm test` 测试自定义角色与两种排版，`npm run web` 导出可部署的静态目录。线上为单独发布的私有站点，仓库提交后需重新导出并部署。
+
+制作思路参考 [chen-006/meow-ai-arena](https://github.com/chen-006/meow-ai-arena) 的角色美术、正式形象 v2、换装与特别篇。原项目的角色形象设计参考为小叶子XIYZ（B 站），美术和制作为喵了个猫了个咪了个猫。本库使用用户提供的原图练习分集换装与独立创作。

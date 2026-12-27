@@ -11,8 +11,8 @@ for(const ep of episodes)for(const [role,costume] of Object.entries(ep.cast)){
  try{
  const {data,info:{width:w,height:h}}=await sharp(atlas).ensureAlpha().raw().toBuffer({resolveWithObject:true});
  const sprites=separate(data,w,h,ep.options?.[role]);
- const original=ep.folder==='original';
- const portrait=dir+(original&&role==='Copilot'?'/portrait.jpeg':'/portrait.png'),sheet=dir+'/sheet.png';
+ const options=ep.options?.[role]||{},original=!!options.facesOnly;
+ const portrait=dir+'/'+(options.portrait||'portrait.png'),sheet=dir+'/sheet.png';
  const entry={episode:ep.key,role,costume,atlas,portrait,sheet,items:[]},grid=[];
  fs.mkdirSync(dir+'/expressions',{recursive:true});
  const busts=sprites.slice(original?0:1);
@@ -50,7 +50,4 @@ for(const ep of episodes)for(const [role,costume] of Object.entries(ep.cast)){
  }catch(e){console.error(dir,e.message);bad.push(dir)}
 }
 if(bad.length){console.error('Incomplete',bad);process.exit(1)}
-fs.writeFileSync('manifest.json',JSON.stringify(entries,null,2)+'\n');
-const template=fs.readFileSync('tools/gallery.html','utf8');
-fs.writeFileSync('index.html',template.replace('__DATA__',()=>JSON.stringify({episodes,entries,emotions}).replaceAll('<','\\u003c')));
-await import('./preview.mjs');
+fs.writeFileSync('episodes/catalog.json',JSON.stringify(entries,null,2)+'\n');
