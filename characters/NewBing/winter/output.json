@@ -1,0 +1,158 @@
+{
+  "dir": "characters/NewBing/winter",
+  "episode": "characters/NewBing/winter",
+  "role": "NewBing",
+  "costume": "霜蓝呢大衣",
+  "outfit": "霜蓝呢大衣",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/NewBing/winter/master.png",
+  "sha256": "D781F67A38EDFDEDFAABF710094A1C29A5F43EEC25C9897A03ED6C8AB5C2A388",
+  "atlases": [
+    "characters/NewBing/winter/atlas.png"
+  ],
+  "atlas": "characters/NewBing/winter/atlas.png",
+  "prompts": [
+    "characters/NewBing/winter/portrait.txt",
+    "characters/NewBing/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/NewBing/winter/expressions/01_常态.png",
+      "bounds": [
+        12,
+        7,
+        353,
+        352
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/NewBing/winter/expressions/02_开心.png",
+      "bounds": [
+        374,
+        6,
+        714,
+        352
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/NewBing/winter/expressions/03_得意.png",
+      "bounds": [
+        736,
+        6,
+        1076,
+        352
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/NewBing/winter/expressions/04_生气.png",
+      "bounds": [
+        1097,
+        6,
+        1438,
+        352
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/NewBing/winter/expressions/05_伤心.png",
+      "bounds": [
+        12,
+        369,
+        353,
+        714
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/NewBing/winter/expressions/06_震惊.png",
+      "bounds": [
+        373,
+        369,
+        714,
+        714
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/NewBing/winter/expressions/07_无语.png",
+      "bounds": [
+        735,
+        369,
+        1076,
+        714
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/NewBing/winter/expressions/08_思考.png",
+      "bounds": [
+        1097,
+        370,
+        1438,
+        714
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/NewBing/winter/expressions/09_流口水.png",
+      "bounds": [
+        12,
+        732,
+        353,
+        1076
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/NewBing/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        373,
+        726,
+        715,
+        1076
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/NewBing/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        736,
+        732,
+        1076,
+        1076
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/NewBing/winter/expressions/12_犯困.png",
+      "bounds": [
+        1097,
+        731,
+        1438,
+        1076
+      ]
+    }
+  ],
+  "overlay": "characters/NewBing/winter/overlay.png",
+  "square": "characters/NewBing/winter/头像_方.png",
+  "circle": "characters/NewBing/winter/头像_圆.png",
+  "sheet": "characters/NewBing/winter/sheet.png"
+}

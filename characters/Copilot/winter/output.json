@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Copilot/winter",
+  "episode": "characters/Copilot/winter",
+  "role": "Copilot",
+  "costume": "极光羽绒服",
+  "outfit": "极光羽绒服",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/Copilot/winter/master.png",
+  "sha256": "83C1490CD045C90C08CF3B119B3B7A1B170A0AB271197C3B9D5EC72D5FA2FFCA",
+  "atlases": [
+    "characters/Copilot/winter/atlas.png"
+  ],
+  "atlas": "characters/Copilot/winter/atlas.png",
+  "prompts": [
+    "characters/Copilot/winter/portrait.txt",
+    "characters/Copilot/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Copilot/winter/expressions/01_常态.png",
+      "bounds": [
+        20,
+        3,
+        352,
+        349
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Copilot/winter/expressions/02_开心.png",
+      "bounds": [
+        381,
+        3,
+        712,
+        349
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Copilot/winter/expressions/03_得意.png",
+      "bounds": [
+        743,
+        3,
+        1076,
+        349
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Copilot/winter/expressions/04_生气.png",
+      "bounds": [
+        1106,
+        3,
+        1436,
+        349
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Copilot/winter/expressions/05_伤心.png",
+      "bounds": [
+        24,
+        364,
+        351,
+        712
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Copilot/winter/expressions/06_震惊.png",
+      "bounds": [
+        382,
+        364,
+        711,
+        711
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Copilot/winter/expressions/07_无语.png",
+      "bounds": [
+        745,
+        364,
+        1076,
+        712
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Copilot/winter/expressions/08_思考.png",
+      "bounds": [
+        1107,
+        365,
+        1434,
+        711
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Copilot/winter/expressions/09_流口水.png",
+      "bounds": [
+        28,
+        726,
+        349,
+        1073
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Copilot/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        384,
+        727,
+        710,
+        1072
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Copilot/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        749,
+        726,
+        1073,
+        1072
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Copilot/winter/expressions/12_犯困.png",
+      "bounds": [
+        1110,
+        727,
+        1433,
+        1072
+      ]
+    }
+  ],
+  "overlay": "characters/Copilot/winter/overlay.png",
+  "square": "characters/Copilot/winter/头像_方.png",
+  "circle": "characters/Copilot/winter/头像_圆.png",
+  "sheet": "characters/Copilot/winter/sheet.png"
+}

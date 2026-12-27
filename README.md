@@ -1,6 +1,6 @@
 # 绘集 · 角色立绘与表情制作库
 
-[在线素材库](https://gesk360.github.io/newbing-copilot-art/) · [四套自定义造型](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=@custom) · [电梯篇格子衫](https://gesk360.github.io/newbing-copilot-art/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
+[在线素材库](https://gesk360.github.io/newbing-copilot-art/) · [自定义造型](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=@custom) · [电梯篇格子衫](https://gesk360.github.io/newbing-copilot-art/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
 
 把角色设定、服装、提示词、生成母版和成品放在同一个项目里。每套服装独立制作，可选择一张十二格或两张六格母版。程序切出 12 张无字透明表情，另出方形、圆形头像和预览图。
 
@@ -15,6 +15,7 @@ GitHub Pages 公开访问，无需登录。仓库中的原图、提示词和提�
 | 系列 | NewBing | Copilot |
 | --- | --- | --- |
 | 原版 | [原版制服](episodes/00-original/NewBing/) | [原版制服](episodes/00-original/Copilot/) |
+| [冬季](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=冬季) | [霜蓝呢大衣](characters/NewBing/winter/) | [极光羽绒服](characters/Copilot/winter/) |
 | 周末日常 | [蓝调信使](characters/NewBing/weekend/) | [雏菊手帐](characters/Copilot/weekend/) |
 | 星夜音乐会 | [星轨指挥官](characters/NewBing/starlight/) | [月光奏鸣曲](characters/Copilot/starlight/) |
 | 10 纸上谈兵 | [沙盘主帅](episodes/10-battle/NewBing/) | [战术参谋](episodes/10-battle/Copilot/) |
