@@ -26,6 +26,12 @@ GitHub Pages 公开访问，无需登录。仓库中的原图、提示词和提�
 | 15 武林大会 | [青锋剑客](episodes/15-wulin/NewBing/) | [流云拳师](episodes/15-wulin/Copilot/) |
 | SP 名将杀 · 特别篇 | [白羽军师](episodes/SP-generals/NewBing/) | [凤翎女将](episodes/SP-generals/Copilot/) |
 
+## 交给 Codex 制作
+
+在本项目中附上角色原图并写明服装即可。可以直接说「给她穿上米白色风衣，搭配绿色围巾，收录到绘集」。[项目操作说明](AGENTS.md) 约定由 Codex 根据参考图制作透明全身立绘和 12 张无字表情，检查并提交成品。需要保密或只想试画时，请明确要求仅本地制作。
+
+Codex 会话负责生图与收录。GitHub Actions 接收 `main` 分支更新，负责发布已有素材。公开仓库里不需要配置生图密钥。查看 [线上版本信息](https://gesk360.github.io/newbing-copilot-art/version.json) 可以核对当前部署的提交。
+
 ## 制作任意角色
 
 使用 Node.js 24。现有角色是示例，添加新角色无需编辑网页或改动已有角色。先在仓库根目录创建一套配方和提示词。

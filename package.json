@@ -12,7 +12,8 @@
     "gallery": "node tools/gallery.mjs",
     "verify": "node tools/verify.mjs",
     "web": "node tools/web.mjs",
-    "test": "node tools/test.mjs"
+    "test": "node tools/test.mjs",
+    "collect": "node tools/collect.mjs"
   },
   "dependencies": {
     "sharp": "0.35.6"

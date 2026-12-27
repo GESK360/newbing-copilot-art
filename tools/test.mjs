@@ -22,19 +22,20 @@ try{
   if(look==='summer'){r.layout='3x2+3x2';r.size=1024;r.emotions[3]='期待'}
   write(folder+'/recipe.json',r);
   cli('prompts',hero,look);
-  await sharp(example.portrait).resize({height:850}).png().toFile(folder+'/master.png');
-  cli('refs',hero,look);
+  await sharp(example.portrait).resize({height:850}).png().toFile(cwd+'/approved.png');
+  run('collect',hero,look,'portrait','approved.png');
+  assert.throws(()=>run('collect',hero,look,'portrait',path.resolve(example.sheet)),/已有不同图片/);
   assert(fs.statSync(folder+'/refs/upper.png').size>0);
-  if(look==='rain')fs.copyFileSync(example.sheet,folder+'/atlas.png');
+  if(look==='rain')fs.copyFileSync(example.sheet,cwd+'/atlas.png');
   else for(const [i,key] of ['A','B'].entries()){
    const layers=[];
    for(let j=0;j<6;j++){
     const input=await sharp(example.items[i*6+j].file).resize(320).png().toBuffer();
     layers.push({input,left:(j%3)*340+10,top:Math.floor(j/3)*340+10});
    }
-   await sharp({create:{width:1020,height:680,channels:4,background:'#00000000'}}).composite(layers).png().toFile(folder+'/'+key+'.png');
+   await sharp({create:{width:1020,height:680,channels:4,background:'#00000000'}}).composite(layers).png().toFile(cwd+'/'+key+'.png');
   }
-  cli('make',hero,look);
+  run('collect',hero,look,'expressions',...(look==='rain'?['atlas.png']:['A.png','B.png']));
   const p=read(folder+'/output.json');
   assert.equal(p.items.length,12);
   assert.equal(p.items[3].expression,r.emotions[3]);
