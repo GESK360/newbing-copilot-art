@@ -66,8 +66,8 @@ npm run verify
 
 `npm run gallery` 从已有成品重建离线页面。`npm run make` 批量处理角色目录，跳过未完成的新草稿。`npm run build` 还会重切旧分集素材。`npm test` 在隔离目录用现有图片模拟第三位角色与两套衣服，不会把测试角色加到图集中。
 
-使用 `git status` 检查准备提交的内容。只提交所需的角色目录、`manifest.json`、`index.html` 和 `preview/` 的更新。原版、定稿、无字透明图和记录保存在私有仓库。禁止把密钥放进提示词、配置、网页或 Git。
+使用 `git status` 检查准备提交的内容。只提交所需的角色目录、`manifest.json`、`index.html` 和 `preview/` 的更新。原版、定稿、无字透明图和记录保存在公开仓库。禁止把密钥放进提示词、配置、网页或 Git。
 
-线上页面使用 `npm run web` 生成的 `dist/`。页面只带索引和压缩预览，原图通过私有 GitHub 链接访问。仓库更新后需重新导出并部署到现有的私有「绘集」站点。Git 推送本身不会自动发布站点。迁移到其他 GitHub 仓库时先更新 `design.json` 的 `repository`，再生成链接。
+每次更新 `main`，[Pages 工作流](../.github/workflows/pages.yml) 都会在独立环境中生成索引、核对图片尺寸、透明通道和表情顺序、导出 `dist/`，再发布到 [GitHub Pages](https://gesk360.github.io/newbing-copilot-art/)。原图和提示词在公开 GitHub 仓库中，站点只部署 HTML、WebP 预览以及 [版本信息](https://gesk360.github.io/newbing-copilot-art/version.json)。校验失败时保留上一次的成功版本。也可以在 Actions 页面手动运行 Publish gallery。迁移到其他 GitHub 仓库时先更新 `design.json` 的 `repository`，再生成链接。
 
 参考项目署名信息见 [原仓库](https://github.com/chen-006/meow-ai-arena)。角色形象设计参考为小叶子XIYZ（B 站），美术和制作为喵了个猫了个咪了个猫。本项目的 NewBing 和 Copilot 原图由用户提供，分集和自定义造型是独立制作的示例。

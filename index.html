@@ -123,7 +123,7 @@ npm run new -- sora rain "小空" "柠檬雨衣" "雨天" "黑色短发、棕瞳
 <article><h3>用参考图制作立绘和表情</h3><p>把角色参考图和 portrait.txt 一起交给 Codex 内置生图。选定全身像后保存为 master.png，运行下面的命令得到全身与上半身参考图。</p><pre>npm run prepareRefs -- sora rain</pre>
 <p>用两张参考图和 atlas.txt 生成透明十二格母版 atlas.png。六格模式分别用 A.txt 和 B.txt 生成 A.png 与 B.png。每格只放一个角色，保留透明间隔，表情不加文字。</p></article>
 <article><h3>切图、质检与收录</h3><pre>npm run make -- sora rain
-npm run verify</pre><p>检查常态和其他表情的头发、眼线、肩线与服装。切换网格和深色底检查透明边缘。满意后提交素材目录、清单、预览图和首页。线上站点由 npm run web 生成的静态文件发布。</p></article>
+npm run verify</pre><p>检查常态和其他表情的头发、眼线、肩线与服装。切换网格和深色底检查透明边缘。满意后提交素材目录、清单、预览图和首页。推送到 main 分支后，GitHub Actions 会校验素材并自动更新公开的 GitHub Pages 图集。</p></article>
 </section>
 </main>
 <dialog id="viewer" aria-labelledby="caption">

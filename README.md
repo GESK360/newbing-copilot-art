@@ -1,6 +1,6 @@
 # 绘集 · 角色立绘与表情制作库
 
-[在线素材库](https://portrait-studio-gesk360.jocundabbey1025.chatgpt.site) · [四套自定义造型](https://portrait-studio-gesk360.jocundabbey1025.chatgpt.site/#outfit=&theme=@custom) · [电梯篇格子衫](https://portrait-studio-gesk360.jocundabbey1025.chatgpt.site/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
+[在线素材库](https://gesk360.github.io/newbing-copilot-art/) · [四套自定义造型](https://gesk360.github.io/newbing-copilot-art/#outfit=&theme=@custom) · [电梯篇格子衫](https://gesk360.github.io/newbing-copilot-art/#outfit=格子衫) · [通用制作手册](docs/production.md) · [全部表情](preview/expressions.png)
 
 把角色设定、服装、提示词、生成母版和成品放在同一个项目里。每套服装独立制作，可选择一张十二格或两张六格母版。程序切出 12 张无字透明表情，另出方形、圆形头像和预览图。
 
@@ -8,7 +8,7 @@
 
 ## 浏览素材
 
-在线版仅站点所有者可见。私有 GitHub 仓库需要相应访问权限。下载项目解压后双击 `index.html`，无需安装依赖即可离线浏览。默认打开原版制服，重置可回到首页。上方按角色、服装、主题、表情筛选，选择「全部服装」可比较多个造型。「自定义合集」在主题菜单中。
+GitHub Pages 公开访问，无需登录。仓库中的原图、提示词和提交历史也公开。下载项目解压后双击 `index.html`，无需安装依赖即可离线浏览。默认打开原版制服，重置可回到首页。上方按角色、服装、主题、表情筛选，选择「全部服装」可比较多个造型。「自定义合集」在主题菜单中。
 
 点击图片放大，左右键切换，Esc 关闭。线上保存 WebP 预览或前往 GitHub 打开原图，本地直接保存原文件。页面的色块、标题和标签不写入表情图。
 
@@ -55,6 +55,6 @@ npm run verify
 | [tools/](tools/) | 配方、切图、校验、预览和静态网站导出工具 |
 | [preview/](preview/) | [原版](preview/original.png)、[电梯篇](preview/elevator.png)、[分集造型](preview/wardrobe.png)、[全部立绘](preview/portraits.png) |
 
-`npm run gallery` 刷新现有索引与离线页面，`npm run build` 从全部母版重建，`npm test` 测试自定义角色与两种排版，`npm run web` 导出可部署的静态目录。线上为单独发布的私有站点，仓库提交后需重新导出并部署。
+`npm run gallery` 刷新现有索引与离线页面，`npm run build` 从全部母版重建，`npm test` 测试自定义角色与两种排版，`npm run web` 导出可部署的静态目录。每次推送到 `main` 后，[GitHub Actions](https://github.com/GESK360/newbing-copilot-art/actions/workflows/pages.yml) 自动校验素材并发布到 GitHub Pages。
 
 制作思路参考 [chen-006/meow-ai-arena](https://github.com/chen-006/meow-ai-arena) 的角色美术、正式形象 v2、换装与特别篇。原项目的角色形象设计参考为小叶子XIYZ（B 站），美术和制作为喵了个猫了个咪了个猫。本库使用用户提供的原图练习分集换装与独立创作。
