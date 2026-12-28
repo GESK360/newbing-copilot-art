@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/summer",
+  "episode": "characters/Qwen/summer",
+  "role": "Qwen",
+  "costume": "荷塘清风",
+  "outfit": "荷塘清风",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Qwen/summer/master.png",
+  "sha256": "A11953DAB5A819FBADA96D541D100F8BA381B024274A0878919F216235F7AA8D",
+  "atlases": [
+    "characters/Qwen/summer/atlas.png"
+  ],
+  "atlas": "characters/Qwen/summer/atlas.png",
+  "prompts": [
+    "characters/Qwen/summer/portrait.txt",
+    "characters/Qwen/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/summer/expressions/01_常态.png",
+      "bounds": [
+        33,
+        14,
+        278,
+        298
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/summer/expressions/02_开心.png",
+      "bounds": [
+        343,
+        14,
+        591,
+        298
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/summer/expressions/03_得意.png",
+      "bounds": [
+        656,
+        14,
+        902,
+        298
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/summer/expressions/04_生气.png",
+      "bounds": [
+        967,
+        15,
+        1215,
+        297
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/summer/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        326,
+        278,
+        609
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/summer/expressions/06_震惊.png",
+      "bounds": [
+        344,
+        328,
+        591,
+        609
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/summer/expressions/07_无语.png",
+      "bounds": [
+        655,
+        327,
+        904,
+        610
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/summer/expressions/08_思考.png",
+      "bounds": [
+        965,
+        327,
+        1217,
+        610
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/summer/expressions/09_流口水.png",
+      "bounds": [
+        33,
+        639,
+        278,
+        922
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        341,
+        633,
+        593,
+        921
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        655,
+        634,
+        903,
+        922
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/summer/expressions/12_犯困.png",
+      "bounds": [
+        969,
+        636,
+        1214,
+        922
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/summer/overlay.png",
+  "square": "characters/Qwen/summer/头像_方.png",
+  "circle": "characters/Qwen/summer/头像_圆.png",
+  "sheet": "characters/Qwen/summer/sheet.png"
+}

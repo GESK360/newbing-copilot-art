@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/summer",
+  "episode": "characters/Kimi/summer",
+  "role": "Kimi",
+  "costume": "柠檬海盐",
+  "outfit": "柠檬海盐",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Kimi/summer/master.png",
+  "sha256": "D13693E7E8B9B56DD6B8266F53DF9A1C3A728FE4C47B7EFE47C8BB3253CC5E90",
+  "atlases": [
+    "characters/Kimi/summer/atlas.png"
+  ],
+  "atlas": "characters/Kimi/summer/atlas.png",
+  "prompts": [
+    "characters/Kimi/summer/portrait.txt",
+    "characters/Kimi/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/summer/expressions/01_常态.png",
+      "bounds": [
+        33,
+        19,
+        277,
+        299
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/summer/expressions/02_开心.png",
+      "bounds": [
+        344,
+        18,
+        593,
+        299
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/summer/expressions/03_得意.png",
+      "bounds": [
+        660,
+        18,
+        904,
+        299
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/summer/expressions/04_生气.png",
+      "bounds": [
+        965,
+        18,
+        1226,
+        298
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/summer/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        332,
+        280,
+        611
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/summer/expressions/06_震惊.png",
+      "bounds": [
+        345,
+        333,
+        593,
+        611
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/summer/expressions/07_无语.png",
+      "bounds": [
+        655,
+        335,
+        910,
+        611
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/summer/expressions/08_思考.png",
+      "bounds": [
+        970,
+        335,
+        1219,
+        611
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/summer/expressions/09_流口水.png",
+      "bounds": [
+        31,
+        648,
+        280,
+        924
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        341,
+        636,
+        597,
+        925
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        656,
+        639,
+        907,
+        925
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/summer/expressions/12_犯困.png",
+      "bounds": [
+        970,
+        639,
+        1219,
+        924
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/summer/overlay.png",
+  "square": "characters/Kimi/summer/头像_方.png",
+  "circle": "characters/Kimi/summer/头像_圆.png",
+  "sheet": "characters/Kimi/summer/sheet.png"
+}

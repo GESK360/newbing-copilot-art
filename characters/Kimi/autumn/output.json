@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/autumn",
+  "episode": "characters/Kimi/autumn",
+  "role": "Kimi",
+  "costume": "桂花小调",
+  "outfit": "桂花小调",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/Kimi/autumn/master.png",
+  "sha256": "F20942391F5420DF6287A1C472D6F84423D48AAF52797BA17EEC48CA32F97592",
+  "atlases": [
+    "characters/Kimi/autumn/atlas.png"
+  ],
+  "atlas": "characters/Kimi/autumn/atlas.png",
+  "prompts": [
+    "characters/Kimi/autumn/portrait.txt",
+    "characters/Kimi/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/autumn/expressions/01_常态.png",
+      "bounds": [
+        25,
+        16,
+        275,
+        285
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/autumn/expressions/02_开心.png",
+      "bounds": [
+        323,
+        13,
+        574,
+        285
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/autumn/expressions/03_得意.png",
+      "bounds": [
+        624,
+        16,
+        874,
+        285
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/autumn/expressions/04_生气.png",
+      "bounds": [
+        923,
+        19,
+        1176,
+        286
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/autumn/expressions/05_伤心.png",
+      "bounds": [
+        22,
+        319,
+        275,
+        586
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/autumn/expressions/06_震惊.png",
+      "bounds": [
+        324,
+        319,
+        574,
+        586
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/autumn/expressions/07_无语.png",
+      "bounds": [
+        621,
+        316,
+        877,
+        586
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/autumn/expressions/08_思考.png",
+      "bounds": [
+        923,
+        315,
+        1175,
+        586
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/autumn/expressions/09_流口水.png",
+      "bounds": [
+        22,
+        618,
+        277,
+        886
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        321,
+        610,
+        578,
+        886
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        621,
+        611,
+        877,
+        886
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/autumn/expressions/12_犯困.png",
+      "bounds": [
+        923,
+        613,
+        1177,
+        886
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/autumn/overlay.png",
+  "square": "characters/Kimi/autumn/头像_方.png",
+  "circle": "characters/Kimi/autumn/头像_圆.png",
+  "sheet": "characters/Kimi/autumn/sheet.png"
+}

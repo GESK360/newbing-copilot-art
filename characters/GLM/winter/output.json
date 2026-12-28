@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/winter",
+  "episode": "characters/GLM/winter",
+  "role": "GLM",
+  "costume": "雪松壁炉",
+  "outfit": "雪松壁炉",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/GLM/winter/master.png",
+  "sha256": "D16E503E0F89FCC403BB52352E9813038075AEA86210FB18E34EBE59BB7A7AC1",
+  "atlases": [
+    "characters/GLM/winter/atlas.png"
+  ],
+  "atlas": "characters/GLM/winter/atlas.png",
+  "prompts": [
+    "characters/GLM/winter/portrait.txt",
+    "characters/GLM/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/winter/expressions/01_常态.png",
+      "bounds": [
+        20,
+        15,
+        280,
+        286
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/winter/expressions/02_开心.png",
+      "bounds": [
+        320,
+        14,
+        581,
+        286
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/winter/expressions/03_得意.png",
+      "bounds": [
+        620,
+        14,
+        882,
+        286
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/winter/expressions/04_生气.png",
+      "bounds": [
+        923,
+        17,
+        1184,
+        286
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/winter/expressions/05_伤心.png",
+      "bounds": [
+        19,
+        320,
+        282,
+        588
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/winter/expressions/06_震惊.png",
+      "bounds": [
+        322,
+        317,
+        580,
+        587
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/winter/expressions/07_无语.png",
+      "bounds": [
+        621,
+        321,
+        882,
+        587
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/winter/expressions/08_思考.png",
+      "bounds": [
+        921,
+        318,
+        1184,
+        587
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/winter/expressions/09_流口水.png",
+      "bounds": [
+        19,
+        620,
+        281,
+        888
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        320,
+        612,
+        582,
+        888
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        621,
+        616,
+        882,
+        888
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/winter/expressions/12_犯困.png",
+      "bounds": [
+        922,
+        615,
+        1184,
+        888
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/winter/overlay.png",
+  "square": "characters/GLM/winter/头像_方.png",
+  "circle": "characters/GLM/winter/头像_圆.png",
+  "sheet": "characters/GLM/winter/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/autumn",
+  "episode": "characters/Qwen/autumn",
+  "role": "Qwen",
+  "costume": "丹枫锦绣",
+  "outfit": "丹枫锦绣",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/Qwen/autumn/master.png",
+  "sha256": "CE4641B80080EA4600386F815DC8EA085155B74FB938EE950B8D3FB9CA076C7A",
+  "atlases": [
+    "characters/Qwen/autumn/atlas.png"
+  ],
+  "atlas": "characters/Qwen/autumn/atlas.png",
+  "prompts": [
+    "characters/Qwen/autumn/portrait.txt",
+    "characters/Qwen/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/autumn/expressions/01_常态.png",
+      "bounds": [
+        38,
+        17,
+        268,
+        295
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/autumn/expressions/02_开心.png",
+      "bounds": [
+        347,
+        17,
+        579,
+        295
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/autumn/expressions/03_得意.png",
+      "bounds": [
+        656,
+        17,
+        888,
+        295
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/autumn/expressions/04_生气.png",
+      "bounds": [
+        964,
+        16,
+        1199,
+        294
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/autumn/expressions/05_伤心.png",
+      "bounds": [
+        37,
+        325,
+        271,
+        603
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/autumn/expressions/06_震惊.png",
+      "bounds": [
+        346,
+        326,
+        580,
+        603
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/autumn/expressions/07_无语.png",
+      "bounds": [
+        656,
+        325,
+        888,
+        603
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/autumn/expressions/08_思考.png",
+      "bounds": [
+        963,
+        325,
+        1199,
+        603
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/autumn/expressions/09_流口水.png",
+      "bounds": [
+        37,
+        634,
+        271,
+        913
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        342,
+        628,
+        582,
+        912
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        653,
+        631,
+        889,
+        912
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/autumn/expressions/12_犯困.png",
+      "bounds": [
+        963,
+        630,
+        1198,
+        912
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/autumn/overlay.png",
+  "square": "characters/Qwen/autumn/头像_方.png",
+  "circle": "characters/Qwen/autumn/头像_圆.png",
+  "sheet": "characters/Qwen/autumn/sheet.png"
+}

@@ -1,0 +1,25 @@
+{
+  "role": "GLM",
+  "outfit": "栗色书斋",
+  "theme": "秋季",
+  "identity": "GLM. Straight long black hair, inky blue underside, straight bangs, grey eyes, large wide black animal ears with white fluff, black sleeping mask with white closed eyelashes and white frills up on her forehead, twin silver bells at viewer RIGHT, one large black fluffy fox tail tipped in white. Replace letter badges with plain dark diamonds.",
+  "clothes": "Old library dark academia outfit. Chestnut and oatmeal argyle knitted sweater vest over an ivory blouse with burgundy ribbon under pointed collar, brown tartan long skirt, dark oxford shoes. Hold two antique hardbacks with plain unlettered spines.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

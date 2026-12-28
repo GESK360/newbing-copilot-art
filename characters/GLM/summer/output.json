@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/summer",
+  "episode": "characters/GLM/summer",
+  "role": "GLM",
+  "costume": "金鱼夏祭",
+  "outfit": "金鱼夏祭",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/GLM/summer/master.png",
+  "sha256": "831686D5CC9736BCDAD2FD933463FF3E07AEE95A1B7FA21F56EA5F486C6A14DE",
+  "atlases": [
+    "characters/GLM/summer/atlas.png"
+  ],
+  "atlas": "characters/GLM/summer/atlas.png",
+  "prompts": [
+    "characters/GLM/summer/portrait.txt",
+    "characters/GLM/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/summer/expressions/01_常态.png",
+      "bounds": [
+        18,
+        26,
+        289,
+        294
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/summer/expressions/02_开心.png",
+      "bounds": [
+        327,
+        26,
+        597,
+        294
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/summer/expressions/03_得意.png",
+      "bounds": [
+        634,
+        26,
+        905,
+        294
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/summer/expressions/04_生气.png",
+      "bounds": [
+        942,
+        23,
+        1211,
+        294
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/summer/expressions/05_伤心.png",
+      "bounds": [
+        18,
+        332,
+        289,
+        602
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/summer/expressions/06_震惊.png",
+      "bounds": [
+        327,
+        332,
+        597,
+        602
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/summer/expressions/07_无语.png",
+      "bounds": [
+        635,
+        331,
+        903,
+        602
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/summer/expressions/08_思考.png",
+      "bounds": [
+        942,
+        332,
+        1211,
+        602
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/summer/expressions/09_流口水.png",
+      "bounds": [
+        19,
+        640,
+        289,
+        910
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        327,
+        626,
+        595,
+        909
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        636,
+        637,
+        903,
+        909
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/summer/expressions/12_犯困.png",
+      "bounds": [
+        941,
+        637,
+        1214,
+        909
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/summer/overlay.png",
+  "square": "characters/GLM/summer/头像_方.png",
+  "circle": "characters/GLM/summer/头像_圆.png",
+  "sheet": "characters/GLM/summer/sheet.png"
+}

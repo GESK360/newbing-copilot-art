@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/autumn",
+  "episode": "characters/GLM/autumn",
+  "role": "GLM",
+  "costume": "栗色书斋",
+  "outfit": "栗色书斋",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/GLM/autumn/master.png",
+  "sha256": "00AEF6FE6084EED6832227446405963A5CB5EBFAC6349F751C89F43F2683DC73",
+  "atlases": [
+    "characters/GLM/autumn/atlas.png"
+  ],
+  "atlas": "characters/GLM/autumn/atlas.png",
+  "prompts": [
+    "characters/GLM/autumn/portrait.txt",
+    "characters/GLM/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/autumn/expressions/01_常态.png",
+      "bounds": [
+        23,
+        14,
+        277,
+        287
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/autumn/expressions/02_开心.png",
+      "bounds": [
+        322,
+        14,
+        578,
+        287
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/autumn/expressions/03_得意.png",
+      "bounds": [
+        623,
+        14,
+        880,
+        287
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/autumn/expressions/04_生气.png",
+      "bounds": [
+        925,
+        13,
+        1180,
+        286
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/autumn/expressions/05_伤心.png",
+      "bounds": [
+        21,
+        315,
+        278,
+        587
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/autumn/expressions/06_震惊.png",
+      "bounds": [
+        322,
+        314,
+        579,
+        587
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/autumn/expressions/07_无语.png",
+      "bounds": [
+        623,
+        314,
+        879,
+        587
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/autumn/expressions/08_思考.png",
+      "bounds": [
+        925,
+        314,
+        1182,
+        587
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/autumn/expressions/09_流口水.png",
+      "bounds": [
+        22,
+        616,
+        278,
+        888
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        321,
+        612,
+        580,
+        889
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        623,
+        615,
+        882,
+        889
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/autumn/expressions/12_犯困.png",
+      "bounds": [
+        925,
+        615,
+        1180,
+        889
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/autumn/overlay.png",
+  "square": "characters/GLM/autumn/头像_方.png",
+  "circle": "characters/GLM/autumn/头像_圆.png",
+  "sheet": "characters/GLM/autumn/sheet.png"
+}

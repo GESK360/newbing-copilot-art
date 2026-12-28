@@ -1,0 +1,158 @@
+{
+  "dir": "characters/DeepSeek/autumn",
+  "episode": "characters/DeepSeek/autumn",
+  "role": "DeepSeek",
+  "costume": "枫港旅人",
+  "outfit": "枫港旅人",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/DeepSeek/autumn/master.png",
+  "sha256": "9A14A6926AFF795E92EFC24BA79C809345A8D1784C065F60E1F7701FC2CBB92D",
+  "atlases": [
+    "characters/DeepSeek/autumn/atlas.png"
+  ],
+  "atlas": "characters/DeepSeek/autumn/atlas.png",
+  "prompts": [
+    "characters/DeepSeek/autumn/portrait.txt",
+    "characters/DeepSeek/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/DeepSeek/autumn/expressions/01_常态.png",
+      "bounds": [
+        28,
+        11,
+        273,
+        289
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/DeepSeek/autumn/expressions/02_开心.png",
+      "bounds": [
+        333,
+        11,
+        575,
+        289
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/DeepSeek/autumn/expressions/03_得意.png",
+      "bounds": [
+        636,
+        15,
+        877,
+        289
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/DeepSeek/autumn/expressions/04_生气.png",
+      "bounds": [
+        938,
+        15,
+        1182,
+        288
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/DeepSeek/autumn/expressions/05_伤心.png",
+      "bounds": [
+        29,
+        320,
+        271,
+        591
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/DeepSeek/autumn/expressions/06_震惊.png",
+      "bounds": [
+        333,
+        318,
+        575,
+        591
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/DeepSeek/autumn/expressions/07_无语.png",
+      "bounds": [
+        636,
+        320,
+        878,
+        592
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/DeepSeek/autumn/expressions/08_思考.png",
+      "bounds": [
+        939,
+        319,
+        1179,
+        592
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/DeepSeek/autumn/expressions/09_流口水.png",
+      "bounds": [
+        32,
+        622,
+        271,
+        895
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/DeepSeek/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        329,
+        615,
+        578,
+        894
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/DeepSeek/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        635,
+        622,
+        877,
+        894
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/DeepSeek/autumn/expressions/12_犯困.png",
+      "bounds": [
+        938,
+        619,
+        1181,
+        894
+      ]
+    }
+  ],
+  "overlay": "characters/DeepSeek/autumn/overlay.png",
+  "square": "characters/DeepSeek/autumn/头像_方.png",
+  "circle": "characters/DeepSeek/autumn/头像_圆.png",
+  "sheet": "characters/DeepSeek/autumn/sheet.png"
+}

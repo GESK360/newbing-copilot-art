@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/spring",
+  "episode": "characters/Kimi/spring",
+  "role": "Kimi",
+  "costume": "紫藤琴音",
+  "outfit": "紫藤琴音",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/Kimi/spring/master.png",
+  "sha256": "B1CFFC7AC2C393994B96BC403C84D4A8372B07B4EC80E6EEE2F2A4CF6FCF4B2F",
+  "atlases": [
+    "characters/Kimi/spring/atlas.png"
+  ],
+  "atlas": "characters/Kimi/spring/atlas.png",
+  "prompts": [
+    "characters/Kimi/spring/portrait.txt",
+    "characters/Kimi/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/spring/expressions/01_常态.png",
+      "bounds": [
+        13,
+        31,
+        275,
+        274
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/spring/expressions/02_开心.png",
+      "bounds": [
+        299,
+        31,
+        566,
+        275
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/spring/expressions/03_得意.png",
+      "bounds": [
+        589,
+        30,
+        855,
+        274
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/spring/expressions/04_生气.png",
+      "bounds": [
+        880,
+        34,
+        1142,
+        275
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/spring/expressions/05_伤心.png",
+      "bounds": [
+        11,
+        322,
+        275,
+        563
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/spring/expressions/06_震惊.png",
+      "bounds": [
+        300,
+        323,
+        565,
+        564
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/spring/expressions/07_无语.png",
+      "bounds": [
+        590,
+        323,
+        854,
+        564
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/spring/expressions/08_思考.png",
+      "bounds": [
+        878,
+        323,
+        1143,
+        564
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/spring/expressions/09_流口水.png",
+      "bounds": [
+        10,
+        612,
+        276,
+        852
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        302,
+        598,
+        565,
+        852
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        588,
+        601,
+        857,
+        853
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/spring/expressions/12_犯困.png",
+      "bounds": [
+        878,
+        600,
+        1145,
+        853
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/spring/overlay.png",
+  "square": "characters/Kimi/spring/头像_方.png",
+  "circle": "characters/Kimi/spring/头像_圆.png",
+  "sheet": "characters/Kimi/spring/sheet.png"
+}

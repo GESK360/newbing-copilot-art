@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/spring",
+  "episode": "characters/GLM/spring",
+  "role": "GLM",
+  "costume": "铃兰手记",
+  "outfit": "铃兰手记",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/GLM/spring/master.png",
+  "sha256": "F75DFE472C4745E43487ED2710468EA4C410BABFA5C97487210D0A9E43D2ED47",
+  "atlases": [
+    "characters/GLM/spring/atlas.png"
+  ],
+  "atlas": "characters/GLM/spring/atlas.png",
+  "prompts": [
+    "characters/GLM/spring/portrait.txt",
+    "characters/GLM/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/spring/expressions/01_常态.png",
+      "bounds": [
+        21,
+        16,
+        284,
+        292
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/spring/expressions/02_开心.png",
+      "bounds": [
+        327,
+        17,
+        590,
+        292
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/spring/expressions/03_得意.png",
+      "bounds": [
+        633,
+        16,
+        895,
+        292
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/spring/expressions/04_生气.png",
+      "bounds": [
+        939,
+        17,
+        1202,
+        291
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/spring/expressions/05_伤心.png",
+      "bounds": [
+        21,
+        323,
+        284,
+        597
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/spring/expressions/06_震惊.png",
+      "bounds": [
+        327,
+        323,
+        589,
+        598
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/spring/expressions/07_无语.png",
+      "bounds": [
+        633,
+        323,
+        896,
+        598
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/spring/expressions/08_思考.png",
+      "bounds": [
+        939,
+        323,
+        1201,
+        598
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/spring/expressions/09_流口水.png",
+      "bounds": [
+        21,
+        629,
+        283,
+        904
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        326,
+        621,
+        589,
+        904
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        633,
+        629,
+        896,
+        904
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/spring/expressions/12_犯困.png",
+      "bounds": [
+        939,
+        629,
+        1201,
+        904
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/spring/overlay.png",
+  "square": "characters/GLM/spring/头像_方.png",
+  "circle": "characters/GLM/spring/头像_圆.png",
+  "sheet": "characters/GLM/spring/sheet.png"
+}

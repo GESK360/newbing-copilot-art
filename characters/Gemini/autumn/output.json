@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/autumn",
+  "episode": "characters/Gemini/autumn",
+  "role": "Gemini",
+  "costume": "南瓜星夜",
+  "outfit": "南瓜星夜",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/Gemini/autumn/master.png",
+  "sha256": "8D5380554525F59021915D908A0FC0293C434D2FC5DE7733AD2B04141A7E8247",
+  "atlases": [
+    "characters/Gemini/autumn/atlas.png"
+  ],
+  "atlas": "characters/Gemini/autumn/atlas.png",
+  "prompts": [
+    "characters/Gemini/autumn/portrait.txt",
+    "characters/Gemini/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/autumn/expressions/01_常态.png",
+      "bounds": [
+        9,
+        39,
+        286,
+        284
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/autumn/expressions/02_开心.png",
+      "bounds": [
+        308,
+        39,
+        585,
+        283
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/autumn/expressions/03_得意.png",
+      "bounds": [
+        606,
+        39,
+        883,
+        284
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/autumn/expressions/04_生气.png",
+      "bounds": [
+        903,
+        41,
+        1181,
+        284
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/autumn/expressions/05_伤心.png",
+      "bounds": [
+        10,
+        339,
+        287,
+        582
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/autumn/expressions/06_震惊.png",
+      "bounds": [
+        308,
+        337,
+        586,
+        581
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/autumn/expressions/07_无语.png",
+      "bounds": [
+        606,
+        337,
+        883,
+        582
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/autumn/expressions/08_思考.png",
+      "bounds": [
+        904,
+        337,
+        1180,
+        581
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/autumn/expressions/09_流口水.png",
+      "bounds": [
+        9,
+        634,
+        287,
+        879
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        308,
+        634,
+        585,
+        879
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        606,
+        630,
+        883,
+        879
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/autumn/expressions/12_犯困.png",
+      "bounds": [
+        903,
+        630,
+        1181,
+        879
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/autumn/overlay.png",
+  "square": "characters/Gemini/autumn/头像_方.png",
+  "circle": "characters/Gemini/autumn/头像_圆.png",
+  "sheet": "characters/Gemini/autumn/sheet.png"
+}

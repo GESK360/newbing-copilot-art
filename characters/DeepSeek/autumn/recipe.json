@@ -1,0 +1,25 @@
+{
+  "role": "DeepSeek",
+  "outfit": "枫港旅人",
+  "theme": "秋季",
+  "identity": "DeepSeek. Deep ocean blue long wavy hair fading to cyan tips, one curved ahoge, blue eyes, small horizontal navy whale fins with pale undersides at her temples, little teal bow on viewer RIGHT, dark whale tail with two flukes behind skirt.",
+  "clothes": "Autumn harbor traveler in a cinnamon double-breasted belted trench coat with turned lapels, rust and gold checked knit scarf, navy culottes and brown ankle boots. Wears a small vintage brass-lens camera on a leather strap.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

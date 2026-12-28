@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/spring",
+  "episode": "characters/Qwen/spring",
+  "role": "Qwen",
+  "costume": "桃枝春茶",
+  "outfit": "桃枝春茶",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/Qwen/spring/master.png",
+  "sha256": "BD66E58B9CFEE3F4BC1E857E42E8CEDC7BB7E1D49B076F0C6DD3AB09F0C145BB",
+  "atlases": [
+    "characters/Qwen/spring/atlas.png"
+  ],
+  "atlas": "characters/Qwen/spring/atlas.png",
+  "prompts": [
+    "characters/Qwen/spring/portrait.txt",
+    "characters/Qwen/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/spring/expressions/01_常态.png",
+      "bounds": [
+        38,
+        11,
+        279,
+        303
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/spring/expressions/02_开心.png",
+      "bounds": [
+        351,
+        14,
+        598,
+        302
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/spring/expressions/03_得意.png",
+      "bounds": [
+        667,
+        11,
+        915,
+        303
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/spring/expressions/04_生气.png",
+      "bounds": [
+        988,
+        11,
+        1230,
+        303
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/spring/expressions/05_伤心.png",
+      "bounds": [
+        35,
+        326,
+        279,
+        619
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/spring/expressions/06_震惊.png",
+      "bounds": [
+        351,
+        328,
+        598,
+        620
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/spring/expressions/07_无语.png",
+      "bounds": [
+        668,
+        329,
+        917,
+        619
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/spring/expressions/08_思考.png",
+      "bounds": [
+        979,
+        329,
+        1238,
+        620
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/spring/expressions/09_流口水.png",
+      "bounds": [
+        31,
+        648,
+        284,
+        936
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        349,
+        649,
+        602,
+        936
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        665,
+        645,
+        918,
+        937
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/spring/expressions/12_犯困.png",
+      "bounds": [
+        984,
+        647,
+        1235,
+        937
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/spring/overlay.png",
+  "square": "characters/Qwen/spring/头像_方.png",
+  "circle": "characters/Qwen/spring/头像_圆.png",
+  "sheet": "characters/Qwen/spring/sheet.png"
+}

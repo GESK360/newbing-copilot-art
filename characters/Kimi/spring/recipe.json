@@ -1,0 +1,25 @@
+{
+  "role": "Kimi",
+  "outfit": "紫藤琴音",
+  "theme": "春季",
+  "identity": "Kimi. Long flowing silvery white hair with pale blue tips, pale grey lilac eyes, white ruffle headband, on viewer RIGHT navy bow with a silver crescent and black triangle prism refracting a tiny rainbow and dangling silver musical note. No animal ears. Use plain blue gems instead of letters.",
+  "clothes": "Wisteria lilac dress with translucent long poet sleeves over a lined bodice, lace yoke, delicate violet bow with gold treble clef pin, ombre wisteria flower embroidery down the calf-length skirt, lilac ankle strap shoes. Hold a slim silver concert flute at waist.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

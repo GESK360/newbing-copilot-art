@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/winter",
+  "episode": "characters/Gemini/winter",
+  "role": "Gemini",
+  "costume": "星糖初雪",
+  "outfit": "星糖初雪",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/Gemini/winter/master.png",
+  "sha256": "13CFC86F0FE9216F2A903D7298A5E0B1B5938590EB5404741C139DF25861DB0C",
+  "atlases": [
+    "characters/Gemini/winter/atlas.png"
+  ],
+  "atlas": "characters/Gemini/winter/atlas.png",
+  "prompts": [
+    "characters/Gemini/winter/portrait.txt",
+    "characters/Gemini/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/winter/expressions/01_常态.png",
+      "bounds": [
+        13,
+        35,
+        272,
+        271
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/winter/expressions/02_开心.png",
+      "bounds": [
+        301,
+        35,
+        556,
+        271
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/winter/expressions/03_得意.png",
+      "bounds": [
+        585,
+        34,
+        843,
+        271
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/winter/expressions/04_生气.png",
+      "bounds": [
+        870,
+        35,
+        1131,
+        272
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/winter/expressions/05_伤心.png",
+      "bounds": [
+        11,
+        322,
+        275,
+        558
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/winter/expressions/06_震惊.png",
+      "bounds": [
+        296,
+        322,
+        560,
+        558
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/winter/expressions/07_无语.png",
+      "bounds": [
+        584,
+        322,
+        844,
+        557
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/winter/expressions/08_思考.png",
+      "bounds": [
+        870,
+        322,
+        1131,
+        557
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/winter/expressions/09_流口水.png",
+      "bounds": [
+        12,
+        608,
+        273,
+        843
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        296,
+        604,
+        560,
+        844
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        584,
+        603,
+        844,
+        844
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/winter/expressions/12_犯困.png",
+      "bounds": [
+        868,
+        604,
+        1134,
+        844
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/winter/overlay.png",
+  "square": "characters/Gemini/winter/头像_方.png",
+  "circle": "characters/Gemini/winter/头像_圆.png",
+  "sheet": "characters/Gemini/winter/sheet.png"
+}

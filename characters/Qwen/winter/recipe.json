@@ -1,0 +1,25 @@
+{
+  "role": "Qwen",
+  "outfit": "瑞雪红梅",
+  "theme": "冬季",
+  "identity": "Qwen. Periwinkle blue wavy long hair, a single thick braid hanging in FRONT on viewer RIGHT, lilac eyes, tiny tilted indigo hat with white trim, decorative three petal white pin and blue tassel on viewer LEFT, gold drop earrings. No animal ears.",
+  "clothes": "Scarlet Chinese winter cloak with thick white fur collar and gold plum blossom embroidery, red knotted frog clasp, long pale ivory embroidered skirt and red winter boots. Carries a small round red lantern with gold tassel below waist.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

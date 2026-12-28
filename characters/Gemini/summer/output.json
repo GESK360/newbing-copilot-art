@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/summer",
+  "episode": "characters/Gemini/summer",
+  "role": "Gemini",
+  "costume": "星砂汽水",
+  "outfit": "星砂汽水",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Gemini/summer/master.png",
+  "sha256": "9EFAB0D126B3D9A9D43A3376BEFDB49DD0C58E48A5B6F10E5F0E2C9D78B46288",
+  "atlases": [
+    "characters/Gemini/summer/atlas.png"
+  ],
+  "atlas": "characters/Gemini/summer/atlas.png",
+  "prompts": [
+    "characters/Gemini/summer/portrait.txt",
+    "characters/Gemini/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/summer/expressions/01_常态.png",
+      "bounds": [
+        35,
+        16,
+        274,
+        296
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/summer/expressions/02_开心.png",
+      "bounds": [
+        346,
+        16,
+        586,
+        296
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/summer/expressions/03_得意.png",
+      "bounds": [
+        658,
+        17,
+        898,
+        296
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/summer/expressions/04_生气.png",
+      "bounds": [
+        967,
+        17,
+        1208,
+        297
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/summer/expressions/05_伤心.png",
+      "bounds": [
+        34,
+        327,
+        275,
+        607
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/summer/expressions/06_震惊.png",
+      "bounds": [
+        346,
+        329,
+        588,
+        608
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/summer/expressions/07_无语.png",
+      "bounds": [
+        657,
+        333,
+        897,
+        607
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/summer/expressions/08_思考.png",
+      "bounds": [
+        967,
+        335,
+        1208,
+        608
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/summer/expressions/09_流口水.png",
+      "bounds": [
+        34,
+        645,
+        277,
+        919
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        341,
+        640,
+        590,
+        918
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        656,
+        638,
+        896,
+        918
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/summer/expressions/12_犯困.png",
+      "bounds": [
+        968,
+        632,
+        1210,
+        919
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/summer/overlay.png",
+  "square": "characters/Gemini/summer/头像_方.png",
+  "circle": "characters/Gemini/summer/头像_圆.png",
+  "sheet": "characters/Gemini/summer/sheet.png"
+}

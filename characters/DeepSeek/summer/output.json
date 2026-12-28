@@ -1,0 +1,158 @@
+{
+  "dir": "characters/DeepSeek/summer",
+  "episode": "characters/DeepSeek/summer",
+  "role": "DeepSeek",
+  "costume": "鲸浪假日",
+  "outfit": "鲸浪假日",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/DeepSeek/summer/master.png",
+  "sha256": "B641DAB7F03A20FE71C563697F6965DED845AACEA574AC9195B487B995586733",
+  "atlases": [
+    "characters/DeepSeek/summer/atlas.png"
+  ],
+  "atlas": "characters/DeepSeek/summer/atlas.png",
+  "prompts": [
+    "characters/DeepSeek/summer/portrait.txt",
+    "characters/DeepSeek/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/DeepSeek/summer/expressions/01_常态.png",
+      "bounds": [
+        16,
+        31,
+        273,
+        275
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/DeepSeek/summer/expressions/02_开心.png",
+      "bounds": [
+        305,
+        31,
+        563,
+        276
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/DeepSeek/summer/expressions/03_得意.png",
+      "bounds": [
+        596,
+        31,
+        852,
+        276
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/DeepSeek/summer/expressions/04_生气.png",
+      "bounds": [
+        885,
+        34,
+        1145,
+        276
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/DeepSeek/summer/expressions/05_伤心.png",
+      "bounds": [
+        15,
+        324,
+        275,
+        565
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/DeepSeek/summer/expressions/06_震惊.png",
+      "bounds": [
+        301,
+        325,
+        567,
+        567
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/DeepSeek/summer/expressions/07_无语.png",
+      "bounds": [
+        595,
+        323,
+        854,
+        565
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/DeepSeek/summer/expressions/08_思考.png",
+      "bounds": [
+        885,
+        323,
+        1144,
+        565
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/DeepSeek/summer/expressions/09_流口水.png",
+      "bounds": [
+        10,
+        613,
+        279,
+        856
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/DeepSeek/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        303,
+        618,
+        566,
+        855
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/DeepSeek/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        594,
+        614,
+        854,
+        855
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/DeepSeek/summer/expressions/12_犯困.png",
+      "bounds": [
+        884,
+        612,
+        1146,
+        855
+      ]
+    }
+  ],
+  "overlay": "characters/DeepSeek/summer/overlay.png",
+  "square": "characters/DeepSeek/summer/头像_方.png",
+  "circle": "characters/DeepSeek/summer/头像_圆.png",
+  "sheet": "characters/DeepSeek/summer/sheet.png"
+}

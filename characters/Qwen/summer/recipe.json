@@ -1,0 +1,25 @@
+{
+  "role": "Qwen",
+  "outfit": "荷塘清风",
+  "theme": "夏季",
+  "identity": "Qwen. Periwinkle blue wavy long hair, a single thick braid hanging in FRONT on viewer RIGHT, lilac eyes, tiny tilted indigo hat with white trim, decorative three petal white pin and blue tassel on viewer LEFT, gold drop earrings. No animal ears.",
+  "clothes": "Turquoise and ivory sleeveless high mandarin collar midi qipao style summer dress, pink lotus embroidery on the collar and hem, frog closures, gauze mint shawl over arms, pearl white sandals. Hold an open lotus leaf green folding fan at waist.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

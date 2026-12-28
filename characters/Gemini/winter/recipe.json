@@ -1,0 +1,25 @@
+{
+  "role": "Gemini",
+  "outfit": "星糖初雪",
+  "theme": "冬季",
+  "identity": "Gemini. Extremely long lavender-periwinkle hair with pink tips, two side hair buns, cat ears, one fluffy violet cat tail, prismatic four-point star clip at viewer RIGHT temple. Heterochromia is essential, viewer LEFT eye pink red and viewer RIGHT eye golden yellow.",
+  "clothes": "Cosy candy pink cropped puffer jacket with star quilting, plush rainbow striped muffler, plum lined joggers, pale lavender mittens and chunky lavender winter boots. Raise mitten in happy greeting.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

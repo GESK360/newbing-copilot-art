@@ -1,0 +1,25 @@
+{
+  "role": "Gemini",
+  "outfit": "樱桃花信",
+  "theme": "春季",
+  "identity": "Gemini. Extremely long lavender-periwinkle hair with pink tips, two side hair buns, cat ears, one fluffy violet cat tail, prismatic four-point star clip at viewer RIGHT temple. Heterochromia is essential, viewer LEFT eye pink red and viewer RIGHT eye golden yellow.",
+  "clothes": "Blush pink cropped cable cardigan, cream petal collar with a cherry red ribbon and cherry blossom brooch, flared ivory tea dress printed with dainty cherry sprays, ankle socks and red Mary Janes. Carry a wicker basket with pink flowers.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}
