@@ -12,7 +12,21 @@ GitHub Pages 公开访问，无需登录。仓库中的原图、提示词和提�
 
 点击顶部「喵了个猫 · 全部」查看所有分集造型，点选期号查看单期。窄屏可用「选择分集」菜单。[第 14 期电梯埋雷](https://gesk360.github.io/newbing-copilot-art/#theme=@ep-14) 同时展示老员工和新人，也可以单独选择 14A 或 14B。
 
-点击图片放大，左右键切换，Esc 关闭。线上保存 WebP 预览或前往 GitHub 打开原图，本地直接保存原文件。页面的色块、标题和标签不写入表情图。
+点击图片放大，左右键切换，Esc 关闭。线上使用 WebP 预览。PNG 素材可直接保存原图，下载失败时可从 GitHub 原图链接获取。本地直接保存原文件。页面的色块、标题和标签不写入表情图。
+
+### 按角色浏览
+
+以下角色按名字分目录。每个目录下的 `00-original` 为当前造型，其他子目录按集数编号。每套含全身立绘、横屏立绘、两种头像、12 张透明表情和总览，图片均为 PNG。
+
+| 全部造型 | 当前造型 | 喵了个猫 | 制作文件 |
+| --- | --- | --- | --- |
+| [DeepSeek](https://gesk360.github.io/newbing-copilot-art/#role=DeepSeek&outfit=) | [鲸尾女仆裙](characters/DeepSeek/00-original/) | [分集造型](https://gesk360.github.io/newbing-copilot-art/#role=DeepSeek&theme=@episodes) | [角色目录](characters/DeepSeek/) |
+| [Gemini](https://gesk360.github.io/newbing-copilot-art/#role=Gemini&outfit=) | [星辉幻彩裙](characters/Gemini/00-original/) | [分集造型](https://gesk360.github.io/newbing-copilot-art/#role=Gemini&theme=@episodes) | [角色目录](characters/Gemini/) |
+| [GLM](https://gesk360.github.io/newbing-copilot-art/#role=GLM&outfit=) | [黑白藏书裙](characters/GLM/00-original/) | [分集造型](https://gesk360.github.io/newbing-copilot-art/#role=GLM&theme=@episodes) | [角色目录](characters/GLM/) |
+| [Kimi](https://gesk360.github.io/newbing-copilot-art/#role=Kimi&outfit=) | [月光音符长裙](characters/Kimi/00-original/) | [分集造型](https://gesk360.github.io/newbing-copilot-art/#role=Kimi&theme=@episodes) | [角色目录](characters/Kimi/) |
+| [Qwen](https://gesk360.github.io/newbing-copilot-art/#role=Qwen&outfit=) | [青瓷折扇礼服](characters/Qwen/00-original/) | [分集造型](https://gesk360.github.io/newbing-copilot-art/#role=Qwen&theme=@episodes) | [角色目录](characters/Qwen/) |
+
+### NewBing 和 Copilot
 
 | 系列 | NewBing | Copilot |
 | --- | --- | --- |

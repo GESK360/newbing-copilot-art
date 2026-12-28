@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/SP-generals",
+  "episode": "characters/Gemini/SP-generals",
+  "role": "Gemini",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/Gemini/SP-generals/master.png",
+  "sha256": "937619023577BAFF18613949D4B9205CFA0D37EF4639915BADB90FA4EC086CA4",
+  "atlases": [
+    "characters/Gemini/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Gemini/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Gemini/SP-generals/portrait.txt",
+    "characters/Gemini/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        34,
+        10,
+        278,
+        299
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        348,
+        10,
+        592,
+        299
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        663,
+        11,
+        906,
+        299
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        976,
+        14,
+        1220,
+        299
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        34,
+        328,
+        278,
+        613
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        349,
+        328,
+        592,
+        614
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        662,
+        329,
+        906,
+        613
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        976,
+        329,
+        1220,
+        614
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        35,
+        642,
+        278,
+        928
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        348,
+        652,
+        593,
+        927
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        662,
+        642,
+        906,
+        927
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        977,
+        642,
+        1220,
+        927
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/SP-generals/overlay.png",
+  "square": "characters/Gemini/SP-generals/头像_方.png",
+  "circle": "characters/Gemini/SP-generals/头像_圆.png",
+  "sheet": "characters/Gemini/SP-generals/sheet.png"
+}

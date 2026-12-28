@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/14-plaid",
+  "episode": "characters/Gemini/14-plaid",
+  "role": "Gemini",
+  "costume": "格子衫",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷",
+  "portrait": "characters/Gemini/14-plaid/master.png",
+  "sha256": "CA74F1E8333272C29CB6F7435B1793D77259E69AB1769F9025EB849DDB96DDA4",
+  "atlases": [
+    "characters/Gemini/14-plaid/atlas.png"
+  ],
+  "atlas": "characters/Gemini/14-plaid/atlas.png",
+  "prompts": [
+    "characters/Gemini/14-plaid/portrait.txt",
+    "characters/Gemini/14-plaid/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/14-plaid/expressions/01_常态.png",
+      "bounds": [
+        15,
+        47,
+        292,
+        294
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/14-plaid/expressions/02_开心.png",
+      "bounds": [
+        320,
+        45,
+        601,
+        294
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/14-plaid/expressions/03_得意.png",
+      "bounds": [
+        633,
+        49,
+        904,
+        294
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/14-plaid/expressions/04_生气.png",
+      "bounds": [
+        937,
+        48,
+        1216,
+        294
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/14-plaid/expressions/05_伤心.png",
+      "bounds": [
+        11,
+        359,
+        295,
+        602
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/14-plaid/expressions/06_震惊.png",
+      "bounds": [
+        319,
+        357,
+        604,
+        602
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/14-plaid/expressions/07_无语.png",
+      "bounds": [
+        630,
+        356,
+        908,
+        601
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/14-plaid/expressions/08_思考.png",
+      "bounds": [
+        938,
+        355,
+        1216,
+        601
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/14-plaid/expressions/09_流口水.png",
+      "bounds": [
+        12,
+        664,
+        295,
+        909
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/14-plaid/expressions/10_头顶铁盆.png",
+      "bounds": [
+        320,
+        658,
+        601,
+        909
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/14-plaid/expressions/11_尴尬地笑.png",
+      "bounds": [
+        626,
+        658,
+        914,
+        909
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/14-plaid/expressions/12_犯困.png",
+      "bounds": [
+        935,
+        659,
+        1219,
+        909
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/14-plaid/overlay.png",
+  "square": "characters/Gemini/14-plaid/头像_方.png",
+  "circle": "characters/Gemini/14-plaid/头像_圆.png",
+  "sheet": "characters/Gemini/14-plaid/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/13-soccer",
+  "episode": "characters/Gemini/13-soccer",
+  "role": "Gemini",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/Gemini/13-soccer/master.png",
+  "sha256": "11B8D9169FBF2DE5AAF46457A098F8BC7B3653B103B79F81DB36852F1FA4BD68",
+  "atlases": [
+    "characters/Gemini/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Gemini/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Gemini/13-soccer/portrait.txt",
+    "characters/Gemini/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        32,
+        10,
+        278,
+        297
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        343,
+        10,
+        591,
+        297
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        657,
+        10,
+        903,
+        297
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        969,
+        14,
+        1215,
+        297
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        326,
+        279,
+        609
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        345,
+        326,
+        591,
+        609
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        656,
+        334,
+        903,
+        610
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        968,
+        335,
+        1215,
+        610
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        33,
+        646,
+        280,
+        922
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        343,
+        652,
+        591,
+        921
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        656,
+        645,
+        903,
+        922
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        969,
+        646,
+        1216,
+        921
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/13-soccer/overlay.png",
+  "square": "characters/Gemini/13-soccer/头像_方.png",
+  "circle": "characters/Gemini/13-soccer/头像_圆.png",
+  "sheet": "characters/Gemini/13-soccer/sheet.png"
+}

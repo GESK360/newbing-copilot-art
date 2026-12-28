@@ -18,7 +18,7 @@ const seasons=['春季','夏季','秋季','冬季'];
 const collection=seasons.flatMap(theme=>entries.filter(p=>p.theme===theme));
 for(const p of entries){
  assert.equal(match(p,{theme:'@seasons'}),seasons.includes(p.theme));
- assert.equal(match(p,{theme:'@custom'}),p.dir.startsWith('characters/')&&!seasons.includes(p.theme));
+ assert.equal(match(p,{theme:'@custom'}),!p.number&&p.dir.startsWith('characters/')&&!seasons.includes(p.theme));
  for(const f of p.items){
   const query={role:p.role,theme:p.theme,outfit:p.outfit,emotion:f.expression};
   assert(match(p,query));
@@ -40,7 +40,7 @@ if(collection.length){
   assert.deepEqual(open('#outfit=&theme='+encodeURIComponent(p.theme)),all.filter(f=>f.theme===p.theme));
  }
 }
-const series=entries.filter(p=>p.dir.startsWith('episodes/')&&p.number&&p.number!=='00');
+const series=entries.filter(p=>p.number&&p.number!=='00');
 assert.deepEqual(open('#theme=@episodes'),series.length?series:open(''));
 if(series.length){
  open('');

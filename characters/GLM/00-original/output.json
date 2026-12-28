@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/00-original",
+  "episode": "characters/GLM/00-original",
+  "role": "GLM",
+  "costume": "原版制服",
+  "outfit": "原版制服",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/GLM/00-original/master.png",
+  "sha256": "8EA43F7E5A5210BA7E470948F0FA23917319DF7376444D96FAE8D121A5D7F904",
+  "atlases": [
+    "characters/GLM/00-original/atlas.png"
+  ],
+  "atlas": "characters/GLM/00-original/atlas.png",
+  "prompts": [
+    "characters/GLM/00-original/portrait.txt",
+    "characters/GLM/00-original/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/00-original/expressions/01_常态.png",
+      "bounds": [
+        13,
+        59,
+        301,
+        299
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/00-original/expressions/02_开心.png",
+      "bounds": [
+        326,
+        58,
+        615,
+        300
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/00-original/expressions/03_得意.png",
+      "bounds": [
+        639,
+        58,
+        928,
+        300
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/00-original/expressions/04_生气.png",
+      "bounds": [
+        955,
+        61,
+        1243,
+        300
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/00-original/expressions/05_伤心.png",
+      "bounds": [
+        13,
+        374,
+        300,
+        613
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/00-original/expressions/06_震惊.png",
+      "bounds": [
+        326,
+        374,
+        614,
+        613
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/00-original/expressions/07_无语.png",
+      "bounds": [
+        640,
+        373,
+        928,
+        614
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/00-original/expressions/08_思考.png",
+      "bounds": [
+        956,
+        373,
+        1242,
+        614
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/00-original/expressions/09_流口水.png",
+      "bounds": [
+        11,
+        687,
+        301,
+        927
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/00-original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        324,
+        679,
+        615,
+        927
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/00-original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        637,
+        680,
+        931,
+        927
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/00-original/expressions/12_犯困.png",
+      "bounds": [
+        953,
+        678,
+        1245,
+        927
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/00-original/overlay.png",
+  "square": "characters/GLM/00-original/头像_方.png",
+  "circle": "characters/GLM/00-original/头像_圆.png",
+  "sheet": "characters/GLM/00-original/sheet.png"
+}

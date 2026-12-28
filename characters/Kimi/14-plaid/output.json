@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/14-plaid",
+  "episode": "characters/Kimi/14-plaid",
+  "role": "Kimi",
+  "costume": "格子衫",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷",
+  "portrait": "characters/Kimi/14-plaid/master.png",
+  "sha256": "C5C1A7E41014DFA3BC7A43B53A5A13B712E84243854DCE21F7A2F51815110444",
+  "atlases": [
+    "characters/Kimi/14-plaid/atlas.png"
+  ],
+  "atlas": "characters/Kimi/14-plaid/atlas.png",
+  "prompts": [
+    "characters/Kimi/14-plaid/portrait.txt",
+    "characters/Kimi/14-plaid/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/14-plaid/expressions/01_常态.png",
+      "bounds": [
+        24,
+        13,
+        275,
+        287
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/14-plaid/expressions/02_开心.png",
+      "bounds": [
+        329,
+        13,
+        577,
+        287
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/14-plaid/expressions/03_得意.png",
+      "bounds": [
+        629,
+        13,
+        879,
+        287
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/14-plaid/expressions/04_生气.png",
+      "bounds": [
+        933,
+        13,
+        1179,
+        288
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/14-plaid/expressions/05_伤心.png",
+      "bounds": [
+        28,
+        315,
+        273,
+        590
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/14-plaid/expressions/06_震惊.png",
+      "bounds": [
+        327,
+        316,
+        577,
+        590
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/14-plaid/expressions/07_无语.png",
+      "bounds": [
+        631,
+        316,
+        878,
+        589
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/14-plaid/expressions/08_思考.png",
+      "bounds": [
+        933,
+        317,
+        1180,
+        589
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/14-plaid/expressions/09_流口水.png",
+      "bounds": [
+        24,
+        619,
+        277,
+        892
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/14-plaid/expressions/10_头顶铁盆.png",
+      "bounds": [
+        326,
+        615,
+        579,
+        892
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/14-plaid/expressions/11_尴尬地笑.png",
+      "bounds": [
+        628,
+        615,
+        880,
+        892
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/14-plaid/expressions/12_犯困.png",
+      "bounds": [
+        932,
+        613,
+        1182,
+        891
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/14-plaid/overlay.png",
+  "square": "characters/Kimi/14-plaid/头像_方.png",
+  "circle": "characters/Kimi/14-plaid/头像_圆.png",
+  "sheet": "characters/Kimi/14-plaid/sheet.png"
+}

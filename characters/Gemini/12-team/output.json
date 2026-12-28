@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Gemini/12-team",
+  "episode": "characters/Gemini/12-team",
+  "role": "Gemini",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "portrait": "characters/Gemini/12-team/master.png",
+  "sha256": "0742A01FC1DAF860DE4C4F613018E2283EE4EA8A3023B05E318F7089F387B2A6",
+  "atlases": [
+    "characters/Gemini/12-team/atlas.png"
+  ],
+  "atlas": "characters/Gemini/12-team/atlas.png",
+  "prompts": [
+    "characters/Gemini/12-team/portrait.txt",
+    "characters/Gemini/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Gemini/12-team/expressions/01_常态.png",
+      "bounds": [
+        36,
+        16,
+        279,
+        301
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Gemini/12-team/expressions/02_开心.png",
+      "bounds": [
+        350,
+        18,
+        593,
+        301
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Gemini/12-team/expressions/03_得意.png",
+      "bounds": [
+        666,
+        17,
+        909,
+        301
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Gemini/12-team/expressions/04_生气.png",
+      "bounds": [
+        978,
+        20,
+        1226,
+        301
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Gemini/12-team/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        335,
+        281,
+        616
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Gemini/12-team/expressions/06_震惊.png",
+      "bounds": [
+        351,
+        334,
+        596,
+        616
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Gemini/12-team/expressions/07_无语.png",
+      "bounds": [
+        663,
+        333,
+        911,
+        615
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Gemini/12-team/expressions/08_思考.png",
+      "bounds": [
+        980,
+        334,
+        1224,
+        615
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Gemini/12-team/expressions/09_流口水.png",
+      "bounds": [
+        36,
+        648,
+        282,
+        930
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Gemini/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        346,
+        644,
+        596,
+        931
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Gemini/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        664,
+        645,
+        909,
+        931
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Gemini/12-team/expressions/12_犯困.png",
+      "bounds": [
+        983,
+        639,
+        1227,
+        931
+      ]
+    }
+  ],
+  "overlay": "characters/Gemini/12-team/overlay.png",
+  "square": "characters/Gemini/12-team/头像_方.png",
+  "circle": "characters/Gemini/12-team/头像_圆.png",
+  "sheet": "characters/Gemini/12-team/sheet.png"
+}

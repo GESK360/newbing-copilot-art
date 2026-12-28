@@ -1,0 +1,26 @@
+{
+  "role": "Qwen",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "identity": "Qwen. Periwinkle blue wavy long hair, a single thick braid hanging in FRONT on viewer RIGHT, lilac eyes, tiny tilted indigo hat with white trim, decorative three petal white pin and blue tassel on viewer LEFT, gold drop earrings. No animal ears.",
+  "clothes": "Change clothes completely. Office newcomer in tailored dark graphite blazer with broad notched lapels, white pointed collar shirt, sleek cornflower blue and golden yellow necktie, matching straight ankle length trousers and polished loafers, holding a slim blue file folder and magnifying glass.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "14-suit"
+}

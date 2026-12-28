@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/13-soccer",
+  "episode": "characters/Qwen/13-soccer",
+  "role": "Qwen",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/Qwen/13-soccer/master.png",
+  "sha256": "F3A348BC0B622675CFF151F27A09E62DCB738B25F43DA7A3AD5FF5C384FE3FA4",
+  "atlases": [
+    "characters/Qwen/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Qwen/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Qwen/13-soccer/portrait.txt",
+    "characters/Qwen/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        37,
+        13,
+        280,
+        302
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        352,
+        13,
+        597,
+        302
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        671,
+        13,
+        918,
+        302
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        987,
+        10,
+        1230,
+        302
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        36,
+        329,
+        280,
+        620
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        355,
+        328,
+        600,
+        619
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        671,
+        330,
+        913,
+        620
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        986,
+        330,
+        1233,
+        620
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        37,
+        647,
+        284,
+        937
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        347,
+        649,
+        602,
+        936
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        669,
+        646,
+        915,
+        936
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        988,
+        646,
+        1235,
+        936
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/13-soccer/overlay.png",
+  "square": "characters/Qwen/13-soccer/头像_方.png",
+  "circle": "characters/Qwen/13-soccer/头像_圆.png",
+  "sheet": "characters/Qwen/13-soccer/sheet.png"
+}

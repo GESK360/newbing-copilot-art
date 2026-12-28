@@ -1,0 +1,27 @@
+{
+  "role": "Gemini",
+  "outfit": "原版制服",
+  "theme": "原版",
+  "identity": "Gemini. Extremely long lavender-periwinkle hair with pink tips, two side hair buns, cat ears, one fluffy violet cat tail, prismatic four-point star clip at viewer RIGHT temple. Heterochromia is essential, viewer LEFT eye pink red and viewer RIGHT eye golden yellow.",
+  "clothes": "Keep precisely her current outfit as pictured. Indigo and white astral fantasy dress with violet sash, detached bell sleeves, layered skirt, long asymmetrical coat tails, iridescent four-pointed star ornaments, gold chains, white gaiters and purple platforms. Playful pose.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "00-original",
+  "costume": "星辉幻彩裙"
+}

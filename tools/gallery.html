@@ -224,7 +224,7 @@ const defaults={role:'',theme:'',outfit:values(entries,'outfit').includes(data.d
 let state={},slides=[],cursor=0;
 const seasons=['春季','夏季','秋季','冬季'];
 // Numbered alternate costumes share their main episode (e.g. 14A and 14B).
-const isEpisode=p=>p.dir.startsWith('episodes/')&&!!p.number&&p.number!=='00';
+const isEpisode=p=>!!p.number&&p.number!=='00';
 const episodeNumber=p=>String(p.number).replace(/^(\d+)[A-Z]+$/,'$1');
 const episodeOptions=new Map();
 for(const p of entries.filter(isEpisode)){
@@ -238,7 +238,7 @@ function episodeMatch(p,key){
 function match(p,s){
  const theme=(s.theme==='@episodes'||episodeOptions.has(s.theme))?episodeMatch(p,s.theme):
   s.theme==='@seasons'?seasons.includes(p.theme):
-  s.theme==='@custom'?p.dir.startsWith('characters/')&&!seasons.includes(p.theme):
+  s.theme==='@custom'?!p.number&&p.dir.startsWith('characters/')&&!seasons.includes(p.theme):
   !s.theme||p.theme===s.theme;
  return theme&&(!s.role||p.role===s.role)&&(!s.outfit||s.outfit===p.outfit)&&(!s.emotion||p.items.some(f=>f.expression===s.emotion));
 }
@@ -299,8 +299,30 @@ function zoom(i){
  $('caption').textContent=p.role+' · '+p.outfit+' · '+title;
  $('position').textContent=(cursor+1)+' / '+slides.length;
  $('large').src=url;$('large').alt=title;
- $('save').download=p.role+'_'+p.outfit+'_'+title+'.'+url.split('.').pop();
- $('save').href=url;$('save').lastChild.textContent=web?'保存 WebP 预览':'保存原图';
+ const save=$('save'),filename=p.role+'_'+p.outfit+'_'+title;
+ save.download=filename+'.'+url.split('.').pop();
+ save.href=url;save.onclick=null;
+ save.lastChild.textContent=web?'保存 WebP 预览':'保存原图';
+ if(web&&path.endsWith('.png')&&repository.startsWith('https://github.com/')){
+  const src=repository.replace('https://github.com/','https://raw.githubusercontent.com/')+'/main/'+path.split('/').map(encodeURIComponent).join('/');
+  save.href=src;save.download=filename+'.png';save.lastChild.textContent='保存 PNG 原图';
+  save.onclick=async event=>{
+   event.preventDefault();
+   try{
+    const response=await fetch(src);
+    if(!response.ok)throw Error('PNG unavailable');
+    const blob=await response.blob();
+    if(blob.type!=='image/png')throw Error('Invalid PNG');
+    const a=el('a');a.download=filename+'.png';a.href=URL.createObjectURL(blob);a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+   }catch{
+    if(save.href===src){
+     save.onclick=null;save.removeAttribute('download');save.href=link(path);
+     save.lastChild.textContent='前往 GitHub 下载原图';
+    }
+   }
+  };
+ }
  $('raw').href=link(path);
  if(!$('viewer').open)$('viewer').showModal();
 }

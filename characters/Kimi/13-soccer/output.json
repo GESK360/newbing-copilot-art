@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/13-soccer",
+  "episode": "characters/Kimi/13-soccer",
+  "role": "Kimi",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/Kimi/13-soccer/master.png",
+  "sha256": "982582E6D861E0EBE404DE8E2755090E30CBE88378B2F03B07DE72A37492571C",
+  "atlases": [
+    "characters/Kimi/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Kimi/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Kimi/13-soccer/portrait.txt",
+    "characters/Kimi/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        25,
+        16,
+        282,
+        293
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        337,
+        17,
+        585,
+        293
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        646,
+        16,
+        892,
+        293
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        950,
+        14,
+        1206,
+        294
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        319,
+        280,
+        602
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        336,
+        320,
+        590,
+        601
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        641,
+        321,
+        899,
+        602
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        950,
+        323,
+        1204,
+        602
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        27,
+        630,
+        285,
+        910
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        332,
+        625,
+        591,
+        910
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        642,
+        630,
+        897,
+        909
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        950,
+        628,
+        1209,
+        909
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/13-soccer/overlay.png",
+  "square": "characters/Kimi/13-soccer/头像_方.png",
+  "circle": "characters/Kimi/13-soccer/头像_圆.png",
+  "sheet": "characters/Kimi/13-soccer/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/11-boomerang",
+  "episode": "characters/Qwen/11-boomerang",
+  "role": "Qwen",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "portrait": "characters/Qwen/11-boomerang/master.png",
+  "sha256": "03B84D1AC27814AF663B44E3F0FC13932EF4E9BA9ABD94C693925C64E642D4DF",
+  "atlases": [
+    "characters/Qwen/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Qwen/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Qwen/11-boomerang/portrait.txt",
+    "characters/Qwen/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        34,
+        10,
+        275,
+        294
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        342,
+        10,
+        583,
+        294
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        650,
+        10,
+        893,
+        294
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        960,
+        16,
+        1202,
+        294
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        33,
+        326,
+        275,
+        603
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        341,
+        324,
+        585,
+        603
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        650,
+        327,
+        893,
+        603
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        956,
+        326,
+        1205,
+        603
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        33,
+        635,
+        276,
+        912
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        338,
+        635,
+        587,
+        912
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        649,
+        633,
+        894,
+        913
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        957,
+        633,
+        1204,
+        913
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/11-boomerang/overlay.png",
+  "square": "characters/Qwen/11-boomerang/头像_方.png",
+  "circle": "characters/Qwen/11-boomerang/头像_圆.png",
+  "sheet": "characters/Qwen/11-boomerang/sheet.png"
+}

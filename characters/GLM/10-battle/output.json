@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/10-battle",
+  "episode": "characters/GLM/10-battle",
+  "role": "GLM",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "portrait": "characters/GLM/10-battle/master.png",
+  "sha256": "B51B63EC0CC1D26AA5E6960BA77D1FDBBC366F27EC75006505059AC1B4C301FD",
+  "atlases": [
+    "characters/GLM/10-battle/atlas.png"
+  ],
+  "atlas": "characters/GLM/10-battle/atlas.png",
+  "prompts": [
+    "characters/GLM/10-battle/portrait.txt",
+    "characters/GLM/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/10-battle/expressions/01_常态.png",
+      "bounds": [
+        21,
+        18,
+        280,
+        289
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/10-battle/expressions/02_开心.png",
+      "bounds": [
+        325,
+        19,
+        582,
+        289
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/10-battle/expressions/03_得意.png",
+      "bounds": [
+        628,
+        19,
+        886,
+        288
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/10-battle/expressions/04_生气.png",
+      "bounds": [
+        930,
+        16,
+        1188,
+        288
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        22,
+        318,
+        280,
+        591
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        325,
+        318,
+        582,
+        592
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/10-battle/expressions/07_无语.png",
+      "bounds": [
+        629,
+        319,
+        885,
+        591
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/10-battle/expressions/08_思考.png",
+      "bounds": [
+        932,
+        318,
+        1188,
+        591
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        23,
+        623,
+        280,
+        894
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        327,
+        616,
+        580,
+        894
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        628,
+        618,
+        886,
+        894
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        931,
+        619,
+        1190,
+        894
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/10-battle/overlay.png",
+  "square": "characters/GLM/10-battle/头像_方.png",
+  "circle": "characters/GLM/10-battle/头像_圆.png",
+  "sheet": "characters/GLM/10-battle/sheet.png"
+}

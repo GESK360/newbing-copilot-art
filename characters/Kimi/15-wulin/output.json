@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/15-wulin",
+  "episode": "characters/Kimi/15-wulin",
+  "role": "Kimi",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "portrait": "characters/Kimi/15-wulin/master.png",
+  "sha256": "32E3E0582F028F9FC9E5CE4254050B87E859A35D37DCC184D2E5FE305DF10958",
+  "atlases": [
+    "characters/Kimi/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Kimi/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Kimi/15-wulin/portrait.txt",
+    "characters/Kimi/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        37,
+        37,
+        280,
+        304
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        356,
+        37,
+        600,
+        304
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        675,
+        36,
+        919,
+        304
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        994,
+        34,
+        1236,
+        305
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        36,
+        354,
+        282,
+        624
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        358,
+        355,
+        598,
+        624
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        674,
+        347,
+        918,
+        623
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        992,
+        350,
+        1240,
+        623
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        35,
+        669,
+        282,
+        942
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        351,
+        647,
+        604,
+        943
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        674,
+        663,
+        920,
+        943
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        991,
+        662,
+        1239,
+        943
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/15-wulin/overlay.png",
+  "square": "characters/Kimi/15-wulin/头像_方.png",
+  "circle": "characters/Kimi/15-wulin/头像_圆.png",
+  "sheet": "characters/Kimi/15-wulin/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/SP-generals",
+  "episode": "characters/Kimi/SP-generals",
+  "role": "Kimi",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/Kimi/SP-generals/master.png",
+  "sha256": "6FD2D42BD6A4CE61BF195C48AF1F4717A5D230828B07CA27573EF6855F91C0FB",
+  "atlases": [
+    "characters/Kimi/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Kimi/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Kimi/SP-generals/portrait.txt",
+    "characters/Kimi/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        32,
+        24,
+        280,
+        297
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        344,
+        24,
+        590,
+        297
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        656,
+        24,
+        903,
+        297
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        969,
+        26,
+        1215,
+        297
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        31,
+        337,
+        279,
+        609
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        343,
+        339,
+        590,
+        609
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        658,
+        337,
+        899,
+        610
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        968,
+        340,
+        1215,
+        610
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        31,
+        650,
+        280,
+        922
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        344,
+        634,
+        591,
+        921
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        656,
+        641,
+        903,
+        921
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        970,
+        640,
+        1214,
+        921
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/SP-generals/overlay.png",
+  "square": "characters/Kimi/SP-generals/头像_方.png",
+  "circle": "characters/Kimi/SP-generals/头像_圆.png",
+  "sheet": "characters/Kimi/SP-generals/sheet.png"
+}

@@ -1,0 +1,26 @@
+{
+  "role": "GLM",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "identity": "GLM. Straight long black hair, inky blue underside, straight bangs, grey eyes, large wide black animal ears with white fluff, black sleeping mask with white closed eyelashes and white frills up on her forehead, twin silver bells at viewer RIGHT, one large black fluffy fox tail tipped in white. Replace letter badges with plain dark diamonds.",
+  "clothes": "Change clothes completely. Wuxia sword tournament heroine in flowing charcoal grey and ice blue martial arts crossover robe, ivory overlapping collar and embroidered waves, wrapped leather bracers, braided waist sash with jade pendant, loose black pants and Chinese cloth boots. Holds sheathed jian sword with long tassel pointing down.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "15-wulin"
+}

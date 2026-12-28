@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/13-soccer",
+  "episode": "characters/GLM/13-soccer",
+  "role": "GLM",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/GLM/13-soccer/master.png",
+  "sha256": "97DC26F4B68A5DC29BDE8E1C9D7F950F9D061AF9A6EE59AE04D918509AB3F7C3",
+  "atlases": [
+    "characters/GLM/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/GLM/13-soccer/atlas.png",
+  "prompts": [
+    "characters/GLM/13-soccer/portrait.txt",
+    "characters/GLM/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        10,
+        55,
+        317,
+        313
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        337,
+        56,
+        644,
+        313
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        667,
+        56,
+        973,
+        313
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        994,
+        55,
+        1302,
+        313
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        10,
+        383,
+        317,
+        641
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        339,
+        384,
+        645,
+        641
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        665,
+        384,
+        972,
+        642
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        995,
+        384,
+        1301,
+        642
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        10,
+        712,
+        316,
+        970
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        339,
+        710,
+        645,
+        969
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        667,
+        710,
+        973,
+        969
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        995,
+        711,
+        1300,
+        969
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/13-soccer/overlay.png",
+  "square": "characters/GLM/13-soccer/头像_方.png",
+  "circle": "characters/GLM/13-soccer/头像_圆.png",
+  "sheet": "characters/GLM/13-soccer/sheet.png"
+}

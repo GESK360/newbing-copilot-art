@@ -1,0 +1,158 @@
+{
+  "dir": "characters/DeepSeek/13-soccer",
+  "episode": "characters/DeepSeek/13-soccer",
+  "role": "DeepSeek",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/DeepSeek/13-soccer/master.png",
+  "sha256": "DA90582E8D7971F888F4D755D713496C1C5EF846C02D9A3E16BCB18617F26D9D",
+  "atlases": [
+    "characters/DeepSeek/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/DeepSeek/13-soccer/atlas.png",
+  "prompts": [
+    "characters/DeepSeek/13-soccer/portrait.txt",
+    "characters/DeepSeek/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/DeepSeek/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        30,
+        11,
+        281,
+        298
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/DeepSeek/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        342,
+        10,
+        591,
+        298
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/DeepSeek/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        653,
+        11,
+        905,
+        297
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/DeepSeek/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        965,
+        16,
+        1217,
+        298
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/DeepSeek/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        31,
+        329,
+        279,
+        610
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/DeepSeek/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        341,
+        327,
+        595,
+        609
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/DeepSeek/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        653,
+        334,
+        906,
+        610
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/DeepSeek/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        965,
+        331,
+        1217,
+        609
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/DeepSeek/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        30,
+        644,
+        280,
+        921
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/DeepSeek/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        341,
+        635,
+        594,
+        921
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/DeepSeek/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        651,
+        636,
+        907,
+        922
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/DeepSeek/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        967,
+        638,
+        1216,
+        922
+      ]
+    }
+  ],
+  "overlay": "characters/DeepSeek/13-soccer/overlay.png",
+  "square": "characters/DeepSeek/13-soccer/头像_方.png",
+  "circle": "characters/DeepSeek/13-soccer/头像_圆.png",
+  "sheet": "characters/DeepSeek/13-soccer/sheet.png"
+}

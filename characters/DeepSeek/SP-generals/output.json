@@ -1,0 +1,158 @@
+{
+  "dir": "characters/DeepSeek/SP-generals",
+  "episode": "characters/DeepSeek/SP-generals",
+  "role": "DeepSeek",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/DeepSeek/SP-generals/master.png",
+  "sha256": "9AC06E19C78020B854DD2B7BC376A19D9673125B1C9BCB177FFAB02D8F7FD46E",
+  "atlases": [
+    "characters/DeepSeek/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/DeepSeek/SP-generals/atlas.png",
+  "prompts": [
+    "characters/DeepSeek/SP-generals/portrait.txt",
+    "characters/DeepSeek/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/DeepSeek/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        11,
+        41,
+        287,
+        286
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/DeepSeek/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        311,
+        41,
+        589,
+        285
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/DeepSeek/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        610,
+        41,
+        889,
+        285
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/DeepSeek/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        911,
+        49,
+        1187,
+        286
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/DeepSeek/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        11,
+        348,
+        288,
+        585
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/DeepSeek/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        310,
+        348,
+        589,
+        585
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/DeepSeek/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        610,
+        347,
+        887,
+        586
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/DeepSeek/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        913,
+        347,
+        1187,
+        585
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/DeepSeek/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        9,
+        647,
+        290,
+        885
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/DeepSeek/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        309,
+        643,
+        589,
+        885
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/DeepSeek/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        611,
+        642,
+        887,
+        885
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/DeepSeek/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        911,
+        642,
+        1188,
+        885
+      ]
+    }
+  ],
+  "overlay": "characters/DeepSeek/SP-generals/overlay.png",
+  "square": "characters/DeepSeek/SP-generals/头像_方.png",
+  "circle": "characters/DeepSeek/SP-generals/头像_圆.png",
+  "sheet": "characters/DeepSeek/SP-generals/sheet.png"
+}

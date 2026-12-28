@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/15-wulin",
+  "episode": "characters/GLM/15-wulin",
+  "role": "GLM",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "portrait": "characters/GLM/15-wulin/master.png",
+  "sha256": "DA6225809CFF5A4A23284BE8CFDF411266595CE5DDD01B4AD5675EFF5F9F9E93",
+  "atlases": [
+    "characters/GLM/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/GLM/15-wulin/atlas.png",
+  "prompts": [
+    "characters/GLM/15-wulin/portrait.txt",
+    "characters/GLM/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        21,
+        18,
+        274,
+        283
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        321,
+        18,
+        570,
+        282
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        617,
+        18,
+        866,
+        283
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        913,
+        18,
+        1165,
+        283
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        24,
+        315,
+        272,
+        579
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        321,
+        315,
+        568,
+        580
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        617,
+        316,
+        867,
+        579
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        914,
+        315,
+        1163,
+        579
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        24,
+        612,
+        273,
+        876
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        325,
+        604,
+        563,
+        876
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        617,
+        610,
+        866,
+        876
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        914,
+        611,
+        1163,
+        876
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/15-wulin/overlay.png",
+  "square": "characters/GLM/15-wulin/头像_方.png",
+  "circle": "characters/GLM/15-wulin/头像_圆.png",
+  "sheet": "characters/GLM/15-wulin/sheet.png"
+}

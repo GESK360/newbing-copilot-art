@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/10-battle",
+  "episode": "characters/Qwen/10-battle",
+  "role": "Qwen",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "portrait": "characters/Qwen/10-battle/master.png",
+  "sha256": "0948CAC45530FA8DEAA204E1383553A54B0A05F502331895FF83A50E9B65B1D9",
+  "atlases": [
+    "characters/Qwen/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Qwen/10-battle/atlas.png",
+  "prompts": [
+    "characters/Qwen/10-battle/portrait.txt",
+    "characters/Qwen/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/10-battle/expressions/01_常态.png",
+      "bounds": [
+        35,
+        20,
+        279,
+        303
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/10-battle/expressions/02_开心.png",
+      "bounds": [
+        355,
+        20,
+        596,
+        303
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/10-battle/expressions/03_得意.png",
+      "bounds": [
+        670,
+        20,
+        913,
+        303
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/10-battle/expressions/04_生气.png",
+      "bounds": [
+        986,
+        21,
+        1232,
+        303
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        36,
+        337,
+        278,
+        619
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        353,
+        337,
+        595,
+        619
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/10-battle/expressions/07_无语.png",
+      "bounds": [
+        670,
+        338,
+        914,
+        619
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/10-battle/expressions/08_思考.png",
+      "bounds": [
+        986,
+        340,
+        1232,
+        620
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        37,
+        656,
+        279,
+        936
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        347,
+        644,
+        601,
+        936
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        668,
+        651,
+        917,
+        936
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        987,
+        652,
+        1231,
+        936
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/10-battle/overlay.png",
+  "square": "characters/Qwen/10-battle/头像_方.png",
+  "circle": "characters/Qwen/10-battle/头像_圆.png",
+  "sheet": "characters/Qwen/10-battle/sheet.png"
+}

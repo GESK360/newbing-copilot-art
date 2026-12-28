@@ -20,7 +20,12 @@ export function catalog(){
   if(!fs.existsSync(file))continue;
   const p=read(file);
   if(p.dir!==dir)throw Error('路径变更后请重新制作 '+dir);
-  entries.push(p);
+  const recipe=read(dir+'/recipe.json');
+  if(recipe.episodeKey){
+   const ep=cfg.episodes.find(e=>e.key===recipe.episodeKey);
+   if(!ep||p.theme!==ep.theme||p.outfit!==ep.outfit)throw Error('请核对分集与服装 '+dir);
+   entries.push({...p,episode:ep.key,number:ep.number,title:ep.title,costume:recipe.costume||p.outfit});
+  }else entries.push(p);
  }
  return entries;
 }

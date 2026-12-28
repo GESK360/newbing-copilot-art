@@ -1,0 +1,26 @@
+{
+  "role": "Kimi",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "identity": "Kimi. Long flowing silvery white hair with pale blue tips, pale grey lilac eyes, white ruffle headband, on viewer RIGHT navy bow with a silver crescent and black triangle prism refracting a tiny rainbow and dangling silver musical note. No animal ears. Use plain blue gems instead of letters.",
+  "clothes": "Change clothes completely. Wuxia sword tournament heroine in flowing indigo and lavender martial arts crossover robe, ivory overlapping collar and embroidered waves, wrapped leather bracers, braided waist sash with jade pendant, loose black pants and Chinese cloth boots. Holds sheathed jian sword with long tassel pointing down.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "15-wulin"
+}

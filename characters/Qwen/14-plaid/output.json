@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/14-plaid",
+  "episode": "characters/Qwen/14-plaid",
+  "role": "Qwen",
+  "costume": "格子衫",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷",
+  "portrait": "characters/Qwen/14-plaid/master.png",
+  "sha256": "4CE3B17959A4A01F3613F287D9D13FD21E9E1EB91113ACD43BB8E4F118BB8EB7",
+  "atlases": [
+    "characters/Qwen/14-plaid/atlas.png"
+  ],
+  "atlas": "characters/Qwen/14-plaid/atlas.png",
+  "prompts": [
+    "characters/Qwen/14-plaid/portrait.txt",
+    "characters/Qwen/14-plaid/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/14-plaid/expressions/01_常态.png",
+      "bounds": [
+        29,
+        14,
+        275,
+        291
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/14-plaid/expressions/02_开心.png",
+      "bounds": [
+        333,
+        14,
+        581,
+        291
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/14-plaid/expressions/03_得意.png",
+      "bounds": [
+        636,
+        14,
+        886,
+        291
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/14-plaid/expressions/04_生气.png",
+      "bounds": [
+        943,
+        14,
+        1190,
+        290
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/14-plaid/expressions/05_伤心.png",
+      "bounds": [
+        28,
+        318,
+        275,
+        595
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/14-plaid/expressions/06_震惊.png",
+      "bounds": [
+        332,
+        318,
+        581,
+        595
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/14-plaid/expressions/07_无语.png",
+      "bounds": [
+        638,
+        317,
+        885,
+        595
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/14-plaid/expressions/08_思考.png",
+      "bounds": [
+        944,
+        316,
+        1191,
+        595
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/14-plaid/expressions/09_流口水.png",
+      "bounds": [
+        28,
+        622,
+        275,
+        900
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/14-plaid/expressions/10_头顶铁盆.png",
+      "bounds": [
+        328,
+        619,
+        584,
+        901
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/14-plaid/expressions/11_尴尬地笑.png",
+      "bounds": [
+        639,
+        620,
+        885,
+        901
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/14-plaid/expressions/12_犯困.png",
+      "bounds": [
+        943,
+        620,
+        1191,
+        901
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/14-plaid/overlay.png",
+  "square": "characters/Qwen/14-plaid/头像_方.png",
+  "circle": "characters/Qwen/14-plaid/头像_圆.png",
+  "sheet": "characters/Qwen/14-plaid/sheet.png"
+}

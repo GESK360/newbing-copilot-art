@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Qwen/SP-generals",
+  "episode": "characters/Qwen/SP-generals",
+  "role": "Qwen",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/Qwen/SP-generals/master.png",
+  "sha256": "E11DE3E7294F62380A11344D74D2DF972A3D0A63F05FEA4A07E31CA00A7DB7EA",
+  "atlases": [
+    "characters/Qwen/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Qwen/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Qwen/SP-generals/portrait.txt",
+    "characters/Qwen/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Qwen/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        37,
+        15,
+        277,
+        301
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Qwen/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        351,
+        15,
+        591,
+        301
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Qwen/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        666,
+        15,
+        908,
+        301
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Qwen/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        982,
+        18,
+        1220,
+        300
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Qwen/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        37,
+        333,
+        275,
+        615
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Qwen/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        353,
+        331,
+        590,
+        615
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Qwen/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        668,
+        331,
+        904,
+        615
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Qwen/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        981,
+        333,
+        1221,
+        616
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Qwen/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        41,
+        646,
+        274,
+        930
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Qwen/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        346,
+        639,
+        597,
+        931
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Qwen/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        665,
+        642,
+        909,
+        930
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Qwen/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        984,
+        643,
+        1220,
+        930
+      ]
+    }
+  ],
+  "overlay": "characters/Qwen/SP-generals/overlay.png",
+  "square": "characters/Qwen/SP-generals/头像_方.png",
+  "circle": "characters/Qwen/SP-generals/头像_圆.png",
+  "sheet": "characters/Qwen/SP-generals/sheet.png"
+}

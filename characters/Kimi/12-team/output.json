@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/12-team",
+  "episode": "characters/Kimi/12-team",
+  "role": "Kimi",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "portrait": "characters/Kimi/12-team/master.png",
+  "sha256": "59769150BE90BDEAA1AE2F74933585125624F36FF259D2D302B56AAE881E1E73",
+  "atlases": [
+    "characters/Kimi/12-team/atlas.png"
+  ],
+  "atlas": "characters/Kimi/12-team/atlas.png",
+  "prompts": [
+    "characters/Kimi/12-team/portrait.txt",
+    "characters/Kimi/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/12-team/expressions/01_常态.png",
+      "bounds": [
+        26,
+        30,
+        291,
+        304
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/12-team/expressions/02_开心.png",
+      "bounds": [
+        345,
+        29,
+        611,
+        304
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/12-team/expressions/03_得意.png",
+      "bounds": [
+        664,
+        28,
+        929,
+        304
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/12-team/expressions/04_生气.png",
+      "bounds": [
+        983,
+        28,
+        1248,
+        304
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/12-team/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        347,
+        291,
+        623
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/12-team/expressions/06_震惊.png",
+      "bounds": [
+        346,
+        347,
+        611,
+        623
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/12-team/expressions/07_无语.png",
+      "bounds": [
+        663,
+        346,
+        931,
+        624
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/12-team/expressions/08_思考.png",
+      "bounds": [
+        982,
+        346,
+        1249,
+        624
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/12-team/expressions/09_流口水.png",
+      "bounds": [
+        27,
+        666,
+        291,
+        943
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        340,
+        648,
+        616,
+        942
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        660,
+        651,
+        934,
+        942
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/12-team/expressions/12_犯困.png",
+      "bounds": [
+        983,
+        654,
+        1249,
+        942
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/12-team/overlay.png",
+  "square": "characters/Kimi/12-team/头像_方.png",
+  "circle": "characters/Kimi/12-team/头像_圆.png",
+  "sheet": "characters/Kimi/12-team/sheet.png"
+}

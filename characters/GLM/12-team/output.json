@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GLM/12-team",
+  "episode": "characters/GLM/12-team",
+  "role": "GLM",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "portrait": "characters/GLM/12-team/master.png",
+  "sha256": "D48177135AD5BBA14BAD6AB255802E9F1C79F8A0DA9027BAC8EB652D278C2644",
+  "atlases": [
+    "characters/GLM/12-team/atlas.png"
+  ],
+  "atlas": "characters/GLM/12-team/atlas.png",
+  "prompts": [
+    "characters/GLM/12-team/portrait.txt",
+    "characters/GLM/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GLM/12-team/expressions/01_常态.png",
+      "bounds": [
+        20,
+        19,
+        282,
+        290
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GLM/12-team/expressions/02_开心.png",
+      "bounds": [
+        325,
+        18,
+        585,
+        290
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GLM/12-team/expressions/03_得意.png",
+      "bounds": [
+        628,
+        18,
+        889,
+        290
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GLM/12-team/expressions/04_生气.png",
+      "bounds": [
+        932,
+        17,
+        1194,
+        289
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GLM/12-team/expressions/05_伤心.png",
+      "bounds": [
+        21,
+        322,
+        281,
+        594
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GLM/12-team/expressions/06_震惊.png",
+      "bounds": [
+        325,
+        322,
+        586,
+        594
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GLM/12-team/expressions/07_无语.png",
+      "bounds": [
+        629,
+        320,
+        890,
+        593
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GLM/12-team/expressions/08_思考.png",
+      "bounds": [
+        933,
+        320,
+        1194,
+        593
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GLM/12-team/expressions/09_流口水.png",
+      "bounds": [
+        20,
+        625,
+        283,
+        898
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GLM/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        322,
+        618,
+        589,
+        897
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GLM/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        629,
+        627,
+        889,
+        897
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GLM/12-team/expressions/12_犯困.png",
+      "bounds": [
+        932,
+        626,
+        1194,
+        897
+      ]
+    }
+  ],
+  "overlay": "characters/GLM/12-team/overlay.png",
+  "square": "characters/GLM/12-team/头像_方.png",
+  "circle": "characters/GLM/12-team/头像_圆.png",
+  "sheet": "characters/GLM/12-team/sheet.png"
+}

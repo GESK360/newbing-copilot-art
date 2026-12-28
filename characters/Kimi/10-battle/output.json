@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Kimi/10-battle",
+  "episode": "characters/Kimi/10-battle",
+  "role": "Kimi",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "portrait": "characters/Kimi/10-battle/master.png",
+  "sha256": "E284B7110A862F321197B37B6BE78BA6EF80A2D292E9253A65315D7BA2C52C35",
+  "atlases": [
+    "characters/Kimi/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Kimi/10-battle/atlas.png",
+  "prompts": [
+    "characters/Kimi/10-battle/portrait.txt",
+    "characters/Kimi/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Kimi/10-battle/expressions/01_常态.png",
+      "bounds": [
+        34,
+        21,
+        278,
+        298
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Kimi/10-battle/expressions/02_开心.png",
+      "bounds": [
+        346,
+        21,
+        592,
+        298
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Kimi/10-battle/expressions/03_得意.png",
+      "bounds": [
+        654,
+        23,
+        908,
+        299
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Kimi/10-battle/expressions/04_生气.png",
+      "bounds": [
+        974,
+        26,
+        1217,
+        299
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Kimi/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        339,
+        279,
+        611
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Kimi/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        344,
+        338,
+        592,
+        611
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Kimi/10-battle/expressions/07_无语.png",
+      "bounds": [
+        656,
+        336,
+        906,
+        612
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Kimi/10-battle/expressions/08_思考.png",
+      "bounds": [
+        970,
+        338,
+        1218,
+        612
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Kimi/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        32,
+        649,
+        279,
+        924
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Kimi/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        346,
+        636,
+        592,
+        924
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Kimi/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        657,
+        640,
+        906,
+        924
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Kimi/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        969,
+        641,
+        1220,
+        924
+      ]
+    }
+  ],
+  "overlay": "characters/Kimi/10-battle/overlay.png",
+  "square": "characters/Kimi/10-battle/头像_方.png",
+  "circle": "characters/Kimi/10-battle/头像_圆.png",
+  "sheet": "characters/Kimi/10-battle/sheet.png"
+}
