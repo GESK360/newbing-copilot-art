@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/SP-generals",
+  "episode": "characters/Claude/SP-generals",
+  "role": "Claude",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/Claude/SP-generals/master.png",
+  "sha256": "BE0C7ED2E0B82490EBE8D947AA57AB70E3316517BE369B2448DA905343F295BF",
+  "atlases": [
+    "characters/Claude/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Claude/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Claude/SP-generals/portrait.txt",
+    "characters/Claude/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        33,
+        19,
+        270,
+        290
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        338,
+        21,
+        576,
+        290
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        642,
+        21,
+        881,
+        290
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        947,
+        21,
+        1187,
+        290
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        34,
+        324,
+        271,
+        595
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        336,
+        322,
+        577,
+        595
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        642,
+        326,
+        882,
+        595
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        947,
+        325,
+        1186,
+        596
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        32,
+        630,
+        271,
+        900
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        335,
+        620,
+        580,
+        901
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        641,
+        628,
+        882,
+        901
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        946,
+        624,
+        1188,
+        901
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/SP-generals/overlay.png",
+  "square": "characters/Claude/SP-generals/头像_方.png",
+  "circle": "characters/Claude/SP-generals/头像_圆.png",
+  "sheet": "characters/Claude/SP-generals/sheet.png"
+}

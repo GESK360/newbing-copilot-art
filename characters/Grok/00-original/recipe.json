@@ -1,0 +1,27 @@
+{
+  "role": "Grok",
+  "outfit": "原版制服",
+  "theme": "原版",
+  "identity": "Grok. Long golden blonde curled twin ponytails tied high with black bows and little bat-wing ornaments, short bangs, curled ahoge, miniature gold and black crown centered on head, pointed ears, vivid sapphire blue eyes and a cheeky little fang.",
+  "clothes": "Preserve reference outfit. Black gothic ballgown with layered high-low skirt, burgundy lining, tall wine collar, black neck bow, gold rings and chains, lace edged flared sleeves, dark tights and boots. Grips an upright ornate black double axe with a gold crossed motif at viewer LEFT close to her side, completely inside canvas.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "00-original",
+  "costume": "黑金夜翼礼裙"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/SP-generals",
+  "episode": "characters/Minimax/SP-generals",
+  "role": "Minimax",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/Minimax/SP-generals/master.png",
+  "sha256": "652D574E59B402A542C954CEDC1E93D8F151C0C68914A9781E0743205C71D9D4",
+  "atlases": [
+    "characters/Minimax/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Minimax/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Minimax/SP-generals/portrait.txt",
+    "characters/Minimax/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        36,
+        10,
+        278,
+        301
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        352,
+        10,
+        594,
+        301
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        669,
+        11,
+        909,
+        301
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        984,
+        12,
+        1226,
+        302
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        38,
+        328,
+        277,
+        617
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        353,
+        328,
+        593,
+        617
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        668,
+        327,
+        909,
+        618
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        986,
+        327,
+        1225,
+        618
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        37,
+        643,
+        277,
+        934
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        352,
+        668,
+        594,
+        934
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        669,
+        642,
+        909,
+        934
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        985,
+        641,
+        1225,
+        933
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/SP-generals/overlay.png",
+  "square": "characters/Minimax/SP-generals/头像_方.png",
+  "circle": "characters/Minimax/SP-generals/头像_圆.png",
+  "sheet": "characters/Minimax/SP-generals/sheet.png"
+}

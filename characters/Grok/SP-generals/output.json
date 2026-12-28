@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/SP-generals",
+  "episode": "characters/Grok/SP-generals",
+  "role": "Grok",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀",
+  "portrait": "characters/Grok/SP-generals/master.png",
+  "sha256": "C1A03FD60B3CC7CA484AD285EBC108A99A8E3C462DF0B4965EDB7DF0075C6E7A",
+  "atlases": [
+    "characters/Grok/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Grok/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Grok/SP-generals/portrait.txt",
+    "characters/Grok/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        26,
+        10,
+        290,
+        302
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        344,
+        10,
+        606,
+        302
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        662,
+        9,
+        922,
+        302
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        977,
+        10,
+        1240,
+        302
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        326,
+        289,
+        619
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        343,
+        326,
+        606,
+        619
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        662,
+        331,
+        923,
+        620
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        978,
+        332,
+        1240,
+        619
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        26,
+        649,
+        288,
+        936
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        338,
+        647,
+        610,
+        936
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        661,
+        645,
+        922,
+        937
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        978,
+        644,
+        1240,
+        936
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/SP-generals/overlay.png",
+  "square": "characters/Grok/SP-generals/头像_方.png",
+  "circle": "characters/Grok/SP-generals/头像_圆.png",
+  "sheet": "characters/Grok/SP-generals/sheet.png"
+}

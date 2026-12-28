@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/11-boomerang",
+  "episode": "characters/Claude/11-boomerang",
+  "role": "Claude",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "portrait": "characters/Claude/11-boomerang/master.png",
+  "sha256": "8AA81A02A4BC2283C16D694AA39F13C170D574089D9641E02750E834616353D5",
+  "atlases": [
+    "characters/Claude/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Claude/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Claude/11-boomerang/portrait.txt",
+    "characters/Claude/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        40,
+        31,
+        274,
+        303
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        356,
+        30,
+        594,
+        302
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        669,
+        30,
+        915,
+        302
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        989,
+        31,
+        1228,
+        303
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        35,
+        347,
+        280,
+        620
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        352,
+        347,
+        596,
+        619
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        672,
+        348,
+        911,
+        619
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        989,
+        349,
+        1230,
+        619
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        38,
+        666,
+        278,
+        936
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        352,
+        644,
+        597,
+        936
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        670,
+        657,
+        914,
+        936
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        984,
+        657,
+        1232,
+        936
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/11-boomerang/overlay.png",
+  "square": "characters/Claude/11-boomerang/头像_方.png",
+  "circle": "characters/Claude/11-boomerang/头像_圆.png",
+  "sheet": "characters/Claude/11-boomerang/sheet.png"
+}

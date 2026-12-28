@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/15-wulin",
+  "episode": "characters/Grok/15-wulin",
+  "role": "Grok",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "portrait": "characters/Grok/15-wulin/master.png",
+  "sha256": "B1B7E4F0333A50190BC09827837D793A9235EAFE5F8C4509E26A414D069875D6",
+  "atlases": [
+    "characters/Grok/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Grok/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Grok/15-wulin/portrait.txt",
+    "characters/Grok/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        28,
+        13,
+        289,
+        304
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        346,
+        15,
+        605,
+        304
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        667,
+        13,
+        922,
+        304
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        981,
+        13,
+        1243,
+        304
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        29,
+        330,
+        288,
+        621
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        347,
+        330,
+        607,
+        621
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        665,
+        335,
+        924,
+        622
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        982,
+        336,
+        1242,
+        621
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        29,
+        653,
+        287,
+        939
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        343,
+        645,
+        609,
+        939
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        665,
+        646,
+        923,
+        939
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        982,
+        647,
+        1246,
+        939
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/15-wulin/overlay.png",
+  "square": "characters/Grok/15-wulin/头像_方.png",
+  "circle": "characters/Grok/15-wulin/头像_圆.png",
+  "sheet": "characters/Grok/15-wulin/sheet.png"
+}

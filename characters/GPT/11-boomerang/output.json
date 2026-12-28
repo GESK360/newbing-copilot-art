@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GPT/11-boomerang",
+  "episode": "characters/GPT/11-boomerang",
+  "role": "GPT",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "portrait": "characters/GPT/11-boomerang/master.png",
+  "sha256": "357B26ED677FA65FF9FD890FB5BB717748E69857F654F60009494C392FA4D6AD",
+  "atlases": [
+    "characters/GPT/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/GPT/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/GPT/11-boomerang/portrait.txt",
+    "characters/GPT/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GPT/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        32,
+        10,
+        285,
+        304
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GPT/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        349,
+        9,
+        604,
+        304
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GPT/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        666,
+        9,
+        922,
+        304
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GPT/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        986,
+        15,
+        1238,
+        304
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GPT/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        31,
+        333,
+        285,
+        622
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GPT/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        351,
+        334,
+        602,
+        622
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GPT/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        668,
+        340,
+        922,
+        622
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GPT/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        983,
+        340,
+        1242,
+        622
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GPT/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        32,
+        657,
+        284,
+        940
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GPT/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        349,
+        658,
+        604,
+        940
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GPT/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        665,
+        653,
+        922,
+        940
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GPT/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        987,
+        652,
+        1238,
+        939
+      ]
+    }
+  ],
+  "overlay": "characters/GPT/11-boomerang/overlay.png",
+  "square": "characters/GPT/11-boomerang/头像_方.png",
+  "circle": "characters/GPT/11-boomerang/头像_圆.png",
+  "sheet": "characters/GPT/11-boomerang/sheet.png"
+}

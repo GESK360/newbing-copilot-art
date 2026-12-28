@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/13-soccer",
+  "episode": "characters/Grok/13-soccer",
+  "role": "Grok",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/Grok/13-soccer/master.png",
+  "sha256": "31D3D3F96158E7511C70468D7EE1BADFA346AA1D8E716C5D3B128094E3CDFB1A",
+  "atlases": [
+    "characters/Grok/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Grok/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Grok/13-soccer/portrait.txt",
+    "characters/Grok/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        27,
+        24,
+        282,
+        297
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        341,
+        23,
+        590,
+        297
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        650,
+        25,
+        904,
+        297
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        961,
+        24,
+        1215,
+        296
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        29,
+        339,
+        280,
+        607
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        337,
+        335,
+        595,
+        608
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        648,
+        334,
+        906,
+        608
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        963,
+        333,
+        1213,
+        608
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        24,
+        644,
+        285,
+        919
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        336,
+        633,
+        596,
+        918
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        648,
+        632,
+        906,
+        918
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        957,
+        632,
+        1218,
+        918
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/13-soccer/overlay.png",
+  "square": "characters/Grok/13-soccer/头像_方.png",
+  "circle": "characters/Grok/13-soccer/头像_圆.png",
+  "sheet": "characters/Grok/13-soccer/sheet.png"
+}

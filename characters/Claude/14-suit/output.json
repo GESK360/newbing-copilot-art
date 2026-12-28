@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/14-suit",
+  "episode": "characters/Claude/14-suit",
+  "role": "Claude",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷",
+  "portrait": "characters/Claude/14-suit/master.png",
+  "sha256": "45618E3F7ED3899CED387C5FCED56EA1847AD1D09C1C36C3BF702FFB332DD7F2",
+  "atlases": [
+    "characters/Claude/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Claude/14-suit/atlas.png",
+  "prompts": [
+    "characters/Claude/14-suit/portrait.txt",
+    "characters/Claude/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/14-suit/expressions/01_常态.png",
+      "bounds": [
+        30,
+        18,
+        283,
+        299
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/14-suit/expressions/02_开心.png",
+      "bounds": [
+        344,
+        18,
+        597,
+        299
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/14-suit/expressions/03_得意.png",
+      "bounds": [
+        657,
+        17,
+        913,
+        299
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/14-suit/expressions/04_生气.png",
+      "bounds": [
+        970,
+        23,
+        1226,
+        299
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        30,
+        337,
+        283,
+        613
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        342,
+        337,
+        598,
+        613
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/14-suit/expressions/07_无语.png",
+      "bounds": [
+        657,
+        337,
+        912,
+        614
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/14-suit/expressions/08_思考.png",
+      "bounds": [
+        971,
+        338,
+        1225,
+        613
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        29,
+        652,
+        283,
+        928
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        342,
+        638,
+        598,
+        928
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        655,
+        646,
+        913,
+        927
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        971,
+        648,
+        1225,
+        928
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/14-suit/overlay.png",
+  "square": "characters/Claude/14-suit/头像_方.png",
+  "circle": "characters/Claude/14-suit/头像_圆.png",
+  "sheet": "characters/Claude/14-suit/sheet.png"
+}

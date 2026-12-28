@@ -1,0 +1,27 @@
+{
+  "role": "Minimax",
+  "outfit": "原版制服",
+  "theme": "原版",
+  "identity": "Minimax. Tousled short coral orange bob with raspberry red tips and a tiny outward curl, warm red eyes. Cream beret with dark filmstrip band, crimson bow at viewer LEFT, and a tiny round cute red octopus mascot perched on top in EVERY portrait. Small black choker with red bead.",
+  "clothes": "Preserve reference outfit. Bright red open director coat with curled octopus tentacle hem, teal cuffs, cream tee, blank pass on cord, clapperboard charm clipped to belt, dark teal plaid skirt, white socks and red and cream sneakers, one hand at hip.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "00-original",
+  "costume": "章鱼导演风衣"
+}

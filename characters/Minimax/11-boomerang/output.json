@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/11-boomerang",
+  "episode": "characters/Minimax/11-boomerang",
+  "role": "Minimax",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "portrait": "characters/Minimax/11-boomerang/master.png",
+  "sha256": "3092254D28624A60D82D40C25D56628B5467C50EE403658627C16F8808588085",
+  "atlases": [
+    "characters/Minimax/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Minimax/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Minimax/11-boomerang/portrait.txt",
+    "characters/Minimax/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        48,
+        17,
+        280,
+        314
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        376,
+        16,
+        609,
+        314
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        703,
+        17,
+        939,
+        314
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1029,
+        23,
+        1273,
+        315
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        47,
+        353,
+        281,
+        644
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        371,
+        353,
+        615,
+        644
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        704,
+        358,
+        939,
+        643
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1033,
+        358,
+        1269,
+        643
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        46,
+        688,
+        282,
+        973
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        370,
+        672,
+        614,
+        972
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        699,
+        669,
+        944,
+        972
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1028,
+        667,
+        1273,
+        972
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/11-boomerang/overlay.png",
+  "square": "characters/Minimax/11-boomerang/头像_方.png",
+  "circle": "characters/Minimax/11-boomerang/头像_圆.png",
+  "sheet": "characters/Minimax/11-boomerang/sheet.png"
+}

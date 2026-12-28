@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/10-battle",
+  "episode": "characters/Minimax/10-battle",
+  "role": "Minimax",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "portrait": "characters/Minimax/10-battle/master.png",
+  "sha256": "B73C92662729F9C3A85BACB05A355B7EBF396534E3984ACFD941046D5256E999",
+  "atlases": [
+    "characters/Minimax/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Minimax/10-battle/atlas.png",
+  "prompts": [
+    "characters/Minimax/10-battle/portrait.txt",
+    "characters/Minimax/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/10-battle/expressions/01_常态.png",
+      "bounds": [
+        36,
+        13,
+        276,
+        300
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/10-battle/expressions/02_开心.png",
+      "bounds": [
+        352,
+        13,
+        592,
+        301
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/10-battle/expressions/03_得意.png",
+      "bounds": [
+        667,
+        13,
+        907,
+        301
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/10-battle/expressions/04_生气.png",
+      "bounds": [
+        982,
+        14,
+        1222,
+        300
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        38,
+        329,
+        277,
+        616
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        353,
+        329,
+        592,
+        615
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/10-battle/expressions/07_无语.png",
+      "bounds": [
+        667,
+        329,
+        907,
+        616
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/10-battle/expressions/08_思考.png",
+      "bounds": [
+        982,
+        329,
+        1222,
+        615
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        38,
+        644,
+        277,
+        930
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        351,
+        640,
+        594,
+        931
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        666,
+        642,
+        906,
+        930
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        982,
+        642,
+        1221,
+        930
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/10-battle/overlay.png",
+  "square": "characters/Minimax/10-battle/头像_方.png",
+  "circle": "characters/Minimax/10-battle/头像_圆.png",
+  "sheet": "characters/Minimax/10-battle/sheet.png"
+}

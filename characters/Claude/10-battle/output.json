@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/10-battle",
+  "episode": "characters/Claude/10-battle",
+  "role": "Claude",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "portrait": "characters/Claude/10-battle/master.png",
+  "sha256": "54EE8BD315CBCA09A1BC15A55FF8983F98D4650E7DFA5A7A7DF2284E78998063",
+  "atlases": [
+    "characters/Claude/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Claude/10-battle/atlas.png",
+  "prompts": [
+    "characters/Claude/10-battle/portrait.txt",
+    "characters/Claude/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/10-battle/expressions/01_常态.png",
+      "bounds": [
+        24,
+        13,
+        281,
+        293
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/10-battle/expressions/02_开心.png",
+      "bounds": [
+        332,
+        13,
+        588,
+        293
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/10-battle/expressions/03_得意.png",
+      "bounds": [
+        638,
+        11,
+        895,
+        293
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/10-battle/expressions/04_生气.png",
+      "bounds": [
+        945,
+        14,
+        1201,
+        293
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        24,
+        321,
+        280,
+        599
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        332,
+        319,
+        588,
+        599
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/10-battle/expressions/07_无语.png",
+      "bounds": [
+        639,
+        317,
+        895,
+        600
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/10-battle/expressions/08_思考.png",
+      "bounds": [
+        945,
+        318,
+        1203,
+        600
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        26,
+        625,
+        282,
+        906
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        330,
+        624,
+        589,
+        907
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        639,
+        623,
+        894,
+        907
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        947,
+        628,
+        1201,
+        907
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/10-battle/overlay.png",
+  "square": "characters/Claude/10-battle/头像_方.png",
+  "circle": "characters/Claude/10-battle/头像_圆.png",
+  "sheet": "characters/Claude/10-battle/sheet.png"
+}

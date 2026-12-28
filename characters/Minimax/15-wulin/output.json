@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/15-wulin",
+  "episode": "characters/Minimax/15-wulin",
+  "role": "Minimax",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "portrait": "characters/Minimax/15-wulin/master.png",
+  "sha256": "FEBE48B51FCB05C689ABE754F3294A5E8F211FF8E95477D811E849CB8951C614",
+  "atlases": [
+    "characters/Minimax/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Minimax/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Minimax/15-wulin/portrait.txt",
+    "characters/Minimax/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        45,
+        19,
+        275,
+        308
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        368,
+        19,
+        599,
+        309
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        692,
+        19,
+        922,
+        309
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1014,
+        18,
+        1247,
+        308
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        42,
+        341,
+        278,
+        631
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        367,
+        342,
+        602,
+        631
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        691,
+        339,
+        922,
+        632
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1014,
+        339,
+        1245,
+        632
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        43,
+        662,
+        278,
+        955
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        363,
+        657,
+        605,
+        954
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        690,
+        656,
+        923,
+        954
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1013,
+        656,
+        1247,
+        954
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/15-wulin/overlay.png",
+  "square": "characters/Minimax/15-wulin/头像_方.png",
+  "circle": "characters/Minimax/15-wulin/头像_圆.png",
+  "sheet": "characters/Minimax/15-wulin/sheet.png"
+}

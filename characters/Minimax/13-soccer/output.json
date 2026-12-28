@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/13-soccer",
+  "episode": "characters/Minimax/13-soccer",
+  "role": "Minimax",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/Minimax/13-soccer/master.png",
+  "sha256": "9B29F923281AA7EDBEB375F87702C6D61B19147C39DB566909CB3BBE217B3513",
+  "atlases": [
+    "characters/Minimax/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Minimax/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Minimax/13-soccer/portrait.txt",
+    "characters/Minimax/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        37,
+        9,
+        281,
+        305
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        357,
+        9,
+        600,
+        305
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        681,
+        9,
+        918,
+        305
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        998,
+        15,
+        1239,
+        306
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        39,
+        335,
+        279,
+        626
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        360,
+        335,
+        599,
+        626
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        678,
+        332,
+        920,
+        626
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1001,
+        332,
+        1237,
+        625
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        39,
+        652,
+        279,
+        946
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        354,
+        652,
+        604,
+        945
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        679,
+        652,
+        921,
+        945
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        999,
+        653,
+        1239,
+        945
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/13-soccer/overlay.png",
+  "square": "characters/Minimax/13-soccer/头像_方.png",
+  "circle": "characters/Minimax/13-soccer/头像_圆.png",
+  "sheet": "characters/Minimax/13-soccer/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/12-team",
+  "episode": "characters/Grok/12-team",
+  "role": "Grok",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "portrait": "characters/Grok/12-team/master.png",
+  "sha256": "8CC6E1F3E0DB2F231BA8CDDCFD6F2F88DB0F03EAD60E8BF769951F2478AC79F1",
+  "atlases": [
+    "characters/Grok/12-team/atlas.png"
+  ],
+  "atlas": "characters/Grok/12-team/atlas.png",
+  "prompts": [
+    "characters/Grok/12-team/portrait.txt",
+    "characters/Grok/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/12-team/expressions/01_常态.png",
+      "bounds": [
+        25,
+        16,
+        295,
+        305
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/12-team/expressions/02_开心.png",
+      "bounds": [
+        346,
+        16,
+        612,
+        305
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/12-team/expressions/03_得意.png",
+      "bounds": [
+        664,
+        16,
+        934,
+        305
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/12-team/expressions/04_生气.png",
+      "bounds": [
+        985,
+        17,
+        1253,
+        306
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/12-team/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        337,
+        292,
+        626
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/12-team/expressions/06_震惊.png",
+      "bounds": [
+        343,
+        335,
+        615,
+        626
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/12-team/expressions/07_无语.png",
+      "bounds": [
+        664,
+        336,
+        935,
+        626
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/12-team/expressions/08_思考.png",
+      "bounds": [
+        983,
+        338,
+        1254,
+        626
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/12-team/expressions/09_流口水.png",
+      "bounds": [
+        24,
+        656,
+        296,
+        946
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        341,
+        655,
+        616,
+        946
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        667,
+        650,
+        933,
+        946
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/12-team/expressions/12_犯困.png",
+      "bounds": [
+        983,
+        654,
+        1256,
+        946
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/12-team/overlay.png",
+  "square": "characters/Grok/12-team/头像_方.png",
+  "circle": "characters/Grok/12-team/头像_圆.png",
+  "sheet": "characters/Grok/12-team/sheet.png"
+}

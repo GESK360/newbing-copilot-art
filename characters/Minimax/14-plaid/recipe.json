@@ -1,0 +1,26 @@
+{
+  "role": "Minimax",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "identity": "Minimax. Tousled short coral orange bob with raspberry red tips and a tiny outward curl, warm red eyes. Cream beret with dark filmstrip band, crimson bow at viewer LEFT, and a tiny round cute red octopus mascot perched on top in EVERY portrait. Small black choker with red bead.",
+  "clothes": "Change clothes completely. Veteran programmer. Very obvious large bright coral red and deep teal and black checked plaid flannel open collared shirt rolled cuffs over white crew neck tee, blank blue lanyard badge, dark jeans and white sneakers. No laptop. Upright casual standing pose; both hands tucked IN the front pockets of her jeans. Exactly TWO arms, both elbows pointing down, no hand near hair. Do not copy the pose of the reference.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "14-plaid"
+}

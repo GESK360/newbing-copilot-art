@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/11-boomerang",
+  "episode": "characters/Grok/11-boomerang",
+  "role": "Grok",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "portrait": "characters/Grok/11-boomerang/master.png",
+  "sha256": "0EF057E02C70BFF1C45FE2C0A3F18A33187A80021AEB8824145D3D64CCB41626",
+  "atlases": [
+    "characters/Grok/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Grok/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Grok/11-boomerang/portrait.txt",
+    "characters/Grok/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        27,
+        23,
+        290,
+        304
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        347,
+        23,
+        605,
+        304
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        663,
+        22,
+        925,
+        303
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        982,
+        20,
+        1243,
+        303
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        337,
+        291,
+        622
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        345,
+        336,
+        607,
+        621
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        663,
+        339,
+        925,
+        622
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        981,
+        338,
+        1243,
+        621
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        28,
+        656,
+        288,
+        939
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        338,
+        647,
+        616,
+        939
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        660,
+        647,
+        928,
+        939
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        980,
+        646,
+        1245,
+        939
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/11-boomerang/overlay.png",
+  "square": "characters/Grok/11-boomerang/头像_方.png",
+  "circle": "characters/Grok/11-boomerang/头像_圆.png",
+  "sheet": "characters/Grok/11-boomerang/sheet.png"
+}

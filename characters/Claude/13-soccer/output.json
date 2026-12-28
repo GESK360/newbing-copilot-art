@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/13-soccer",
+  "episode": "characters/Claude/13-soccer",
+  "role": "Claude",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "portrait": "characters/Claude/13-soccer/master.png",
+  "sha256": "002C8271BA80750210B43412F0FA1F0A2661E16F0F378FFBDD3FD3A5368232AE",
+  "atlases": [
+    "characters/Claude/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Claude/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Claude/13-soccer/portrait.txt",
+    "characters/Claude/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        29,
+        25,
+        276,
+        293
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        336,
+        24,
+        583,
+        292
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        644,
+        24,
+        890,
+        292
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        953,
+        23,
+        1195,
+        292
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        30,
+        330,
+        276,
+        599
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        337,
+        330,
+        583,
+        599
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        645,
+        330,
+        890,
+        599
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        953,
+        331,
+        1195,
+        600
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        30,
+        638,
+        276,
+        906
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        332,
+        623,
+        587,
+        906
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        644,
+        631,
+        889,
+        906
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        950,
+        631,
+        1196,
+        906
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/13-soccer/overlay.png",
+  "square": "characters/Claude/13-soccer/头像_方.png",
+  "circle": "characters/Claude/13-soccer/头像_圆.png",
+  "sheet": "characters/Claude/13-soccer/sheet.png"
+}

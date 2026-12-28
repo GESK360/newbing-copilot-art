@@ -1,0 +1,26 @@
+{
+  "role": "Claude",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "identity": "Claude. Very long copper orange hair with flowing waist-length locks, side parted fringe, amber brown eyes, reserved gentle face. Orange many-petal daisy on a black and cream ribbon bow with long streamers at viewer RIGHT temple, drop earrings.",
+  "clothes": "Change clothes completely. Fantasy tactics field commander. A warm burnt orange and espresso brown high-collared double-breasted tunic with gold epaulettes, white and gold braided chest cord and short officer cape, dark leather belt, navy breeches and tall cavalry boots. Tucks a rolled parchment battle plan under one arm.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "10-battle"
+}

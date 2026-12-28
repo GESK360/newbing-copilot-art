@@ -1,0 +1,26 @@
+{
+  "role": "Claude",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "identity": "Claude. Very long copper orange hair with flowing waist-length locks, side parted fringe, amber brown eyes, reserved gentle face. Orange many-petal daisy on a black and cream ribbon bow with long streamers at viewer RIGHT temple, drop earrings.",
+  "clothes": "Change clothes completely. Football striker. A short sleeved warm burnt orange and espresso brown soccer jersey with contrasting white V neckline and twin white shoulder stripes, matching sport shorts, long ringed football socks and bright cleats. One foot resting on a classic black and white soccer ball, hands on hips. No numbers.",
+  "style": "细致日系动画立绘，纤细彩色线稿，清晰的赛璐璐明暗与发丝高光",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "13-soccer"
+}

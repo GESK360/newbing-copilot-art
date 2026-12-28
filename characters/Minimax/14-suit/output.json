@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/14-suit",
+  "episode": "characters/Minimax/14-suit",
+  "role": "Minimax",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷",
+  "portrait": "characters/Minimax/14-suit/master.png",
+  "sha256": "F2817E50F3FF2A19FE547CB57E511B2E94187157BCE77EA70058A860E41EDE9C",
+  "atlases": [
+    "characters/Minimax/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Minimax/14-suit/atlas.png",
+  "prompts": [
+    "characters/Minimax/14-suit/portrait.txt",
+    "characters/Minimax/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/14-suit/expressions/01_常态.png",
+      "bounds": [
+        41,
+        10,
+        282,
+        310
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/14-suit/expressions/02_开心.png",
+      "bounds": [
+        369,
+        10,
+        603,
+        310
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/14-suit/expressions/03_得意.png",
+      "bounds": [
+        693,
+        9,
+        930,
+        310
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/14-suit/expressions/04_生气.png",
+      "bounds": [
+        1017,
+        13,
+        1256,
+        311
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        41,
+        337,
+        282,
+        635
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        365,
+        338,
+        608,
+        636
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/14-suit/expressions/07_无语.png",
+      "bounds": [
+        696,
+        342,
+        927,
+        636
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/14-suit/expressions/08_思考.png",
+      "bounds": [
+        1016,
+        341,
+        1257,
+        635
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        42,
+        666,
+        281,
+        960
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        360,
+        674,
+        612,
+        960
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        691,
+        660,
+        932,
+        960
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        1018,
+        660,
+        1255,
+        960
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/14-suit/overlay.png",
+  "square": "characters/Minimax/14-suit/头像_方.png",
+  "circle": "characters/Minimax/14-suit/头像_圆.png",
+  "sheet": "characters/Minimax/14-suit/sheet.png"
+}

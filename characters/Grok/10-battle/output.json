@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/10-battle",
+  "episode": "characters/Grok/10-battle",
+  "role": "Grok",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "portrait": "characters/Grok/10-battle/master.png",
+  "sha256": "C259CA914E48C626A7359D4F3A413D2A84E24EF139901CCAC70001799243EB0A",
+  "atlases": [
+    "characters/Grok/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Grok/10-battle/atlas.png",
+  "prompts": [
+    "characters/Grok/10-battle/portrait.txt",
+    "characters/Grok/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/10-battle/expressions/01_常态.png",
+      "bounds": [
+        27,
+        13,
+        279,
+        293
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/10-battle/expressions/02_开心.png",
+      "bounds": [
+        338,
+        13,
+        581,
+        293
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/10-battle/expressions/03_得意.png",
+      "bounds": [
+        642,
+        14,
+        891,
+        293
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/10-battle/expressions/04_生气.png",
+      "bounds": [
+        951,
+        15,
+        1197,
+        292
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        29,
+        322,
+        275,
+        599
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        335,
+        321,
+        584,
+        599
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/10-battle/expressions/07_无语.png",
+      "bounds": [
+        644,
+        316,
+        889,
+        600
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/10-battle/expressions/08_思考.png",
+      "bounds": [
+        951,
+        320,
+        1197,
+        600
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        29,
+        627,
+        278,
+        907
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        327,
+        637,
+        592,
+        906
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        642,
+        627,
+        891,
+        906
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        950,
+        627,
+        1198,
+        906
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/10-battle/overlay.png",
+  "square": "characters/Grok/10-battle/头像_方.png",
+  "circle": "characters/Grok/10-battle/头像_圆.png",
+  "sheet": "characters/Grok/10-battle/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GPT/12-team",
+  "episode": "characters/GPT/12-team",
+  "role": "GPT",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "portrait": "characters/GPT/12-team/master.png",
+  "sha256": "65DD7917D3D31C6A1A265B8E1E99282532E021F14AC359E863A5E97154359524",
+  "atlases": [
+    "characters/GPT/12-team/atlas.png"
+  ],
+  "atlas": "characters/GPT/12-team/atlas.png",
+  "prompts": [
+    "characters/GPT/12-team/portrait.txt",
+    "characters/GPT/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GPT/12-team/expressions/01_常态.png",
+      "bounds": [
+        31,
+        10,
+        277,
+        296
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GPT/12-team/expressions/02_开心.png",
+      "bounds": [
+        343,
+        10,
+        587,
+        296
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GPT/12-team/expressions/03_得意.png",
+      "bounds": [
+        653,
+        10,
+        895,
+        296
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GPT/12-team/expressions/04_生气.png",
+      "bounds": [
+        963,
+        12,
+        1205,
+        296
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GPT/12-team/expressions/05_伤心.png",
+      "bounds": [
+        31,
+        322,
+        278,
+        606
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GPT/12-team/expressions/06_震惊.png",
+      "bounds": [
+        342,
+        323,
+        586,
+        606
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GPT/12-team/expressions/07_无语.png",
+      "bounds": [
+        652,
+        325,
+        895,
+        605
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GPT/12-team/expressions/08_思考.png",
+      "bounds": [
+        962,
+        325,
+        1206,
+        605
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GPT/12-team/expressions/09_流口水.png",
+      "bounds": [
+        34,
+        635,
+        276,
+        915
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GPT/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        340,
+        648,
+        589,
+        915
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GPT/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        649,
+        630,
+        898,
+        915
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GPT/12-team/expressions/12_犯困.png",
+      "bounds": [
+        963,
+        630,
+        1210,
+        915
+      ]
+    }
+  ],
+  "overlay": "characters/GPT/12-team/overlay.png",
+  "square": "characters/GPT/12-team/头像_方.png",
+  "circle": "characters/GPT/12-team/头像_圆.png",
+  "sheet": "characters/GPT/12-team/sheet.png"
+}
