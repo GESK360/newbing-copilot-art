@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/autumn",
+  "episode": "characters/Minimax/autumn",
+  "role": "Minimax",
+  "costume": "红枫取景",
+  "outfit": "红枫取景",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/Minimax/autumn/master.png",
+  "sha256": "5B27C3A51E79B95D24A7279702E5D3E9A03E3F3388728CACDF7D1C91E74CA89C",
+  "atlases": [
+    "characters/Minimax/autumn/atlas.png"
+  ],
+  "atlas": "characters/Minimax/autumn/atlas.png",
+  "prompts": [
+    "characters/Minimax/autumn/portrait.txt",
+    "characters/Minimax/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/autumn/expressions/01_常态.png",
+      "bounds": [
+        40,
+        15,
+        283,
+        309
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/autumn/expressions/02_开心.png",
+      "bounds": [
+        365,
+        15,
+        607,
+        309
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/autumn/expressions/03_得意.png",
+      "bounds": [
+        689,
+        15,
+        931,
+        309
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/autumn/expressions/04_生气.png",
+      "bounds": [
+        1012,
+        14,
+        1255,
+        309
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/autumn/expressions/05_伤心.png",
+      "bounds": [
+        41,
+        338,
+        282,
+        633
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/autumn/expressions/06_震惊.png",
+      "bounds": [
+        365,
+        339,
+        606,
+        633
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/autumn/expressions/07_无语.png",
+      "bounds": [
+        689,
+        340,
+        931,
+        634
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/autumn/expressions/08_思考.png",
+      "bounds": [
+        1012,
+        340,
+        1254,
+        634
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/autumn/expressions/09_流口水.png",
+      "bounds": [
+        40,
+        664,
+        283,
+        958
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        365,
+        657,
+        607,
+        957
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        688,
+        657,
+        931,
+        957
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/autumn/expressions/12_犯困.png",
+      "bounds": [
+        1011,
+        658,
+        1254,
+        957
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/autumn/overlay.png",
+  "square": "characters/Minimax/autumn/头像_方.png",
+  "circle": "characters/Minimax/autumn/头像_圆.png",
+  "sheet": "characters/Minimax/autumn/sheet.png"
+}

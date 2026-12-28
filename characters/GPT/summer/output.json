@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GPT/summer",
+  "episode": "characters/GPT/summer",
+  "role": "GPT",
+  "costume": "珊瑚潮汐",
+  "outfit": "珊瑚潮汐",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/GPT/summer/master.png",
+  "sha256": "7FE77C5ACB1CF2C3E6725EB4C0DECDB59E666D59E39CE89C2F169508DDE18C10",
+  "atlases": [
+    "characters/GPT/summer/atlas.png"
+  ],
+  "atlas": "characters/GPT/summer/atlas.png",
+  "prompts": [
+    "characters/GPT/summer/portrait.txt",
+    "characters/GPT/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GPT/summer/expressions/01_常态.png",
+      "bounds": [
+        27,
+        10,
+        280,
+        293
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GPT/summer/expressions/02_开心.png",
+      "bounds": [
+        339,
+        10,
+        584,
+        294
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GPT/summer/expressions/03_得意.png",
+      "bounds": [
+        647,
+        11,
+        891,
+        293
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GPT/summer/expressions/04_生气.png",
+      "bounds": [
+        951,
+        14,
+        1203,
+        293
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GPT/summer/expressions/05_伤心.png",
+      "bounds": [
+        29,
+        323,
+        277,
+        601
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GPT/summer/expressions/06_震惊.png",
+      "bounds": [
+        338,
+        324,
+        584,
+        601
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GPT/summer/expressions/07_无语.png",
+      "bounds": [
+        647,
+        321,
+        890,
+        602
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GPT/summer/expressions/08_思考.png",
+      "bounds": [
+        954,
+        321,
+        1201,
+        602
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GPT/summer/expressions/09_流口水.png",
+      "bounds": [
+        30,
+        630,
+        277,
+        910
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GPT/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        338,
+        640,
+        584,
+        910
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GPT/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        647,
+        628,
+        892,
+        909
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GPT/summer/expressions/12_犯困.png",
+      "bounds": [
+        954,
+        627,
+        1200,
+        909
+      ]
+    }
+  ],
+  "overlay": "characters/GPT/summer/overlay.png",
+  "square": "characters/GPT/summer/头像_方.png",
+  "circle": "characters/GPT/summer/头像_圆.png",
+  "sheet": "characters/GPT/summer/sheet.png"
+}

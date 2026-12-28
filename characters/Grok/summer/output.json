@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/summer",
+  "episode": "characters/Grok/summer",
+  "role": "Grok",
+  "costume": "烟火夜祭",
+  "outfit": "烟火夜祭",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Grok/summer/master.png",
+  "sha256": "887B81A2755A5C51BE1C66F4D9BC41A5C2F8667B80EB211B40DCE364CCD36B13",
+  "atlases": [
+    "characters/Grok/summer/atlas.png"
+  ],
+  "atlas": "characters/Grok/summer/atlas.png",
+  "prompts": [
+    "characters/Grok/summer/portrait.txt",
+    "characters/Grok/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/summer/expressions/01_常态.png",
+      "bounds": [
+        32,
+        21,
+        294,
+        314
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/summer/expressions/02_开心.png",
+      "bounds": [
+        365,
+        20,
+        617,
+        314
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/summer/expressions/03_得意.png",
+      "bounds": [
+        692,
+        25,
+        948,
+        314
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/summer/expressions/04_生气.png",
+      "bounds": [
+        1020,
+        21,
+        1274,
+        314
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/summer/expressions/05_伤心.png",
+      "bounds": [
+        38,
+        348,
+        289,
+        641
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/summer/expressions/06_震惊.png",
+      "bounds": [
+        364,
+        347,
+        620,
+        641
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/summer/expressions/07_无语.png",
+      "bounds": [
+        688,
+        349,
+        950,
+        641
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/summer/expressions/08_思考.png",
+      "bounds": [
+        1020,
+        349,
+        1274,
+        641
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/summer/expressions/09_流口水.png",
+      "bounds": [
+        35,
+        677,
+        291,
+        969
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        363,
+        666,
+        619,
+        969
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        693,
+        666,
+        946,
+        969
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/summer/expressions/12_犯困.png",
+      "bounds": [
+        1019,
+        666,
+        1277,
+        969
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/summer/overlay.png",
+  "square": "characters/Grok/summer/头像_方.png",
+  "circle": "characters/Grok/summer/头像_圆.png",
+  "sheet": "characters/Grok/summer/sheet.png"
+}

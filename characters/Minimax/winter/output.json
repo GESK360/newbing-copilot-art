@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/winter",
+  "episode": "characters/Minimax/winter",
+  "role": "Minimax",
+  "costume": "热可可雪场",
+  "outfit": "热可可雪场",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/Minimax/winter/master.png",
+  "sha256": "CDA4E81369BA8F692B556305C50B3F414C4A7EF8CD60081AA83D063661D42451",
+  "atlases": [
+    "characters/Minimax/winter/atlas.png"
+  ],
+  "atlas": "characters/Minimax/winter/atlas.png",
+  "prompts": [
+    "characters/Minimax/winter/portrait.txt",
+    "characters/Minimax/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/winter/expressions/01_常态.png",
+      "bounds": [
+        39,
+        11,
+        278,
+        303
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/winter/expressions/02_开心.png",
+      "bounds": [
+        357,
+        12,
+        596,
+        304
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/winter/expressions/03_得意.png",
+      "bounds": [
+        674,
+        12,
+        913,
+        304
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/winter/expressions/04_生气.png",
+      "bounds": [
+        993,
+        10,
+        1232,
+        303
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/winter/expressions/05_伤心.png",
+      "bounds": [
+        39,
+        328,
+        279,
+        621
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/winter/expressions/06_震惊.png",
+      "bounds": [
+        357,
+        328,
+        596,
+        621
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/winter/expressions/07_无语.png",
+      "bounds": [
+        675,
+        328,
+        914,
+        621
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/winter/expressions/08_思考.png",
+      "bounds": [
+        992,
+        328,
+        1233,
+        621
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/winter/expressions/09_流口水.png",
+      "bounds": [
+        38,
+        646,
+        279,
+        940
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        356,
+        648,
+        598,
+        939
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        674,
+        650,
+        914,
+        940
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/winter/expressions/12_犯困.png",
+      "bounds": [
+        992,
+        648,
+        1232,
+        940
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/winter/overlay.png",
+  "square": "characters/Minimax/winter/头像_方.png",
+  "circle": "characters/Minimax/winter/头像_圆.png",
+  "sheet": "characters/Minimax/winter/sheet.png"
+}

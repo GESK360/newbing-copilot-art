@@ -1,0 +1,25 @@
+{
+  "role": "Grok",
+  "outfit": "南瓜灯会",
+  "theme": "秋季",
+  "identity": "Grok. Long golden blonde curled twin ponytails tied high with black bows and little bat-wing ornaments, short bangs, curled ahoge, miniature gold and black crown centered on head, pointed ears, vivid sapphire blue eyes and a cheeky little fang.",
+  "clothes": "Autumn harvest masquerade. Short black velvet cape with gold edging and little pumpkin clasp, plum ruffled blouse, tiered burnt orange and black knee length skirt, opaque dark tights and black boots. Holds a grinning pumpkin lantern by its handle. Keep miniature crown, no big hat.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

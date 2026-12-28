@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/spring",
+  "episode": "characters/Grok/spring",
+  "role": "Grok",
+  "costume": "蔷薇茶会",
+  "outfit": "蔷薇茶会",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/Grok/spring/master.png",
+  "sha256": "D4727FD5209119BDFC2CB13ABA0BD2F3301EED36E58856A5B94783185F9868C7",
+  "atlases": [
+    "characters/Grok/spring/atlas.png"
+  ],
+  "atlas": "characters/Grok/spring/atlas.png",
+  "prompts": [
+    "characters/Grok/spring/portrait.txt",
+    "characters/Grok/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/spring/expressions/01_常态.png",
+      "bounds": [
+        28,
+        17,
+        289,
+        303
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/spring/expressions/02_开心.png",
+      "bounds": [
+        345,
+        17,
+        604,
+        303
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/spring/expressions/03_得意.png",
+      "bounds": [
+        661,
+        17,
+        922,
+        303
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/spring/expressions/04_生气.png",
+      "bounds": [
+        978,
+        12,
+        1241,
+        302
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/spring/expressions/05_伤心.png",
+      "bounds": [
+        28,
+        328,
+        288,
+        619
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/spring/expressions/06_震惊.png",
+      "bounds": [
+        343,
+        328,
+        607,
+        620
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/spring/expressions/07_无语.png",
+      "bounds": [
+        663,
+        333,
+        921,
+        620
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/spring/expressions/08_思考.png",
+      "bounds": [
+        979,
+        332,
+        1239,
+        619
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/spring/expressions/09_流口水.png",
+      "bounds": [
+        25,
+        651,
+        289,
+        937
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        342,
+        643,
+        607,
+        936
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        661,
+        645,
+        924,
+        936
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/spring/expressions/12_犯困.png",
+      "bounds": [
+        977,
+        647,
+        1241,
+        937
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/spring/overlay.png",
+  "square": "characters/Grok/spring/头像_方.png",
+  "circle": "characters/Grok/spring/头像_圆.png",
+  "sheet": "characters/Grok/spring/sheet.png"
+}

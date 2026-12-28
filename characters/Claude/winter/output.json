@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/winter",
+  "episode": "characters/Claude/winter",
+  "role": "Claude",
+  "costume": "松枝冬邮",
+  "outfit": "松枝冬邮",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/Claude/winter/master.png",
+  "sha256": "E097002D06CD2932E00D7D60C0660C4F175B758E07512AB37791D3D4EEC38503",
+  "atlases": [
+    "characters/Claude/winter/atlas.png"
+  ],
+  "atlas": "characters/Claude/winter/atlas.png",
+  "prompts": [
+    "characters/Claude/winter/portrait.txt",
+    "characters/Claude/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/winter/expressions/01_常态.png",
+      "bounds": [
+        39,
+        21,
+        274,
+        300
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/winter/expressions/02_开心.png",
+      "bounds": [
+        353,
+        21,
+        591,
+        300
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/winter/expressions/03_得意.png",
+      "bounds": [
+        666,
+        21,
+        908,
+        300
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/winter/expressions/04_生气.png",
+      "bounds": [
+        982,
+        25,
+        1221,
+        300
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/winter/expressions/05_伤心.png",
+      "bounds": [
+        33,
+        340,
+        280,
+        615
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/winter/expressions/06_震惊.png",
+      "bounds": [
+        351,
+        340,
+        593,
+        615
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/winter/expressions/07_无语.png",
+      "bounds": [
+        664,
+        337,
+        908,
+        615
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/winter/expressions/08_思考.png",
+      "bounds": [
+        980,
+        337,
+        1223,
+        615
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/winter/expressions/09_流口水.png",
+      "bounds": [
+        35,
+        653,
+        278,
+        930
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        346,
+        640,
+        598,
+        930
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        663,
+        641,
+        909,
+        930
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/winter/expressions/12_犯困.png",
+      "bounds": [
+        979,
+        642,
+        1224,
+        930
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/winter/overlay.png",
+  "square": "characters/Claude/winter/头像_方.png",
+  "circle": "characters/Claude/winter/头像_圆.png",
+  "sheet": "characters/Claude/winter/sheet.png"
+}

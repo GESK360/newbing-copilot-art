@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/spring",
+  "episode": "characters/Claude/spring",
+  "role": "Claude",
+  "costume": "雏菊信笺",
+  "outfit": "雏菊信笺",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/Claude/spring/master.png",
+  "sha256": "34A55D5612BBC5BBE157EA9204A57F0BD13FE967EB7B8B2970C1F2CBB6AF43A4",
+  "atlases": [
+    "characters/Claude/spring/atlas.png"
+  ],
+  "atlas": "characters/Claude/spring/atlas.png",
+  "prompts": [
+    "characters/Claude/spring/portrait.txt",
+    "characters/Claude/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/spring/expressions/01_常态.png",
+      "bounds": [
+        31,
+        23,
+        278,
+        296
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/spring/expressions/02_开心.png",
+      "bounds": [
+        343,
+        23,
+        589,
+        296
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/spring/expressions/03_得意.png",
+      "bounds": [
+        653,
+        23,
+        900,
+        296
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/spring/expressions/04_生气.png",
+      "bounds": [
+        964,
+        22,
+        1211,
+        296
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/spring/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        333,
+        278,
+        607
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/spring/expressions/06_震惊.png",
+      "bounds": [
+        342,
+        333,
+        589,
+        607
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/spring/expressions/07_无语.png",
+      "bounds": [
+        653,
+        332,
+        901,
+        608
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/spring/expressions/08_思考.png",
+      "bounds": [
+        964,
+        331,
+        1211,
+        607
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/spring/expressions/09_流口水.png",
+      "bounds": [
+        31,
+        644,
+        278,
+        919
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        341,
+        631,
+        590,
+        918
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        653,
+        642,
+        900,
+        918
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/spring/expressions/12_犯困.png",
+      "bounds": [
+        965,
+        642,
+        1211,
+        918
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/spring/overlay.png",
+  "square": "characters/Claude/spring/头像_方.png",
+  "circle": "characters/Claude/spring/头像_圆.png",
+  "sheet": "characters/Claude/spring/sheet.png"
+}

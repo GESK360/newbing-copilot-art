@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/summer",
+  "episode": "characters/Minimax/summer",
+  "role": "Minimax",
+  "costume": "西瓜冰沙",
+  "outfit": "西瓜冰沙",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Minimax/summer/master.png",
+  "sha256": "232299F2D0BB07597F6D3E8846A66AF042921D34D75FDD1AC7EDCE75147742EC",
+  "atlases": [
+    "characters/Minimax/summer/atlas.png"
+  ],
+  "atlas": "characters/Minimax/summer/atlas.png",
+  "prompts": [
+    "characters/Minimax/summer/portrait.txt",
+    "characters/Minimax/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/summer/expressions/01_常态.png",
+      "bounds": [
+        44,
+        8,
+        282,
+        316
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/summer/expressions/02_开心.png",
+      "bounds": [
+        371,
+        9,
+        605,
+        316
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/summer/expressions/03_得意.png",
+      "bounds": [
+        696,
+        8,
+        933,
+        316
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/summer/expressions/04_生气.png",
+      "bounds": [
+        1023,
+        12,
+        1260,
+        316
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/summer/expressions/05_伤心.png",
+      "bounds": [
+        44,
+        337,
+        281,
+        642
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/summer/expressions/06_震惊.png",
+      "bounds": [
+        371,
+        336,
+        605,
+        642
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/summer/expressions/07_无语.png",
+      "bounds": [
+        699,
+        340,
+        931,
+        642
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/summer/expressions/08_思考.png",
+      "bounds": [
+        1025,
+        340,
+        1255,
+        642
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/summer/expressions/09_流口水.png",
+      "bounds": [
+        43,
+        666,
+        281,
+        968
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        368,
+        657,
+        611,
+        968
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        695,
+        659,
+        934,
+        968
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/summer/expressions/12_犯困.png",
+      "bounds": [
+        1022,
+        661,
+        1259,
+        968
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/summer/overlay.png",
+  "square": "characters/Minimax/summer/头像_方.png",
+  "circle": "characters/Minimax/summer/头像_圆.png",
+  "sheet": "characters/Minimax/summer/sheet.png"
+}

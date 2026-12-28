@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/summer",
+  "episode": "characters/Claude/summer",
+  "role": "Claude",
+  "costume": "橙花海岸",
+  "outfit": "橙花海岸",
+  "theme": "夏季",
+  "title": "夏季",
+  "portrait": "characters/Claude/summer/master.png",
+  "sha256": "3F0F39B89E4F6A4D3392BC4DCD9F5DE9A463B491CB316307B383FE9D8A7CA42B",
+  "atlases": [
+    "characters/Claude/summer/atlas.png"
+  ],
+  "atlas": "characters/Claude/summer/atlas.png",
+  "prompts": [
+    "characters/Claude/summer/portrait.txt",
+    "characters/Claude/summer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/summer/expressions/01_常态.png",
+      "bounds": [
+        31,
+        16,
+        273,
+        290
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/summer/expressions/02_开心.png",
+      "bounds": [
+        336,
+        15,
+        578,
+        291
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/summer/expressions/03_得意.png",
+      "bounds": [
+        641,
+        15,
+        882,
+        290
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/summer/expressions/04_生气.png",
+      "bounds": [
+        945,
+        17,
+        1187,
+        290
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/summer/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        322,
+        272,
+        595
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/summer/expressions/06_震惊.png",
+      "bounds": [
+        337,
+        323,
+        577,
+        595
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/summer/expressions/07_无语.png",
+      "bounds": [
+        641,
+        322,
+        883,
+        595
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/summer/expressions/08_思考.png",
+      "bounds": [
+        947,
+        323,
+        1186,
+        595
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/summer/expressions/09_流口水.png",
+      "bounds": [
+        31,
+        629,
+        271,
+        900
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/summer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        335,
+        619,
+        578,
+        900
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/summer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        642,
+        626,
+        881,
+        900
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/summer/expressions/12_犯困.png",
+      "bounds": [
+        947,
+        624,
+        1187,
+        900
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/summer/overlay.png",
+  "square": "characters/Claude/summer/头像_方.png",
+  "circle": "characters/Claude/summer/头像_圆.png",
+  "sheet": "characters/Claude/summer/sheet.png"
+}

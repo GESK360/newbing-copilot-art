@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Minimax/spring",
+  "episode": "characters/Minimax/spring",
+  "role": "Minimax",
+  "costume": "草莓野餐",
+  "outfit": "草莓野餐",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/Minimax/spring/master.png",
+  "sha256": "2504365B5FD3835581B82AAC2CE26A32AA803019B23D595E34A3669B24903419",
+  "atlases": [
+    "characters/Minimax/spring/atlas.png"
+  ],
+  "atlas": "characters/Minimax/spring/atlas.png",
+  "prompts": [
+    "characters/Minimax/spring/portrait.txt",
+    "characters/Minimax/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Minimax/spring/expressions/01_常态.png",
+      "bounds": [
+        47,
+        16,
+        278,
+        311
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Minimax/spring/expressions/02_开心.png",
+      "bounds": [
+        367,
+        16,
+        605,
+        311
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Minimax/spring/expressions/03_得意.png",
+      "bounds": [
+        693,
+        14,
+        931,
+        311
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Minimax/spring/expressions/04_生气.png",
+      "bounds": [
+        1021,
+        14,
+        1253,
+        310
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Minimax/spring/expressions/05_伤心.png",
+      "bounds": [
+        46,
+        342,
+        278,
+        635
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Minimax/spring/expressions/06_震惊.png",
+      "bounds": [
+        368,
+        340,
+        604,
+        635
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Minimax/spring/expressions/07_无语.png",
+      "bounds": [
+        695,
+        343,
+        928,
+        636
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Minimax/spring/expressions/08_思考.png",
+      "bounds": [
+        1020,
+        342,
+        1253,
+        635
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Minimax/spring/expressions/09_流口水.png",
+      "bounds": [
+        45,
+        667,
+        278,
+        960
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Minimax/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        368,
+        659,
+        606,
+        960
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Minimax/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        693,
+        662,
+        930,
+        961
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Minimax/spring/expressions/12_犯困.png",
+      "bounds": [
+        1017,
+        664,
+        1256,
+        960
+      ]
+    }
+  ],
+  "overlay": "characters/Minimax/spring/overlay.png",
+  "square": "characters/Minimax/spring/头像_方.png",
+  "circle": "characters/Minimax/spring/头像_圆.png",
+  "sheet": "characters/Minimax/spring/sheet.png"
+}

@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Claude/autumn",
+  "episode": "characters/Claude/autumn",
+  "role": "Claude",
+  "costume": "琥珀书房",
+  "outfit": "琥珀书房",
+  "theme": "秋季",
+  "title": "秋季",
+  "portrait": "characters/Claude/autumn/master.png",
+  "sha256": "B293C1E6A9AF4B2B8B4D80FFFE0EEC40BF8BB503CC29F1632341338EA706E039",
+  "atlases": [
+    "characters/Claude/autumn/atlas.png"
+  ],
+  "atlas": "characters/Claude/autumn/atlas.png",
+  "prompts": [
+    "characters/Claude/autumn/portrait.txt",
+    "characters/Claude/autumn/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Claude/autumn/expressions/01_常态.png",
+      "bounds": [
+        18,
+        11,
+        271,
+        275
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Claude/autumn/expressions/02_开心.png",
+      "bounds": [
+        308,
+        11,
+        561,
+        275
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Claude/autumn/expressions/03_得意.png",
+      "bounds": [
+        598,
+        11,
+        851,
+        275
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Claude/autumn/expressions/04_生气.png",
+      "bounds": [
+        885,
+        17,
+        1144,
+        276
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Claude/autumn/expressions/05_伤心.png",
+      "bounds": [
+        15,
+        307,
+        272,
+        566
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Claude/autumn/expressions/06_震惊.png",
+      "bounds": [
+        306,
+        307,
+        563,
+        566
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Claude/autumn/expressions/07_无语.png",
+      "bounds": [
+        597,
+        302,
+        851,
+        565
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Claude/autumn/expressions/08_思考.png",
+      "bounds": [
+        886,
+        303,
+        1142,
+        565
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Claude/autumn/expressions/09_流口水.png",
+      "bounds": [
+        16,
+        595,
+        272,
+        855
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Claude/autumn/expressions/10_头顶铁盆.png",
+      "bounds": [
+        309,
+        589,
+        559,
+        855
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Claude/autumn/expressions/11_尴尬地笑.png",
+      "bounds": [
+        595,
+        591,
+        853,
+        855
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Claude/autumn/expressions/12_犯困.png",
+      "bounds": [
+        888,
+        592,
+        1142,
+        855
+      ]
+    }
+  ],
+  "overlay": "characters/Claude/autumn/overlay.png",
+  "square": "characters/Claude/autumn/头像_方.png",
+  "circle": "characters/Claude/autumn/头像_圆.png",
+  "sheet": "characters/Claude/autumn/sheet.png"
+}

@@ -1,0 +1,25 @@
+{
+  "role": "Claude",
+  "outfit": "松枝冬邮",
+  "theme": "冬季",
+  "identity": "Claude. Very long copper orange hair with flowing waist-length locks, side parted fringe, amber brown eyes, reserved gentle face. Orange many-petal daisy on a black and cream ribbon bow with long streamers at viewer RIGHT temple, drop earrings.",
+  "clothes": "Snowy winter postwoman. Forest green wool coat with double row of brass buttons, thick cream fleece collar, tartan red scarf, tiny holly brooch, long skirt, dark leather boots, wool mittens. Chestnut leather postbag slung across her body.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

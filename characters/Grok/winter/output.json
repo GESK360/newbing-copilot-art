@@ -1,0 +1,158 @@
+{
+  "dir": "characters/Grok/winter",
+  "episode": "characters/Grok/winter",
+  "role": "Grok",
+  "costume": "绯夜雪绒",
+  "outfit": "绯夜雪绒",
+  "theme": "冬季",
+  "title": "冬季",
+  "portrait": "characters/Grok/winter/master.png",
+  "sha256": "C4764A15960AD0EE812FD9EDBD7FADAC7B716365E09700DCDE26A546BDCD6251",
+  "atlases": [
+    "characters/Grok/winter/atlas.png"
+  ],
+  "atlas": "characters/Grok/winter/atlas.png",
+  "prompts": [
+    "characters/Grok/winter/portrait.txt",
+    "characters/Grok/winter/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grok/winter/expressions/01_常态.png",
+      "bounds": [
+        16,
+        16,
+        285,
+        287
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grok/winter/expressions/02_开心.png",
+      "bounds": [
+        321,
+        15,
+        583,
+        287
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grok/winter/expressions/03_得意.png",
+      "bounds": [
+        622,
+        15,
+        886,
+        287
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grok/winter/expressions/04_生气.png",
+      "bounds": [
+        921,
+        15,
+        1193,
+        288
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grok/winter/expressions/05_伤心.png",
+      "bounds": [
+        19,
+        316,
+        282,
+        589
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grok/winter/expressions/06_震惊.png",
+      "bounds": [
+        320,
+        317,
+        584,
+        590
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grok/winter/expressions/07_无语.png",
+      "bounds": [
+        619,
+        317,
+        889,
+        589
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grok/winter/expressions/08_思考.png",
+      "bounds": [
+        921,
+        318,
+        1192,
+        589
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grok/winter/expressions/09_流口水.png",
+      "bounds": [
+        18,
+        620,
+        283,
+        891
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grok/winter/expressions/10_头顶铁盆.png",
+      "bounds": [
+        311,
+        622,
+        594,
+        891
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grok/winter/expressions/11_尴尬地笑.png",
+      "bounds": [
+        621,
+        618,
+        888,
+        891
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grok/winter/expressions/12_犯困.png",
+      "bounds": [
+        923,
+        616,
+        1189,
+        891
+      ]
+    }
+  ],
+  "overlay": "characters/Grok/winter/overlay.png",
+  "square": "characters/Grok/winter/头像_方.png",
+  "circle": "characters/Grok/winter/头像_圆.png",
+  "sheet": "characters/Grok/winter/sheet.png"
+}

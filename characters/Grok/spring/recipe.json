@@ -1,0 +1,25 @@
+{
+  "role": "Grok",
+  "outfit": "蔷薇茶会",
+  "theme": "春季",
+  "identity": "Grok. Long golden blonde curled twin ponytails tied high with black bows and little bat-wing ornaments, short bangs, curled ahoge, miniature gold and black crown centered on head, pointed ears, vivid sapphire blue eyes and a cheeky little fang.",
+  "clothes": "Elegant rose garden afternoon tea look. Rose pink and black rococo tea dress with puff sleeves, square neckline trimmed with white lace and a black ribbon with pink rose brooch, layered knee-length pink skirt with rose garlands, white lace stockings and black Mary Janes. Holds a closed black lace parasol pointing down.",
+  "style": "细致的日系动画立绘，干净描线，清晰的赛璐璐光影",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768
+}

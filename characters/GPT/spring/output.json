@@ -1,0 +1,158 @@
+{
+  "dir": "characters/GPT/spring",
+  "episode": "characters/GPT/spring",
+  "role": "GPT",
+  "costume": "鸢尾晨露",
+  "outfit": "鸢尾晨露",
+  "theme": "春季",
+  "title": "春季",
+  "portrait": "characters/GPT/spring/master.png",
+  "sha256": "599D62634DAC7EEBB0A0F8749E7A5F9929457594AD1EEA864AFC42EDBA7FF0C9",
+  "atlases": [
+    "characters/GPT/spring/atlas.png"
+  ],
+  "atlas": "characters/GPT/spring/atlas.png",
+  "prompts": [
+    "characters/GPT/spring/portrait.txt",
+    "characters/GPT/spring/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/GPT/spring/expressions/01_常态.png",
+      "bounds": [
+        32,
+        14,
+        278,
+        296
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/GPT/spring/expressions/02_开心.png",
+      "bounds": [
+        344,
+        15,
+        587,
+        296
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/GPT/spring/expressions/03_得意.png",
+      "bounds": [
+        654,
+        15,
+        898,
+        296
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/GPT/spring/expressions/04_生气.png",
+      "bounds": [
+        965,
+        15,
+        1211,
+        297
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/GPT/spring/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        326,
+        278,
+        607
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/GPT/spring/expressions/06_震惊.png",
+      "bounds": [
+        344,
+        327,
+        590,
+        608
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/GPT/spring/expressions/07_无语.png",
+      "bounds": [
+        653,
+        329,
+        899,
+        607
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/GPT/spring/expressions/08_思考.png",
+      "bounds": [
+        964,
+        331,
+        1210,
+        607
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/GPT/spring/expressions/09_流口水.png",
+      "bounds": [
+        34,
+        640,
+        277,
+        918
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/GPT/spring/expressions/10_头顶铁盆.png",
+      "bounds": [
+        342,
+        637,
+        590,
+        918
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/GPT/spring/expressions/11_尴尬地笑.png",
+      "bounds": [
+        653,
+        636,
+        901,
+        918
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/GPT/spring/expressions/12_犯困.png",
+      "bounds": [
+        966,
+        631,
+        1213,
+        919
+      ]
+    }
+  ],
+  "overlay": "characters/GPT/spring/overlay.png",
+  "square": "characters/GPT/spring/头像_方.png",
+  "circle": "characters/GPT/spring/头像_圆.png",
+  "sheet": "characters/GPT/spring/sheet.png"
+}
