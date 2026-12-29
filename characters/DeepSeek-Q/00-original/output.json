@@ -1,0 +1,158 @@
+{
+  "dir": "characters/DeepSeek-Q/00-original",
+  "episode": "characters/DeepSeek-Q/00-original",
+  "role": "Q版DeepSeek",
+  "costume": "原版制服",
+  "outfit": "原版制服",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/DeepSeek-Q/00-original/master.png",
+  "sha256": "24B0691CD634E702B3F65C2037A5995A272B6D2B64F51ABBCBF7DE189415852C",
+  "atlases": [
+    "characters/DeepSeek-Q/00-original/atlas.png"
+  ],
+  "atlas": "characters/DeepSeek-Q/00-original/atlas.png",
+  "prompts": [
+    "characters/DeepSeek-Q/00-original/portrait.txt",
+    "characters/DeepSeek-Q/00-original/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/DeepSeek-Q/00-original/expressions/01_常态.png",
+      "bounds": [
+        3,
+        7,
+        361,
+        349
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/DeepSeek-Q/00-original/expressions/02_开心.png",
+      "bounds": [
+        364,
+        7,
+        723,
+        349
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/DeepSeek-Q/00-original/expressions/03_得意.png",
+      "bounds": [
+        727,
+        7,
+        1085,
+        349
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/DeepSeek-Q/00-original/expressions/04_生气.png",
+      "bounds": [
+        1088,
+        7,
+        1447,
+        349
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/DeepSeek-Q/00-original/expressions/05_伤心.png",
+      "bounds": [
+        3,
+        369,
+        361,
+        711
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/DeepSeek-Q/00-original/expressions/06_震惊.png",
+      "bounds": [
+        365,
+        369,
+        723,
+        711
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/DeepSeek-Q/00-original/expressions/07_无语.png",
+      "bounds": [
+        727,
+        369,
+        1085,
+        711
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/DeepSeek-Q/00-original/expressions/08_思考.png",
+      "bounds": [
+        1089,
+        369,
+        1447,
+        711
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/DeepSeek-Q/00-original/expressions/09_流口水.png",
+      "bounds": [
+        3,
+        731,
+        361,
+        1073
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/DeepSeek-Q/00-original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        365,
+        731,
+        723,
+        1073
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/DeepSeek-Q/00-original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        727,
+        731,
+        1085,
+        1073
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/DeepSeek-Q/00-original/expressions/12_犯困.png",
+      "bounds": [
+        1088,
+        731,
+        1447,
+        1073
+      ]
+    }
+  ],
+  "overlay": "characters/DeepSeek-Q/00-original/overlay.png",
+  "square": "characters/DeepSeek-Q/00-original/头像_方.png",
+  "circle": "characters/DeepSeek-Q/00-original/头像_圆.png",
+  "sheet": "characters/DeepSeek-Q/00-original/sheet.png"
+}

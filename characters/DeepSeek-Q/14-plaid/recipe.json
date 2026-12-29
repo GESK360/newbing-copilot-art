@@ -1,0 +1,26 @@
+{
+  "role": "Q版DeepSeek",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "identity": "严格保持原图超大头、迷你身躯、极短四肢的二头身比例，圆脸，眼距宽，深蓝至天蓝渐变大眼下方各有浅奶色圆反光，小小的嘴，淡粉双颊。靛蓝色长卷发，浅蓝发尾，宽厚分束刘海，头顶一根向画面左侧弯的长弧呆毛。两侧水平展开的深蓝白底鲸鳍，画面右侧有一枚金心天蓝小蝴蝶结。身后画面右下方露出分叉蓝鲸尾",
+  "clothes": "去掉原来的女仆发箍和女仆装，保留鲸鳍、蓝发结与呆毛。Change clothes completely. Veteran programmer. Very obvious large deep ultramarine and turquoise and black checked plaid flannel open collared shirt rolled cuffs over white crew neck tee, blank blue lanyard badge, dark jeans and white sneakers. Closed silver laptop tucked under arm.",
+  "style": "日系Q版二头身贴图，圆润干净的深色外轮廓线，柔和赛璐璐光影和成组的浅蓝高光，精致而简练",
+  "portrait": "master.png",
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "layout": "4x3",
+  "size": 768,
+  "episodeKey": "14-plaid"
+}
